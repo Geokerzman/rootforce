@@ -87,21 +87,26 @@ export default function WorkCasePage({ locale }) {
       <section className="service-process work-features" aria-labelledby="experience-title">
         <div className="work-inner">
           <h2 id="experience-title">{content.explore}</h2>
-          {content.features.map((feature, index) => <article className="work-feature" key={feature.title}>
-            <div className="work-feature-copy">
-              <h3>{feature.title}</h3>
-              <p>{feature.description}</p>
-            </div>
-            <div className="work-comparison">
-              {['before', 'after'].map(version => {
-                const image = `${albinaScreenshots}/${featureScreenshots[index]}-${version === 'before' ? 'original' : 'current'}.webp`;
-                return <figure className={`work-feature-screen work-feature-screen--${version}`} key={version}>
-                  <figcaption><strong className="mono">{work[version]}</strong>{feature[version]}</figcaption>
-                  <img src={image} width="1440" height="900" loading="lazy" decoding="async" alt="" />
-                </figure>;
-              })}
-            </div>
-          </article>)}
+          {content.features.map((feature, index) => {
+            const screenshot = featureScreenshots[index];
+            const isStudio = screenshot === 'studio';
+            return <article className="work-feature" key={feature.title}>
+              <div className="work-feature-copy">
+                <h3>{feature.title}</h3>
+                <p>{feature.description}</p>
+              </div>
+              <div className={isStudio ? 'work-comparison work-comparison--studio' : 'work-comparison'}>
+                {['before', 'after'].map(version => {
+                  const image = `${albinaScreenshots}/${screenshot}-${version === 'before' ? 'original' : 'current'}.webp`;
+                  const height = isStudio && version === 'after' ? 2954 : 900;
+                  return <figure className={`work-feature-screen work-feature-screen--${version}`} key={version}>
+                    <figcaption><strong className="mono">{work[version]}</strong>{feature[version]}</figcaption>
+                    <img src={image} width="1440" height={height} loading="lazy" decoding="async" alt="" />
+                  </figure>;
+                })}
+              </div>
+            </article>;
+          })}
         </div>
       </section>
 

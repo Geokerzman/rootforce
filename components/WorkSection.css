@@ -172,6 +172,10 @@
   gap: clamp(14px, 2vw, 28px);
 }
 
+.work-comparison--studio {
+  align-items: start;
+}
+
 .work-version {
   min-width: 0;
   margin: 0;
