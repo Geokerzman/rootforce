@@ -36,6 +36,7 @@ export default function SiteHeader({ locale, service, document, contactAction })
           <ul aria-label={t.nav.pages}>
             <li><a href={home} aria-current={!pagePath ? 'page' : undefined}>{t.nav.home}</a></li>
             <li><a href={`${home}#process`}>{t.nav.process}</a></li>
+            <li><a href={`${home}#work`}>{t.work.title}</a></li>
             <li><a href={service ? '#contact' : `${home}#contact`}>{t.nav.contact}</a></li>
           </ul>
           <p className="site-menu-label mono">{legal.navigation}</p>

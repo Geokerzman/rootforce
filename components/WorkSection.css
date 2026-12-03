@@ -1,0 +1,134 @@
+.work-section {
+  padding: clamp(56px, 8vw, 112px) 7%;
+  background: #f3f2ed;
+  color: #242824;
+}
+
+.work-inner {
+  max-width: 1240px;
+  margin-inline: auto;
+}
+
+.work-title {
+  margin: 0 0 clamp(30px, 5vw, 62px);
+}
+
+.work-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.65fr);
+  align-items: end;
+  gap: 16px 32px;
+  padding-top: 21px;
+  border-top: 1px solid #cfd1c5;
+  margin-bottom: 26px;
+}
+
+.work-project-type {
+  margin: 0 0 10px;
+  color: #51594a;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.work-project h3 {
+  margin: 0;
+  font-size: clamp(25px, 3.2vw, 45px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -.05em;
+}
+
+.work-description {
+  max-width: 48ch;
+  margin: 0;
+  color: #4c5349;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.work-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+}
+
+.work-version {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(12px, 2vw, 24px);
+  background: #e8e2eb;
+}
+
+.work-version--after {
+  background: #e8e0d3;
+}
+
+.work-version figcaption {
+  margin-bottom: clamp(12px, 2vw, 22px);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.work-preview {
+  position: relative;
+  padding-bottom: 9%;
+}
+
+.work-preview img {
+  display: block;
+  height: auto;
+  border: 1px solid #37362e30;
+}
+
+.work-desktop {
+  width: 83%;
+  border-radius: 7px;
+  box-shadow: 0 8px 18px #37362e24;
+}
+
+.work-mobile {
+  position: absolute;
+  width: 21%;
+  right: 0;
+  bottom: 0;
+  border-radius: 10px;
+  box-shadow: 0 7px 18px #37362e38;
+}
+
+.work-scope {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px clamp(16px, 3vw, 40px);
+  margin: clamp(24px, 4vw, 48px) 0 0;
+}
+
+.work-scope > div {
+  padding-top: 16px;
+  border-top: 1px solid #cfd1c5;
+}
+
+.work-scope dt {
+  margin-bottom: 8px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.work-scope dd {
+  margin: 0;
+  color: #4c5349;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .work-section {
+    padding-inline: 6%;
+  }
+
+  .work-project,
+  .work-comparison,
+  .work-scope {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
