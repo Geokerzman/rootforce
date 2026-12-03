@@ -6,11 +6,11 @@ import { legalPath, legalUi } from '@/lib/legal';
 import { servicePath, serviceUi } from '@/lib/services';
 import './SiteHeader.css';
 
-export default function SiteHeader({ locale, service, document, contactAction }) {
+export default function SiteHeader({ locale, service, document, page, contactAction }) {
   const t = messages[locale];
   const legal = legalUi[locale];
   const home = localePath(locale);
-  const pagePath = service ? `services/${service}` : document;
+  const pagePath = service ? `services/${service}` : document || page;
   const variant = service ? 'service' : document ? 'legal' : 'landing';
 
   return <header className={`site-header ${variant}-header`}>

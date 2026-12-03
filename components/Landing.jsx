@@ -77,7 +77,7 @@ export default function Landing({ locale }) {
         </div>
         <div className="studio-outro"><p>{t.studio.outro[0]}<br /><span>{t.studio.outro[1]}</span></p><a href="#contact">{t.studio.cta}<span>↗</span></a></div>
       </section>
-      <WorkSection copy={t.work} />
+      <WorkSection locale={locale} />
       <section id="contact" className="garden">
         <Cloudscape />
         <div className="section-label mono"><span>{t.contact.chapter}</span><span>{t.contact.care}</span></div>
