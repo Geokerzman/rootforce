@@ -1,44 +1,127 @@
+import Brief from '@/components/Brief';
+import Cloudscape from '@/components/Cloudscape';
+import Flowers from '@/components/Flowers';
+import HeroSky from '@/components/HeroSky';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
-import { localePath, messages } from '@/lib/i18n';
-import { albinaName, albinaPage, albinaScreenshots } from '@/lib/work';
+import VisualEffects from '@/components/VisualEffects';
+import { albinaContent } from '@/lib/albina-content';
+import { messages } from '@/lib/i18n';
+import { albinaName, albinaPage, albinaScreenshots, albinaSite, workPath } from '@/lib/work';
+import './ServicePage.css';
 import './WorkSection.css';
 
-export default function WorkCasePage({ locale }) {
-  const { work: copy, nav } = messages[locale];
-  const home = localePath(locale);
+const projectCounts = [28, 13, 101];
+const featureScreenshots = ['treatments', 'prices', 'studio'];
 
-  return <>
-    <SiteHeader locale={locale} page={albinaPage} contactAction={<a className="nav-cta" href={`${home}#contact`}>{nav.contact}</a>} />
-    <main id="home" className="work-section work-case">
-      <article className="work-inner" aria-labelledby="albina-title">
-        <a className="work-back mono" href={`${home}#work`}><span aria-hidden="true">←</span> {copy.title}</a>
-        <header className="work-project">
-          <div>
-            <p className="work-project-type mono">{copy.projectType}</p>
-            <h1 id="albina-title">{albinaName}</h1>
-          </div>
-          <p className="work-description">{copy.description}</p>
-        </header>
-        <div className="work-comparison">
-          {['before', 'after'].map(version => <figure className={`work-version work-version--${version}`} key={version}>
-            <figcaption className="mono">{copy[version]}</figcaption>
-            <div className="work-preview">
-              <img className="work-desktop" src={`${albinaScreenshots}/${version}-desktop.webp`}
-                width="1440" height="900" decoding="async" alt={`${copy[version]} — ${copy.desktop}`} />
-              <img className="work-mobile" src={`${albinaScreenshots}/${version}-mobile.webp`}
-                width="390" height="844" decoding="async" alt={`${copy[version]} — ${copy.mobile}`} />
+function HomeScreens({ version, copy }) {
+  return <div className="work-preview">
+    <img className="work-desktop" src={`${albinaScreenshots}/${version}-desktop.webp`} width="1440" height="900"
+      loading={copy ? 'lazy' : undefined} decoding="async" alt={copy ? `${copy[version]} — ${copy.desktop}` : ''} />
+    <img className="work-mobile" src={`${albinaScreenshots}/${version}-mobile.webp`} width="390" height="844"
+      loading={copy ? 'lazy' : undefined} decoding="async" alt={copy ? `${copy[version]} — ${copy.mobile}` : ''} />
+  </div>;
+}
+
+export default function WorkCasePage({ locale }) {
+  const { work, nav, motion, brief } = messages[locale];
+  const content = albinaContent[locale];
+
+  return <div className="service-page work-case" id="home">
+    <SiteHeader locale={locale} page={albinaPage} contactAction={<a className="nav-cta" href="#contact">{nav.contact}</a>} />
+    <main>
+      <section className="hero service-hero" aria-labelledby="albina-title">
+        <HeroSky priority />
+        <div className="service-hero-inner">
+          <a className="work-back mono" href={workPath(locale)}><span aria-hidden="true">←</span> {work.title}</a>
+          <div className="service-hero-grid">
+            <div>
+              <p className="service-name">{work.projectType}</p>
+              <h1 className="service-display-title" id="albina-title">{albinaName}</h1>
+              <p className="service-hero-lead">{work.description}</p>
+              <div className="service-hero-actions">
+                <a className="button dark" href={albinaSite}>{content.visit} <span aria-hidden="true">↗</span></a>
+                <a className="service-text-link" href="#comparison">{content.compare} <span aria-hidden="true">↓</span></a>
+              </div>
             </div>
-          </figure>)}
+            <div className="service-board work-hero-board" aria-hidden="true">
+              <div className="service-board-bar mono"><span>albina-new.rootforce.dev</span><span>− &nbsp; □ &nbsp; ×</span></div>
+              <div className="work-hero-preview"><HomeScreens version="after" /></div>
+            </div>
+          </div>
+          <div className="hero-footer mono service-hero-footer">
+            <span>Next.js / React / Payload CMS</span>
+            <button className="motion-toggle" type="button" aria-pressed="true">{motion.active}</button>
+          </div>
         </div>
-        <dl className="work-scope">
-          {copy.scope.map(item => <div key={item.title}>
-            <dt>{item.title}</dt>
-            <dd>{item.description}</dd>
-          </div>)}
-        </dl>
-      </article>
+      </section>
+
+      <section className="approach service-scope work-case-scope" aria-labelledby="brief-heading">
+        <HeroSky />
+        <div className="work-inner">
+          <div className="service-problem">
+            <p className="service-kicker mono">{content.briefLabel}</p>
+            <h2 id="brief-heading">{content.headline}</h2>
+            <p>{content.brief}</p>
+          </div>
+          <dl className="work-facts">
+            {content.stats.map((label, index) => <div key={label}>
+              <dt>{label}</dt>
+              <dd>{projectCounts[index]}</dd>
+            </div>)}
+          </dl>
+          <section id="comparison" className="work-comparison-section" aria-labelledby="comparison-title">
+            <h2 id="comparison-title">{content.compare}</h2>
+            <p>{content.compareNote}</p>
+            <div className="work-comparison">
+              {['before', 'after'].map(version => <figure className={`work-version work-version--${version}`} key={version}>
+                <figcaption className="mono">{work[version]}</figcaption>
+                <HomeScreens version={version} copy={work} />
+              </figure>)}
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section className="service-process work-features" aria-labelledby="experience-title">
+        <div className="work-inner">
+          <h2 id="experience-title">{content.explore}</h2>
+          {content.features.map((feature, index) => <article className="work-feature" key={feature.title}>
+            <div>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </div>
+            <figure>
+              <img src={`${albinaScreenshots}/${featureScreenshots[index]}.webp`} width="1440" height="900"
+                loading="lazy" decoding="async" alt="" />
+              <figcaption className="mono">{feature.caption}</figcaption>
+            </figure>
+          </article>)}
+        </div>
+      </section>
+
+      <section className="work-foundation" aria-labelledby="foundation-title">
+        <div className="work-inner">
+          <h2 id="foundation-title">{content.foundation}</h2>
+          <dl>
+            {work.scope.map(item => <div key={item.title}>
+              <dt>{item.title}</dt>
+              <dd>{item.description}</dd>
+            </div>)}
+          </dl>
+        </div>
+      </section>
+
+      <section className="garden service-contact" id="contact">
+        <Cloudscape />
+        <div className="garden-copy">
+          <h2>{content.contact}</h2>
+          <Brief labels={brief} locale={locale} />
+        </div>
+        <Flowers />
+        <SiteFooter locale={locale} />
+      </section>
     </main>
-    <div className="work-footer"><SiteFooter locale={locale} /></div>
-  </>;
+    <VisualEffects labels={motion} />
+  </div>;
 }

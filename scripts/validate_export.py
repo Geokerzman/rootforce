@@ -47,7 +47,7 @@ def validate(directory):
     expected = set()
     services = ('redesign', 'design', 'development', 'ai-code-repair', 'consulting')
     for language, prefix in [('en', ''), ('de', 'de/'), ('ru', 'ru/')]:
-        for suffix in ('', 'impressum/', 'datenschutz/', 'work/albina-beauty-concept/', *(f'services/{s}/' for s in services)):
+        for suffix in ('', 'impressum/', 'datenschutz/', 'work/', 'work/albina-beauty-concept/', *(f'services/{s}/' for s in services)):
             path = base / prefix / suffix / 'index.html'
             html = path.read_text()
             page = Page()

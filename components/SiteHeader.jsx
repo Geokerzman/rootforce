@@ -4,6 +4,7 @@ import NavigationMenu from '@/components/NavigationMenu';
 import { localePath, messages } from '@/lib/i18n';
 import { legalPath, legalUi } from '@/lib/legal';
 import { servicePath, serviceUi } from '@/lib/services';
+import { workPage, workPath } from '@/lib/work';
 import './SiteHeader.css';
 
 export default function SiteHeader({ locale, service, document, page, contactAction }) {
@@ -11,7 +12,7 @@ export default function SiteHeader({ locale, service, document, page, contactAct
   const legal = legalUi[locale];
   const home = localePath(locale);
   const pagePath = service ? `services/${service}` : document || page;
-  const variant = service ? 'service' : document ? 'legal' : 'landing';
+  const variant = service || page ? 'service' : document ? 'legal' : 'landing';
 
   return <header className={`site-header ${variant}-header`}>
     <Brand label={t.homeLabel} href={pagePath ? home : undefined} />
@@ -36,7 +37,7 @@ export default function SiteHeader({ locale, service, document, page, contactAct
           <ul aria-label={t.nav.pages}>
             <li><a href={home} aria-current={!pagePath ? 'page' : undefined}>{t.nav.home}</a></li>
             <li><a href={`${home}#process`}>{t.nav.process}</a></li>
-            <li><a href={`${home}#work`}>{t.work.title}</a></li>
+            <li><a href={workPath(locale)} aria-current={page === workPage ? 'page' : undefined}>{t.work.title}</a></li>
             <li><a href={service ? '#contact' : `${home}#contact`}>{t.nav.contact}</a></li>
           </ul>
           <p className="site-menu-label mono">{legal.navigation}</p>
