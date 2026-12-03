@@ -2,7 +2,7 @@ import HeroSky from '@/components/HeroSky';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import { localePath, messages } from '@/lib/i18n';
-import { albinaName, albinaPath, albinaScreenshots, workPage } from '@/lib/work';
+import { albinaHomeScreens, albinaName, albinaPath, albinaScreenshots, workPage } from '@/lib/work';
 import './ServicePage.css';
 import './WorkSection.css';
 
@@ -30,7 +30,7 @@ export default function WorkIndexPage({ locale }) {
               <p className="work-description">{work.description}</p>
               <span className="work-card-action" id="albina-preview-action">{work.openCase} <span aria-hidden="true">↗</span></span>
             </div>
-            <img src={`${albinaScreenshots}/after-desktop.webp`} width="1440" height="900" decoding="async" alt="" />
+            <img src={`${albinaScreenshots}/${albinaHomeScreens.after}-desktop.webp`} width="1440" height="900" decoding="async" alt="" />
           </a>
         </div>
       </div>

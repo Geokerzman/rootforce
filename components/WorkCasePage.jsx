@@ -7,7 +7,7 @@ import SiteHeader from '@/components/SiteHeader';
 import VisualEffects from '@/components/VisualEffects';
 import { albinaContent } from '@/lib/albina-content';
 import { messages } from '@/lib/i18n';
-import { albinaName, albinaPage, albinaScreenshots, albinaSite, workPath } from '@/lib/work';
+import { albinaHomeScreens, albinaName, albinaPage, albinaScreenshots, workPath } from '@/lib/work';
 import './ServicePage.css';
 import './WorkSection.css';
 
@@ -15,10 +15,11 @@ const projectCounts = [28, 13, 101];
 const featureScreenshots = ['treatments', 'prices', 'studio'];
 
 function HomeScreens({ version, copy }) {
+  const screenshot = `${albinaScreenshots}/${albinaHomeScreens[version]}`;
   return <div className="work-preview">
-    <img className="work-desktop" src={`${albinaScreenshots}/${version}-desktop.webp`} width="1440" height="900"
+    <img className="work-desktop" src={`${screenshot}-desktop.webp`} width="1440" height="900"
       loading={copy ? 'lazy' : undefined} decoding="async" alt={copy ? `${copy[version]} — ${copy.desktop}` : ''} />
-    <img className="work-mobile" src={`${albinaScreenshots}/${version}-mobile.webp`} width="390" height="844"
+    <img className="work-mobile" src={`${screenshot}-mobile.webp`} width="390" height="844"
       loading={copy ? 'lazy' : undefined} decoding="async" alt={copy ? `${copy[version]} — ${copy.mobile}` : ''} />
   </div>;
 }
@@ -40,12 +41,12 @@ export default function WorkCasePage({ locale }) {
               <h1 className="service-display-title" id="albina-title">{albinaName}</h1>
               <p className="service-hero-lead">{work.description}</p>
               <div className="service-hero-actions">
-                <a className="button dark" href={albinaSite}>{content.visit} <span aria-hidden="true">↗</span></a>
-                <a className="service-text-link" href="#comparison">{content.compare} <span aria-hidden="true">↓</span></a>
+                <a className="button dark" href="#comparison">{content.compare} <span aria-hidden="true">↓</span></a>
+                <a className="service-text-link" href="#experience-title">{content.explore} <span aria-hidden="true">↓</span></a>
               </div>
             </div>
             <div className="service-board work-hero-board" aria-hidden="true">
-              <div className="service-board-bar mono"><span>albina-new.rootforce.dev</span><span>− &nbsp; □ &nbsp; ×</span></div>
+              <div className="service-board-bar mono"><span>{albinaName}</span><span>− &nbsp; □ &nbsp; ×</span></div>
               <div className="work-hero-preview"><HomeScreens version="after" /></div>
             </div>
           </div>
@@ -87,15 +88,19 @@ export default function WorkCasePage({ locale }) {
         <div className="work-inner">
           <h2 id="experience-title">{content.explore}</h2>
           {content.features.map((feature, index) => <article className="work-feature" key={feature.title}>
-            <div>
+            <div className="work-feature-copy">
               <h3>{feature.title}</h3>
               <p>{feature.description}</p>
             </div>
-            <figure>
-              <img src={`${albinaScreenshots}/${featureScreenshots[index]}.webp`} width="1440" height="900"
-                loading="lazy" decoding="async" alt="" />
-              <figcaption className="mono">{feature.caption}</figcaption>
-            </figure>
+            <div className="work-comparison">
+              {['before', 'after'].map(version => {
+                const image = `${albinaScreenshots}/${featureScreenshots[index]}-${version === 'before' ? 'original' : 'current'}.webp`;
+                return <figure className={`work-feature-screen work-feature-screen--${version}`} key={version}>
+                  <figcaption><strong className="mono">{work[version]}</strong>{feature[version]}</figcaption>
+                  <img src={image} width="1440" height="900" loading="lazy" decoding="async" alt="" />
+                </figure>;
+              })}
+            </div>
           </article>)}
         </div>
       </section>
