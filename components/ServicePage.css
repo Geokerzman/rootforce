@@ -185,7 +185,7 @@
 .service-hero .button { background: #e9eaec; color: var(--ink); }
 .service-page .service-board { color: var(--ink); transform: none; box-shadow: none; padding: 0; border: 1px solid #6f6f70; }
 .service-page .service-board-art { background: #eae8e2; }
-.service-board-art .ascii-mark { width: 180px; }
+.service-board-art .service-object { width: 220px; color: var(--ink); opacity: 1; }
 .service-principles { background: var(--accent); color: var(--ink); }
 .service-principle-index { color: inherit; }
 .service-page .service-contact .garden-copy { padding-inline: 6%; }

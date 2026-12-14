@@ -3,6 +3,7 @@ import MotionControl from '@/components/MotionControl';
 import AsciiMark from '@/components/AsciiMark';
 import Brief from '@/components/Brief';
 import ServiceIcon from '@/components/ServiceIcon';
+import ServiceIcon3D from '@/components/ServiceIcon3D';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import StructuredData from '@/components/StructuredData';
@@ -46,7 +47,7 @@ export default function ServicePage({ locale, slug }) {
             <div className="service-board" aria-hidden="true">
               <div className="service-board-bar mono"><span>~/rootforce — {slug}</span><span>− &nbsp; □ &nbsp; ×</span></div>
               <div className="service-board-art">
-                <AsciiMark />
+                <ServiceIcon3D glyph={t.studio.services.find(service => service.slug === slug)?.glyph} />
                 <span className="service-board-corner mono">{number(index)} / RF</span>
                 <BrandMark className="service-board-brand" />
               </div>
