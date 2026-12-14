@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  experimental: { globalNotFound: true },
   output: 'export',
   trailingSlash: true,
 };

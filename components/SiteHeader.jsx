@@ -19,6 +19,11 @@ export default function SiteHeader({ locale, service, document, page, contactAct
     <nav className={document ? 'legal-header-nav' : undefined} aria-label={t.navigation}>
       {service && <a className="service-header-home" href={`${home}#approach`}>{serviceUi[locale].back}</a>}
       {document && <a className="legal-home-link" href={home}>{legal.homeShort}</a>}
+      {variant === 'landing' && <div className="landing-shortcuts">
+        <a href="#approach">{t.nav.services}</a>
+        <a href="#process">{t.nav.process}</a>
+        <a href="#work">{t.work.title}</a>
+      </div>}
       {contactAction}
       <LanguageSelect locale={locale} label={t.language} pagePath={pagePath} />
       <NavigationMenu label={t.nav.menu}>

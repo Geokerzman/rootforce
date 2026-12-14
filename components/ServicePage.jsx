@@ -1,16 +1,14 @@
 import BrandMark from '@/components/BrandMark';
+import MotionControl from '@/components/MotionControl';
+import AsciiMark from '@/components/AsciiMark';
 import Brief from '@/components/Brief';
-import Cloudscape from '@/components/Cloudscape';
-import Flowers from '@/components/Flowers';
-import HeroSky from '@/components/HeroSky';
 import ServiceIcon from '@/components/ServiceIcon';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
-import VisualEffects from '@/components/VisualEffects';
 import StructuredData from '@/components/StructuredData';
 import { serviceStructuredData } from '@/lib/structured-data';
 import { localePath, messages } from '@/lib/i18n';
-import { serviceGlyphs, servicePages, servicePath, serviceSlugs, serviceUi } from '@/lib/services';
+import { servicePages, servicePath, serviceSlugs, serviceUi } from '@/lib/services';
 import './ServicePage.css';
 
 const number = index => String(index + 1).padStart(2, '0');
@@ -29,7 +27,7 @@ export default function ServicePage({ locale, slug }) {
     <SiteHeader locale={locale} service={slug} contactAction={<a className="nav-cta" href="#contact">{t.nav.contact}</a>} />
     <main>
       <section className="hero service-hero" id="home">
-        <HeroSky priority />
+
         <div className="service-hero-inner">
           <nav className="service-breadcrumb mono" aria-label={{ en: 'Breadcrumb', de: 'Brotkrumennavigation', ru: 'Навигационная цепочка' }[locale]}>
             <a href={home}>{t.nav.home}</a><span aria-hidden="true">/</span><span aria-current="page">{content.name}</span>
@@ -48,8 +46,7 @@ export default function ServicePage({ locale, slug }) {
             <div className="service-board" aria-hidden="true">
               <div className="service-board-bar mono"><span>~/rootforce — {slug}</span><span>− &nbsp; □ &nbsp; ×</span></div>
               <div className="service-board-art">
-                <div className="service-orbit service-orbit-one" /><div className="service-orbit service-orbit-two" />
-                <span className="service-board-symbol"><ServiceIcon glyph={serviceGlyphs[slug]} size={100} /></span>
+                <AsciiMark />
                 <span className="service-board-corner mono">{number(index)} / RF</span>
                 <BrandMark className="service-board-brand" />
               </div>
@@ -57,14 +54,14 @@ export default function ServicePage({ locale, slug }) {
               <div className="service-board-caption mono">{content.tag}</div>
             </div>
           </div>
-          <div className="hero-footer mono service-hero-footer"><span>{content.tag}</span><span>{t.hero.motto}</span><button className="motion-toggle" type="button" aria-pressed="true">{t.motion.active}</button></div>
+          <div className="hero-footer mono service-hero-footer"><span>{content.tag}</span><span>{t.hero.motto}</span><MotionControl labels={t.motion} /></div>
         </div>
       </section>
 
       <div className="service-principles mono">{ui.principles.map((text, i) => <span key={text}><span className="service-principle-index">{number(i)}</span>{text}</span>)}</div>
 
       <section className="approach service-scope" id="scope">
-        <HeroSky />
+
         <div className="service-section-top mono"><span>01 / {ui.scope}</span><span>ROOTFORCE / DIGITAL CRAFT</span></div>
         <div className="service-problem"><p className="service-kicker mono">{content.name}</p><h2>{content.problemTitle}</h2><p>{content.problem}</p></div>
         <div className="service-scope-grid">
@@ -97,16 +94,17 @@ export default function ServicePage({ locale, slug }) {
       </section>
 
       <section className="garden service-contact" id="contact">
-        <Cloudscape />
+        <AsciiMark />
+
         <div className="section-label mono"><span>04 / {t.contact.note}</span><span>{t.contact.care}</span></div>
         <div className="garden-copy">
           <p className="eyebrow mono">{ui.briefTitle}</p><h2>{ui.contactTitle}</h2><p>{ui.contactText}</p>
           <Brief labels={t.brief} locale={locale} />
         </div>
-        <Flowers />
+
         <SiteFooter locale={locale} document="service" />
       </section>
     </main>
-    <VisualEffects labels={t.motion} />
+
   </div>;
 }

@@ -1,10 +1,8 @@
+import MotionControl from '@/components/MotionControl';
+import AsciiMark from '@/components/AsciiMark';
 import Brief from '@/components/Brief';
-import Cloudscape from '@/components/Cloudscape';
-import Flowers from '@/components/Flowers';
-import HeroSky from '@/components/HeroSky';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
-import VisualEffects from '@/components/VisualEffects';
 import { albinaContent } from '@/lib/albina-content';
 import { messages } from '@/lib/i18n';
 import { albinaHomeScreens, albinaName, albinaPage, albinaScreenshots, workPath } from '@/lib/work';
@@ -32,7 +30,7 @@ export default function WorkCasePage({ locale }) {
     <SiteHeader locale={locale} page={albinaPage} contactAction={<a className="nav-cta" href="#contact">{nav.contact}</a>} />
     <main>
       <section className="hero service-hero" aria-labelledby="albina-title">
-        <HeroSky priority />
+
         <div className="service-hero-inner">
           <a className="work-back mono" href={workPath(locale)}><span aria-hidden="true">←</span> {work.title}</a>
           <div className="service-hero-grid">
@@ -52,13 +50,13 @@ export default function WorkCasePage({ locale }) {
           </div>
           <div className="hero-footer mono service-hero-footer">
             <span>Next.js / React / Payload CMS</span>
-            <button className="motion-toggle" type="button" aria-pressed="true">{motion.active}</button>
+            <MotionControl labels={motion} />
           </div>
         </div>
       </section>
 
       <section className="approach service-scope work-case-scope" aria-labelledby="brief-heading">
-        <HeroSky />
+
         <div className="work-inner">
           <div className="service-problem">
             <p className="service-kicker mono">{content.briefLabel}</p>
@@ -97,8 +95,10 @@ export default function WorkCasePage({ locale }) {
               </div>
               <div className={isStudio ? 'work-comparison work-comparison--studio' : 'work-comparison'}>
                 {['before', 'after'].map(version => {
-                  const image = `${albinaScreenshots}/${screenshot}-${version === 'before' ? 'original' : 'current'}.webp`;
-                  const height = isStudio && version === 'after' ? 2954 : 900;
+                  const isFullStudio = isStudio && version === 'after';
+                  const suffix = isFullStudio ? 'current-full' : version === 'before' ? 'original' : 'current';
+                  const image = `${albinaScreenshots}/${screenshot}-${suffix}.webp`;
+                  const height = isFullStudio ? 2954 : 900;
                   return <figure className={`work-feature-screen work-feature-screen--${version}`} key={version}>
                     <figcaption><strong className="mono">{work[version]}</strong>{feature[version]}</figcaption>
                     <img src={image} width="1440" height={height} loading="lazy" decoding="async" alt="" />
@@ -123,15 +123,16 @@ export default function WorkCasePage({ locale }) {
       </section>
 
       <section className="garden service-contact" id="contact">
-        <Cloudscape />
+        <AsciiMark />
+
         <div className="garden-copy">
           <h2>{content.contact}</h2>
           <Brief labels={brief} locale={locale} />
         </div>
-        <Flowers />
+
         <SiteFooter locale={locale} />
       </section>
     </main>
-    <VisualEffects labels={motion} />
+
   </div>;
 }

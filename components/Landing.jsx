@@ -1,13 +1,10 @@
+import AsciiMark from '@/components/AsciiMark';
+import MotionControl from '@/components/MotionControl';
 import Brief, { BriefTrigger } from '@/components/Brief';
-import BrandMark from '@/components/BrandMark';
-import Cloudscape from '@/components/Cloudscape';
-import Flowers from '@/components/Flowers';
-import HeroSky from '@/components/HeroSky';
+import './Landing.css';
 import ServiceIcon from '@/components/ServiceIcon';
-import SunArt from '@/components/SunArt';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
-import VisualEffects from '@/components/VisualEffects';
 import WorkSection from '@/components/WorkSection';
 import { messages } from '@/lib/i18n';
 import { servicePath } from '@/lib/services';
@@ -21,46 +18,31 @@ function Lines({ lines }) {
 
 export default function Landing({ locale }) {
   const t = messages[locale];
-  const [titleStart, titleMiddle, titleEnd] = t.hero.title;
-  const lastWordStart = titleEnd.lastIndexOf(' ') + 1;
-
   return <Brief labels={t.brief} locale={locale}>
     <StructuredData data={homeStructuredData(locale)} />
     <SiteHeader locale={locale} contactAction={
       <BriefTrigger className="nav-cta">{t.nav.contact} <span aria-hidden="true">↗</span></BriefTrigger>
     } />
     <main>
-      <section id="home" className="hero home-hero">
-        <div className="hero-backdrop" aria-hidden="true">
-          <canvas className="hero-saturn" />
+      <section id="home" className="signal-hero">
+        <div className="signal-frame">
+          <div className="signal-stage">
+            <AsciiMark />
+            <span className="signal-caption mono">[ FIG. 01 ]<br />ROOTFORCE / ASCII</span>
+            <div className="signal-name">rootforce</div>
+          </div>
+          <h1>{t.hero.intro}</h1>
+          <div className="signal-actions">
+            <BriefTrigger className="button light">{t.nav.contact} ↗</BriefTrigger>
+            <a className="button outline" href="#approach">{t.hero.cta} ↓</a>
+          </div>
+          <div className="signal-foot mono"><span>[ {t.hero.journey} ]</span><MotionControl labels={t.motion} /></div>
         </div>
-        <div className="hero-top mono"><span><i className="dot" />{t.hero.studio}</span><span>{t.hero.journey}</span></div>
-        <div className="window">
-          <div className="window-title mono"><span>~/rootforce — {t.hero.terminal}</span><span aria-hidden="true">− &nbsp; □ &nbsp; ×</span></div>
-          <div className="window-body mono"><Lines lines={t.hero.window} /> <span className="blink" aria-hidden="true">▌</span></div>
-        </div>
-        <div className="hero-copy">
-          <p className="eyebrow mono">{t.hero.eyebrow}</p>
-          <h1 className="hero-title">
-            {titleStart}{' '}<br />{titleMiddle}
-            <span className="serif">{titleEnd.slice(0, lastWordStart)}<span className="hero-title-end">
-              {titleEnd.slice(lastWordStart)}<BrandMark className="hero-brand-mark" />
-            </span></span>
-          </h1>
-          <p className="hero-offer">{t.hero.offer}</p>
-          <div className="hero-bottom"><p><Lines lines={t.hero.description} /></p><a className="button dark" href="#approach">{t.hero.cta}<span>↓</span></a></div>
-        </div>
-        <div className="hero-footer mono"><span>{t.hero.chapter}</span><span>{t.hero.motto}</span><a href="#approach">{t.hero.scroll}</a><button className="motion-toggle" type="button" aria-pressed="true">{t.motion.active}</button></div>
       </section>
       <section id="approach" className="approach studio">
-        <HeroSky />
         <div className="section-label mono"><span>{t.studio.chapter}</span><span>{t.studio.craft}</span></div>
-        <div className="studio-intro">
+        <div className="studio-intro"><AsciiMark />
           <div><p className="mono studio-kicker">{t.studio.kicker}</p><h2>{t.studio.title[0]}<br />{t.studio.title[1]}<span>{t.studio.title[2]}</span></h2><p className="studio-lead"><Lines lines={t.studio.lead} /></p></div>
-          <div className="seed-art" aria-hidden="true">
-            <SunArt />
-            <span className="mono">{t.studio.seed}</span>
-          </div>
         </div>
         <div className="studio-services">
           <div className="services-label mono">{t.studio.servicesLabel}<span>↓</span></div>
@@ -79,7 +61,7 @@ export default function Landing({ locale }) {
       </section>
       <WorkSection locale={locale} />
       <section id="contact" className="garden">
-        <Cloudscape />
+        <AsciiMark />
         <div className="section-label mono"><span>{t.contact.chapter}</span><span>{t.contact.care}</span></div>
         <div className="garden-copy">
           <p className="eyebrow">{t.contact.eyebrow}</p>
@@ -88,10 +70,9 @@ export default function Landing({ locale }) {
           <BriefTrigger className="button dark" id="brief-open">{t.brief.open} <span aria-hidden="true">↗</span></BriefTrigger>
           <span className="garden-note mono">{t.contact.note}</span>
         </div>
-        <Flowers />
         <SiteFooter locale={locale} />
       </section>
     </main>
-    <VisualEffects labels={t.motion} />
+
   </Brief>;
 }

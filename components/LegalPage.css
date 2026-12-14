@@ -1,12 +1,12 @@
 .legal-page {
   min-height: 100svh;
-  background: #edf1de;
-  color: #293526;
+  background: #f7f6f1;
+  color: #181819;
 }
 
 .legal-header {
-  background: #edf1de;
-  border-bottom: 1px solid #35412c30;
+  background: #f7f6f1;
+  border-bottom: 1px solid #29292b30;
 }
 
 .legal-header .legal-header-nav {
@@ -40,7 +40,7 @@
   margin: 44px 0 20px;
   font-size: 11px;
   line-height: 1.6;
-  color: #526047;
+  color: #585856;
 }
 
 .legal-intro h1 {
@@ -66,7 +66,7 @@
   margin: 20px 0 0;
   font-size: 14px;
   line-height: 1.7;
-  color: #526047;
+  color: #585856;
 }
 
 .legal-layout {
@@ -90,7 +90,7 @@
   margin: 0 0 18px;
   font-size: 11px;
   text-transform: uppercase;
-  color: #526047;
+  color: #585856;
 }
 
 .legal-contents {
@@ -104,7 +104,7 @@
 }
 
 .legal-contents li {
-  border-top: 1px solid #35412c25;
+  border-top: 1px solid #29292b25;
 }
 
 .legal-contents li a {
@@ -122,7 +122,7 @@
   flex-shrink: 0;
   font-family: var(--font-mono), monospace;
   font-size: 11px;
-  color: #526047;
+  color: #585856;
 }
 
 .legal-contents a:hover,
@@ -163,8 +163,8 @@
 .legal-summary {
   padding: 28px;
   margin-bottom: 40px;
-  border: 1px solid #35412c40;
-  background: #f8faef80;
+  border: 1px solid #29292b40;
+  background: #ffffff80;
 }
 
 .legal-summary h2 {
@@ -178,14 +178,14 @@
 
 .legal-section {
   padding: 36px 0;
-  border-top: 1px solid #35412c35;
+  border-top: 1px solid #29292b35;
 }
 
 .legal-section-number {
   display: block;
   margin-bottom: 16px;
   font-size: 12px;
-  color: #526047;
+  color: #585856;
 }
 
 .legal-contact,
@@ -231,7 +231,7 @@
   margin-top: 28px;
   padding: 24px;
   border-left: 3px solid #6f815b;
-  background: #f8faef80;
+  background: #ffffff80;
 }
 
 .legal-callout h3 {
@@ -273,8 +273,8 @@
   .legal-mobile-contents {
     display: block;
     margin-bottom: 32px;
-    border-top: 1px solid #35412c35;
-    border-bottom: 1px solid #35412c35;
+    border-top: 1px solid #29292b35;
+    border-bottom: 1px solid #29292b35;
   }
 
   .legal-mobile-contents summary {
@@ -285,7 +285,7 @@
   }
 
   .legal-mobile-contents summary:focus-visible {
-    outline: 3px solid #77933c;
+    outline: 3px solid #a13a29;
     outline-offset: 4px;
   }
 
@@ -374,3 +374,12 @@
     break-after: avoid;
   }
 }
+
+.legal-page .legal-main { max-width: none; padding: 0; }
+.legal-intro { padding: clamp(110px,10vw,155px) 7% 55px; background: #141518; color: #e9eaec; }
+.legal-intro h1 { font-size: clamp(42px,7vw,100px); font-weight: 350; }
+.legal-intro .legal-kicker { color: #ff9a83; }
+.legal-intro .legal-updated { color: #c3c4c7; }
+.legal-layout { max-width: 1440px; margin: 0 auto; padding: clamp(35px,6vw,88px) 6%; }
+.legal-section-number { color: #a13a29; }
+@media print { .legal-intro { padding: 0; background: white; color: black; } }

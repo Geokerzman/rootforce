@@ -1,4 +1,3 @@
-import HeroSky from '@/components/HeroSky';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import { localePath, messages } from '@/lib/i18n';
@@ -14,7 +13,7 @@ export default function WorkIndexPage({ locale }) {
     <SiteHeader locale={locale} page={workPage} contactAction={<a className="nav-cta" href={`${home}#contact`}>{nav.contact}</a>} />
     <main>
       <section className="hero service-hero">
-        <HeroSky priority />
+
         <div className="service-hero-inner work-index-heading">
           <a className="work-back mono" href={home}><span aria-hidden="true">←</span> {nav.home}</a>
           <h1 className="service-display-title">{work.title}</h1>

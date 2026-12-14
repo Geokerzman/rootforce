@@ -1,5 +1,5 @@
 import { messages } from '@/lib/i18n';
-import { workPath } from '@/lib/work';
+import { albinaName, albinaPath, albinaScreenshots, workPath } from '@/lib/work';
 import './WorkSection.css';
 
 export default function WorkSection({ locale }) {
@@ -12,5 +12,9 @@ export default function WorkSection({ locale }) {
       </div>
       <a className="button dark" href={workPath(locale)}>{copy.openIndex} <span aria-hidden="true">↗</span></a>
     </div>
+    <a className="work-featured" href={albinaPath(locale)}>
+      <img src={albinaScreenshots + '/home-current-desktop.webp'} alt="" loading="lazy" />
+      <div><p className="mono">{copy.projectType}</p><h3>{albinaName}</h3><span>{copy.openCase} ↗</span></div>
+    </a>
   </section>;
 }

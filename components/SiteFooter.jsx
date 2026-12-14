@@ -9,7 +9,7 @@ export default function SiteFooter({ locale, document }) {
 
   return <footer className="site-footer">
     <div className="footer-main">
-      <Brand label={t.homeLabel} href={home} />
+      <Brand label={t.homeLabel} href={localePath(locale)} />
       <span className="footer-tagline">{t.contact.footer}</span>
       <a className="footer-home" href={home}>{document ? `← ${ui.home}` : t.contact.top}</a>
       <span className="mono">© 2026</span>
