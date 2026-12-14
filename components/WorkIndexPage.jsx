@@ -1,3 +1,4 @@
+import ArrowUpRight from '@/components/ArrowUpRight';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import { localePath, messages } from '@/lib/i18n';
@@ -27,7 +28,7 @@ export default function WorkIndexPage({ locale }) {
               <p className="work-project-type mono">{work.projectType}</p>
               <h2 id="albina-preview-title">{albinaName}</h2>
               <p className="work-description">{work.description}</p>
-              <span className="work-card-action" id="albina-preview-action">{work.openCase} <span aria-hidden="true">↗</span></span>
+              <span className="work-card-action" id="albina-preview-action">{work.openCase} <ArrowUpRight /></span>
             </div>
             <img src={`${albinaScreenshots}/${albinaHomeScreens.after}-desktop.webp`} width="1440" height="900" decoding="async" alt="" />
           </a>
