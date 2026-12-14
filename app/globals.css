@@ -80,7 +80,7 @@ dialog .close { position: absolute; top: 2px; right: 6px; min-width: 40px; min-h
 dialog .button { justify-self: start; border-radius: 0; font: 12px var(--font-mono); letter-spacing: .08em; text-transform: uppercase; min-height: 52px; }
 .brief-privacy { font-size: 13px; color: #545451; }
 .brief-privacy a { text-decoration: underline; }
-@media (max-width: 850px) { .landing-shortcuts, .site-header nav .service-header-home { display: none; } }
+@media (max-width: 850px) { .landing-shortcuts { display: none; } }
 @media (max-width: 700px) {
   .site-header .legal-home-link { display: none !important; }
   .site-footer .footer-home { margin-left: 0; }
