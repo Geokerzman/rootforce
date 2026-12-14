@@ -29,11 +29,7 @@ h2 { font-size: clamp(36px, 5.4vw, 82px); line-height: 1.02; margin: 0; }
 .brand-symbol { width: 30px; height: 30px; color: var(--accent); }
 .brand-wordmark { font-size: 24px; font-weight: 550; letter-spacing: -.065em; }
 .brand small { font-size: .62em; }
-header.site-header { position: fixed; left: 50%; top: 26px; transform: translateX(-50%); z-index: 10; display: flex; align-items: center; gap: 22px; width: max-content; max-width: calc(100% - 28px); padding: 5px 8px 5px 17px; background: #212225f5; color: #eee; border: 1px solid #47484a; border-radius: 40px; }
-.site-header > nav, .landing-shortcuts { display: flex; gap: 18px; align-items: center; font-size: 14px; }
-.site-header nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .language-select { position: relative; }
-.language-select select { appearance: none; background: transparent; padding: 10px 16px 10px 0; border: 0; font-size: 13px; }
 .language-select option { color: #111; background: white; }
 .language-select > span { position: absolute; right: 0; top: 50%; transform: translateY(-55%); pointer-events: none; }
 .ascii-object { display: block; container-type: inline-size; aspect-ratio: calc(var(--cols) * .6) / var(--rows); pointer-events: none; user-select: none; }
@@ -86,11 +82,8 @@ dialog .button { justify-self: start; border-radius: 0; font: 12px var(--font-mo
 .brief-privacy a { text-decoration: underline; }
 @media (max-width: 850px) { .landing-shortcuts, .site-header nav .service-header-home { display: none; } }
 @media (max-width: 700px) {
-  header.site-header { top: 14px; gap: 12px; padding-left: 12px; }
-  .site-header > nav { gap: 8px; }
   .site-header .legal-home-link { display: none !important; }
   .site-footer .footer-home { margin-left: 0; }
-  .brand-wordmark { font-size: 21px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .motion-toggle { display: none; }
