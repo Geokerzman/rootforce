@@ -1,3 +1,4 @@
+import ArrowUpRight from '@/components/ArrowUpRight';
 import BrandMark from '@/components/BrandMark';
 import MotionControl from '@/components/MotionControl';
 import AsciiMark from '@/components/AsciiMark';
@@ -40,7 +41,7 @@ export default function ServicePage({ locale, slug }) {
               <HeroTitle className="service-display-title">{content.headline || <>{content.title[0]}<br /><span>{content.title[1]}</span></>}</HeroTitle>
               <p className="service-hero-lead">{content.intro}</p>
               <div className="service-hero-actions">
-                <a className="button dark" href="#contact">{ui.discuss}<span aria-hidden="true">↗</span></a>
+                <a className="button dark" href="#contact">{ui.discuss}<ArrowUpRight /></a>
                 <a className="service-text-link" href="#scope">{ui.explore}<span aria-hidden="true">↓</span></a>
               </div>
             </div>

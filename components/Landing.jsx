@@ -1,3 +1,4 @@
+import ArrowUpRight from '@/components/ArrowUpRight';
 import AsciiMark from '@/components/AsciiMark';
 import AsciiObject from '@/components/AsciiObject';
 import MotionControl from '@/components/MotionControl';
@@ -34,7 +35,7 @@ export default function Landing({ locale }) {
   return <Brief labels={t.brief} locale={locale}>
     <StructuredData data={homeStructuredData(locale)} />
     <SiteHeader locale={locale} contactAction={
-      <BriefTrigger className="nav-cta">{t.nav.contact} <span aria-hidden="true">↗</span></BriefTrigger>
+      <BriefTrigger className="nav-cta">{t.nav.contact} <ArrowUpRight /></BriefTrigger>
     } />
     <main className="rf">
       <section id="home" className="rf-hero">
@@ -49,7 +50,7 @@ export default function Landing({ locale }) {
           </div>
           <h1>{t.hero.intro}</h1>
           <div className="rf-actions">
-            <BriefTrigger className="button light">{t.nav.contact} <span aria-hidden="true">↗</span></BriefTrigger>
+            <BriefTrigger className="button light">{t.nav.contact} <ArrowUpRight /></BriefTrigger>
             <a className="button outline" href="#services">{t.hero.cta} <span aria-hidden="true">↓</span></a>
           </div>
           <div className="rf-hero-foot mono">
@@ -113,7 +114,7 @@ export default function Landing({ locale }) {
         <div className="rf-principle-copy">
           <p className="rf-label-inline mono">{t.hero.motto}</p>
           <p className="rf-principle-text">{t.studio.outro[0]} <span>{t.studio.outro[1]}</span></p>
-          <a href="#contact" className="rf-principle-link mono">{t.studio.cta} <span aria-hidden="true">↗</span></a>
+          <a href="#contact" className="rf-principle-link mono">{t.studio.cta} <ArrowUpRight /></a>
         </div>
       </section>
 
@@ -139,7 +140,7 @@ export default function Landing({ locale }) {
             <ol className="rf-brief-fields">
               {[t.brief.project, t.brief.email, t.brief.idea].map((field, index) => <li key={field}><span className="mono">{String(index + 1).padStart(2, '0')}</span>{field}</li>)}
             </ol>
-            <BriefTrigger className="button dark" id="brief-open">{t.brief.open} <span aria-hidden="true">↗</span></BriefTrigger>
+            <BriefTrigger className="button dark" id="brief-open">{t.brief.open} <ArrowUpRight /></BriefTrigger>
           </div>
         </div>
         <SiteFooter locale={locale} />
