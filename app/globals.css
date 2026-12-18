@@ -64,7 +64,7 @@ footer.site-footer { position: relative; overflow: hidden; padding: clamp(36px, 
 .site-footer .footer-legal { justify-content: flex-start; gap: 6px 28px; margin-top: clamp(32px, 4.5vw, 64px); padding: 14px 0; border-top: 1px solid #e9eaec24; color: #9a9da4; text-transform: uppercase; }
 .site-footer .footer-legal a { padding-block: 10px; }
 .site-footer .footer-home { margin-left: auto; color: #e9eaec; }
-.footer-wordmark { height: .5em; margin: 0 -1%; text-align: center; font-size: clamp(96px, 26vw, 420px); line-height: .78; font-weight: 200; letter-spacing: -.055em; color: #e4e5e8; white-space: nowrap; }
+.footer-wordmark { pointer-events: none; user-select: none; height: .5em; margin: 0 -1%; text-align: center; font-size: clamp(96px, 26vw, 420px); line-height: .78; font-weight: 200; letter-spacing: -.055em; color: #e4e5e8; white-space: nowrap; }
 footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
 dialog { width: min(560px,94vw); max-height: 90dvh; padding: 0 clamp(24px,4vw,44px) clamp(24px,4vw,40px); border: 1px solid var(--ink); background: #fffef9; color: var(--ink); box-shadow: 14px 14px 0 #0006; }
 dialog::before { content: '~/rootforce — brief'; display: block; margin: 0 calc(-1 * clamp(24px,4vw,44px)) 22px; padding: 10px 14px; background: var(--ink); color: var(--paper); font: 11px/1.5 var(--font-mono); letter-spacing: .06em; }
