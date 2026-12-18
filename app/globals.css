@@ -60,6 +60,7 @@ footer.site-footer { position: relative; overflow: hidden; padding: clamp(36px, 
 .footer-columns > div { display: grid; align-content: start; gap: 2px; }
 .footer-columns p { margin: 0 0 8px; color: #9a9da4; text-transform: uppercase; }
 .footer-columns a { padding: 6px 0; font-size: 15px; }
+.footer-social { display: inline-flex; align-items: center; gap: 8px; }
 .site-footer .footer-legal { justify-content: flex-start; gap: 6px 28px; margin-top: clamp(32px, 4.5vw, 64px); padding: 14px 0; border-top: 1px solid #e9eaec24; color: #9a9da4; text-transform: uppercase; }
 .site-footer .footer-legal a { padding-block: 10px; }
 .site-footer .footer-home { margin-left: auto; color: #e9eaec; }

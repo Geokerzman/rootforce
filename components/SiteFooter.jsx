@@ -28,6 +28,15 @@ export default function SiteFooter({ locale, document }) {
           <a href={workPath(locale)}>{t.work.title}</a>
           <a href={`${root}#contact`}>{t.nav.contact}</a>
         </div>
+        <div>
+          <p className="mono">{t.nav.socialMedia}</p>
+          <a className="footer-social" href="https://www.linkedin.com/company/rootforce-dev" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path fillRule="evenodd" d="M2 0h20a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2ZM5.3 3.2a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 1 0 0-4.2ZM3.5 9v11.5h3.6V9Zm5.8 0v11.5h3.6v-5.7c0-1.5.3-2.9 2.1-2.9s1.9 1.6 1.9 3v5.6h3.6v-6.3c0-3.1-.7-5.5-4.3-5.5-1.7 0-2.9.9-3.4 1.9V9Z" />
+            </svg>
+            LinkedIn
+          </a>
+        </div>
       </nav>
     </div>
     <nav className="footer-legal mono" aria-label={ui.navigation}>
