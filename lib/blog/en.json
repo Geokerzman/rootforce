@@ -12,7 +12,25 @@
           "Imagine a course platform that grants access when the buyer returns from checkout. It works perfectly in a recorded demo. A real buyer pays on their phone and closes the tab. The money arrives. The lesson stays locked.",
           "Ask the developer to trace a single order through the payment provider, your order record and the permission to view the course. If the third step depends on the customer returning, sending another confirmation email won’t fix it."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Order trace",
+          "steps": [
+            {
+              "label": "Payment",
+              "text": "Provider confirms the charge."
+            },
+            {
+              "label": "Order",
+              "text": "Server records the purchase."
+            },
+            {
+              "label": "Access",
+              "text": "Buyer opens the course."
+            }
+          ],
+          "footer": "Match all three by order ID"
+        }
       },
       {
         "heading": "Can the same event arrive twice?",
@@ -91,7 +109,15 @@
         "paragraphs": [
           "Suppose there is one calendar and one place that confirms bookings. Allow eight hours to change the reservation logic, six for concurrent booking and cancellation tests and four for deployment and verification. Ask who will contact customers with existing clashes."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Repair budget",
+          "calculator": "repair",
+          "labels": [
+            "Diagnosis only",
+            "Diagnosis and repair"
+          ]
+        }
       },
       {
         "heading": "Why one developer quotes an evening and another quotes a week",
@@ -165,7 +191,25 @@
           "Create two fictional companies in a staging environment. Give both a project called May. Add a sample invoice to one. Ask a colleague to switch organisations, search for May and export the results. Each export should contain only the records that person is allowed to see.",
           "If you use Supabase, include database row policies and file storage permissions in the review. Lovable’s security checks are a useful starting point. Only your team knows whether a contractor should see that invoice."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Workspace isolation",
+          "steps": [
+            {
+              "label": "Team A",
+              "text": "Add an invoice to May."
+            },
+            {
+              "label": "Team B",
+              "text": "Create another May project."
+            },
+            {
+              "label": "Export",
+              "text": "Only Team A sees the invoice."
+            }
+          ],
+          "footer": "Repeat with roles reversed"
+        }
       },
       {
         "heading": "Try the email nobody wants to send",
@@ -262,7 +306,25 @@
           "Check upload size, file type and storage restrictions.",
           "Restore a backup into an isolated environment and verify a sample record.",
           "Rehearse an incident alert, including who can suspend the affected feature."
-        ]
+        ],
+        "diagram": {
+          "title": "Removing a member",
+          "steps": [
+            {
+              "label": "Before",
+              "text": "Both members receive reports."
+            },
+            {
+              "label": "Removal",
+              "text": "Revoke one membership."
+            },
+            {
+              "label": "Next send",
+              "text": "Only the active member gets mail."
+            }
+          ],
+          "footer": "Check the next two deliveries"
+        }
       },
       {
         "heading": "How much did the review actually cover?",
@@ -330,7 +392,25 @@
         "paragraphs": [
           "A shop calculates refunds in the checkout, the admin panel and a nightly report. They disagree by one cent. A sensible first purchase is a test covering a discounted order, tax rounding and two partial refunds. Once finance signs off the expected amounts, move the calculation into one place."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Refund rehearsal",
+          "steps": [
+            {
+              "label": "Purchase",
+              "text": "Save the original discount."
+            },
+            {
+              "label": "Return",
+              "text": "Apply the rule for that order."
+            },
+            {
+              "label": "Review",
+              "text": "Compare totals with finance."
+            }
+          ],
+          "footer": "Resolve each difference"
+        }
       },
       {
         "heading": "When the data itself is the problem",
@@ -401,7 +481,25 @@
         "paragraphs": [
           "Use a recognisable test name. Check the inbox, spam folder, CRM owner and reply address. Try replying. A form can show success while routing every request to an old employee. Record when the message appears and who is expected to answer."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Test enquiry",
+          "steps": [
+            {
+              "label": "Phone",
+              "text": "Send a named test request."
+            },
+            {
+              "label": "Inbox",
+              "text": "Find it in the right mailbox."
+            },
+            {
+              "label": "Reply",
+              "text": "Check delivery on the phone."
+            }
+          ],
+          "footer": "Record the time to reply"
+        }
       },
       {
         "heading": "Which visitors could become customers?",
@@ -474,7 +572,25 @@
           "Suppose the client approved a quote form that sends leads to a CRM. Give the partner a sample request, mandatory fields and three expected outcomes. The lead arrives, the email is invalid or the CRM is unavailable. Agree what the visitor sees in each case.",
           "Have your frontend team build against sample responses while the partner implements the integration. A change to a field name now has a visible cost and an obvious owner."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Agency pilot",
+          "steps": [
+            {
+              "label": "Frontend",
+              "text": "Submit the selected branch."
+            },
+            {
+              "label": "API",
+              "text": "Map the branch to its CRM code."
+            },
+            {
+              "label": "Sales",
+              "text": "Verify the assigned office."
+            }
+          ],
+          "footer": "Reconcile delayed leads"
+        }
       },
       {
         "heading": "Who picks up the phone?",
@@ -594,7 +710,16 @@
             "Build and operation with no manual corrections",
             "€56,000"
           ]
-        ]
+        ],
+        "diagram": {
+          "title": "Three-year cost",
+          "calculator": "software",
+          "labels": [
+            "Subscription",
+            "With integration",
+            "Custom build"
+          ]
+        }
       },
       {
         "heading": "Put a price on leaving",
@@ -632,7 +757,25 @@
         "paragraphs": [
           "Open last month’s most visited URLs, a link from an old invoice and the QR code on a printed brochure. Check that each lands on the right service. A redirect to the homepage can hide a broken booking journey. Use Search Console to monitor clicks to old and new pages over time."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "First month",
+          "steps": [
+            {
+              "label": "Day 01",
+              "text": "Send and answer a test enquiry."
+            },
+            {
+              "label": "Week 01",
+              "text": "Follow old links and QR codes."
+            },
+            {
+              "label": "Month 01",
+              "text": "Restore a backup on a copy."
+            }
+          ],
+          "footer": "Schedule the next check"
+        }
       },
       {
         "heading": "Who gets the call when bookings disappear?",
@@ -708,7 +851,15 @@
         "paragraphs": [
           "Add 16 hours for an editable service catalogue, 12 to integrate a supplied English translation, 12 to migrate old pages and redirects and eight for training and review. Those 48 extra hours account for the full difference. Translation and photography still need separate budgets."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Website budget",
+          "calculator": "website",
+          "labels": [
+            "Basic site",
+            "Editable bilingual site"
+          ]
+        }
       },
       {
         "heading": "Why page count is a poor predictor of price",
@@ -804,7 +955,25 @@
           "In a demo the builder picks the route. During acceptance the person who will use the software chooses the sequence. Ask finance to bring a redacted example from last month when a customer returned part of an order after the reporting period closed. Walk through it as an ordinary employee. The builder may have permissions the bookkeeper will lack on Monday.",
           "Record the starting data and expected outcome before opening the application. If two managers disagree about when an invoice becomes final, pause there. A developer could faithfully implement either interpretation and still leave one department unable to work."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Test import",
+          "steps": [
+            {
+              "label": "10 rows",
+              "text": "One invoice lacks a number."
+            },
+            {
+              "label": "9 saved",
+              "text": "Upload again without duplicates."
+            },
+            {
+              "label": "10 saved",
+              "text": "Correct the row and retry."
+            }
+          ],
+          "footer": "Verify the invoice total"
+        }
       },
       {
         "heading": "A sample acceptance record",
@@ -881,7 +1050,25 @@
           "A repository link and the revision matching the live app. For Lovable, confirm which GitHub repository is connected.",
           "A list of hosting, database, domain, email and payment owners, with renewal dates.",
           "Environment variable names without secret values, setup instructions and fictional test records."
-        ]
+        ],
+        "diagram": {
+          "title": "First release",
+          "steps": [
+            {
+              "label": "Snapshot",
+              "text": "Record the working revision."
+            },
+            {
+              "label": "Change",
+              "text": "Edit one label in staging."
+            },
+            {
+              "label": "Restore",
+              "text": "Bring the previous label back."
+            }
+          ],
+          "footer": "Hand the steps to a colleague"
+        }
       },
       {
         "heading": "What if all you have is a builder link?",

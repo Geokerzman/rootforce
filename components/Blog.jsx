@@ -1,3 +1,4 @@
+import ArticleBudget from './ArticleBudget';
 import Brief, { BriefTrigger } from './Brief';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
@@ -30,6 +31,25 @@ function Index({ locale, entries, ui }) {
       </a>
     )}</div>
   </>;
+}
+
+function ArticleFigure({ diagram, locale, number }) {
+  const { title, steps, footer, calculator, labels } = diagram;
+  return <figure className="article-figure">
+    <figcaption className="mono"><span>Fig. {number} — {title}</span><span aria-hidden="true">{calculator ? '[ € ]' : '01 → 02 → 03'}</span></figcaption>
+    {calculator
+      ? <ArticleBudget locale={locale} calculator={calculator} labels={labels} />
+      : <div className="article-flow">
+        <div className="flow-steps">
+          {steps.map(({ label, text }, i) => <div className="flow-step" key={label}>
+            <span className="flow-number mono">0{i + 1}</span>
+            <span className="flow-node mono">{label}</span>
+            <p>{text}</p>
+          </div>)}
+        </div>
+        <div className="flow-return mono"><span>{footer}</span></div>
+      </div>}
+  </figure>;
 }
 
 function Comparison({ rows, heading }) {
@@ -65,7 +85,7 @@ function Article({ locale, post, ui, next }) {
       <div className="journal-copy">
         <p className="journal-lead">{post.answer}</p>
         <details className="journal-mobile-toc"><summary className="mono">{ui.contents}</summary>{toc}</details>
-        {post.sections.map(({ heading, paragraphs, list, table }, i) =>
+        {post.sections.map(({ heading, paragraphs, list, table, diagram }, i) =>
           <section key={heading} id={'s'+i}>
             <h2>{heading}</h2>
             {paragraphs.map(text => <p key={text}>{text}</p>)}
@@ -73,6 +93,7 @@ function Article({ locale, post, ui, next }) {
             {list?.length > 0 && <ol start={1 + post.sections.slice(0,i).reduce((n,s) => n+s.list.length,0)}>
               {list.map(text => <li key={text}>{text}</li>)}
             </ol>}
+            {diagram && <ArticleFigure diagram={diagram} locale={locale} number={post.number} />}
           </section>
         )}
         <section className="journal-offer">

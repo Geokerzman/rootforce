@@ -12,7 +12,25 @@
           "Eine Kursplattform schaltet Lektionen frei, sobald der Käufer vom Zahlungsanbieter zurückkehrt. In der Demo klappt das immer. Wer auf dem Handy bezahlt und danach den Browser schließt, wartet dagegen vergeblich auf den Zugang.",
           "Lass eine einzelne Bestellung verfolgen. Hat der Anbieter die Zahlung bestätigt? Steht die Bestellung in deiner Datenbank? Liegt für genau dieses Konto eine Kursberechtigung vor? Fehlt der letzte Schritt, hilft auch eine zweite Bestätigungsmail wenig."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Weg der Bestellung",
+          "steps": [
+            {
+              "label": "Zahlung",
+              "text": "Der Anbieter bestätigt die Zahlung."
+            },
+            {
+              "label": "Bestellung",
+              "text": "Der Server erfasst den Kauf."
+            },
+            {
+              "label": "Zugang",
+              "text": "Der Käufer öffnet den Kurs."
+            }
+          ],
+          "footer": "Bestellnummer abgleichen"
+        }
       },
       {
         "heading": "Was passiert bei doppelter Zustellung?",
@@ -91,7 +109,15 @@
         "paragraphs": [
           "Bei einem Kalender und einer zentralen Buchungsfunktion könnten acht Stunden für die Korrektur anfallen, sechs für parallele Buchungen und Stornotests sowie vier für die Veröffentlichung und Kontrolle. Wer bereits doppelt gebuchte Kunden anruft, sollte ebenfalls feststehen."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Reparaturkosten",
+          "calculator": "repair",
+          "labels": [
+            "Nur Analyse",
+            "Analyse und Reparatur"
+          ]
+        }
       },
       {
         "heading": "Warum ein Abend und eine Woche im Angebot stehen",
@@ -165,7 +191,25 @@
           "Lege in der Testumgebung zwei Firmen mit je einem Projekt namens Mai an. Hinterlege bei einer Firma eine Musterrechnung. Lass einen Kollegen die Organisation wechseln, nach Mai suchen und die Treffer exportieren. In jede Datei gehören ausschließlich die jeweils freigegebenen Datensätze.",
           "Bei Supabase gehören die Zugriffsregeln für Datenbankzeilen und Dateien auf den Prüfstand. Die Sicherheitsprüfungen von Lovable helfen beim Einstieg. Ob ein externer Mitarbeiter Rechnungen sehen darf, entscheidet dein Unternehmen."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Mandantentrennung",
+          "steps": [
+            {
+              "label": "Team A",
+              "text": "Rechnung in Mai ablegen."
+            },
+            {
+              "label": "Team B",
+              "text": "Zweites Projekt Mai anlegen."
+            },
+            {
+              "label": "Export",
+              "text": "Nur Team A sieht die Rechnung."
+            }
+          ],
+          "footer": "Rollen tauschen und wiederholen"
+        }
       },
       {
         "heading": "Wenn jemand das Team verlässt",
@@ -262,7 +306,25 @@
           "Prüfe Größenlimits, Dateitypen und Speicherorte für Uploads.",
           "Stelle ein Backup isoliert wieder her und kontrolliere einen Beispieldatensatz.",
           "Spiele einen Alarm durch. Wer darf die betroffene Funktion abschalten?"
-        ]
+        ],
+        "diagram": {
+          "title": "Teammitglied entfernen",
+          "steps": [
+            {
+              "label": "Vorher",
+              "text": "Beide erhalten Berichte."
+            },
+            {
+              "label": "Austritt",
+              "text": "Einen Zugang entziehen."
+            },
+            {
+              "label": "Versand",
+              "text": "Nur das aktive Mitglied erhält Post."
+            }
+          ],
+          "footer": "Zwei Ausgaben prüfen"
+        }
       },
       {
         "heading": "Wie viel wurde tatsächlich geprüft?",
@@ -330,7 +392,25 @@
         "paragraphs": [
           "Ein Shop berechnet Erstattungen an der Kasse, in der Verwaltung und im Tagesbericht. Eine Ansicht weicht um einen Cent ab. Bezahle zuerst für einen Test mit Rabatt, Steuerrundung und zwei Teilerstattungen. Sobald die Buchhaltung die Sollbeträge bestätigt, kann die Berechnung an einer Stelle zusammengeführt werden."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Erstattung zur Probe",
+          "steps": [
+            {
+              "label": "Kauf",
+              "text": "Ursprünglichen Rabatt erfassen."
+            },
+            {
+              "label": "Retoure",
+              "text": "Gültige Regel anwenden."
+            },
+            {
+              "label": "Abgleich",
+              "text": "Beträge mit der Buchhaltung prüfen."
+            }
+          ],
+          "footer": "Jede Abweichung klären"
+        }
       },
       {
         "heading": "Wenn Informationen fehlen",
@@ -401,7 +481,25 @@
         "paragraphs": [
           "Verwende einen eindeutigen Testnamen. Prüfe Posteingang, Spamordner, Zuständigkeit im CRM und Antwortadresse. Antworte probeweise. Eine Erfolgsmeldung kann selbst dann erscheinen, wenn sämtliche Anfragen an das Postfach eines ehemaligen Mitarbeiters gehen."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Testanfrage",
+          "steps": [
+            {
+              "label": "Handy",
+              "text": "Testanfrage mit Namen senden."
+            },
+            {
+              "label": "Postfach",
+              "text": "Eingang im richtigen Postfach prüfen."
+            },
+            {
+              "label": "Antwort",
+              "text": "Zustellung am Handy bestätigen."
+            }
+          ],
+          "footer": "Antwortzeit festhalten"
+        }
       },
       {
         "heading": "Welche Besucher kommen als Kunden infrage?",
@@ -474,7 +572,25 @@
           "Der Kunde hat ein Angebotsformular freigegeben, das Anfragen ins CRM überträgt. Gib dem Partner einen Beispieldatensatz, die Pflichtfelder und drei Fälle vor. Die Anfrage kommt an, die E-Mail-Adresse ist ungültig oder das CRM ist nicht erreichbar. Was sieht der Besucher jeweils?",
           "Anhand vereinbarter Beispielantworten kann dein Team bereits das Frontend bauen. Ändert jemand später einen Feldnamen, ist klar, welche Seite die Anpassung übernehmen muss."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Pilotprojekt",
+          "steps": [
+            {
+              "label": "Frontend",
+              "text": "Gewählte Filiale übermitteln."
+            },
+            {
+              "label": "API",
+              "text": "Passenden CRM-Code zuordnen."
+            },
+            {
+              "label": "Vertrieb",
+              "text": "Zuständige Filiale kontrollieren."
+            }
+          ],
+          "footer": "Offene Anfragen abgleichen"
+        }
       },
       {
         "heading": "Wer geht am Freitag ans Telefon?",
@@ -594,7 +710,16 @@
             "Entwicklung und Betrieb ohne Nacharbeit",
             "56.000 €"
           ]
-        ]
+        ],
+        "diagram": {
+          "title": "Kosten über drei Jahre",
+          "calculator": "software",
+          "labels": [
+            "Abo",
+            "Mit Anbindung",
+            "Eigenentwicklung"
+          ]
+        }
       },
       {
         "heading": "Den Ausstieg mitrechnen",
@@ -632,7 +757,25 @@
         "paragraphs": [
           "Öffne die meistbesuchten Adressen des Vormonats, den Link auf einer alten Rechnung und den QR-Code im gedruckten Prospekt. Landest du jeweils bei der richtigen Leistung? Eine pauschale Weiterleitung zur Startseite kann einen unterbrochenen Buchungsweg verdecken. Beobachte in der Search Console die Klicks auf alte und neue Seiten."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Erster Monat",
+          "steps": [
+            {
+              "label": "Tag 01",
+              "text": "Testanfrage senden und beantworten."
+            },
+            {
+              "label": "Woche 01",
+              "text": "Alte Links und QR-Codes öffnen."
+            },
+            {
+              "label": "Monat 01",
+              "text": "Backup auf einer Kopie testen."
+            }
+          ],
+          "footer": "Nächste Prüfung einplanen"
+        }
       },
       {
         "heading": "Wen anrufen, wenn die Buchung ausfällt?",
@@ -708,7 +851,15 @@
         "paragraphs": [
           "Ein selbst pflegbarer Leistungskatalog kommt mit 16 Stunden hinzu. Die gelieferte englische Übersetzung einzupflegen kostet zwölf Stunden, der Umzug alter Seiten samt Weiterleitungen weitere zwölf. Acht Stunden für Schulung und Abnahme ergeben zusammen 48 zusätzliche Stunden. Übersetzung und Fotografie bleiben eigene Posten."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Website-Budget",
+          "calculator": "website",
+          "labels": [
+            "Einfache Website",
+            "Zweisprachig mit Redaktion"
+          ]
+        }
       },
       {
         "heading": "Warum die Seitenzahl wenig über den Preis sagt",
@@ -804,7 +955,25 @@
           "Bei der Vorführung bestimmt der Entwickler den Ablauf. Bei der Abnahme entscheidet die Person, die später damit arbeitet. Bitte die Buchhaltung um ein anonymisiertes Beispiel aus dem Vormonat, etwa eine Teilretoure nach Monatsabschluss. Spiele den Vorgang mit einem gewöhnlichen Mitarbeiterkonto durch. Der Entwickler hat vielleicht Rechte, die der Buchhaltung am Montag fehlen.",
           "Halte Ausgangsdaten und Sollzustand vor dem Termin fest. Sind zwei Abteilungen uneinig, wann eine Rechnung endgültig wird, klärt zuerst diese Frage. Ein Entwickler könnte beide Varianten korrekt umsetzen und trotzdem eine Abteilung im Alltag blockieren."
         ],
-        "list": []
+        "list": [],
+        "diagram": {
+          "title": "Testimport",
+          "steps": [
+            {
+              "label": "10 Zeilen",
+              "text": "Eine Rechnungsnummer fehlt."
+            },
+            {
+              "label": "9 erfasst",
+              "text": "Erneuter Import ohne Duplikate."
+            },
+            {
+              "label": "10 erfasst",
+              "text": "Fehler beheben und neu importieren."
+            }
+          ],
+          "footer": "Gesamtsumme prüfen"
+        }
       },
       {
         "heading": "Ein Eintrag im Abnahmeprotokoll",
@@ -881,7 +1050,25 @@
           "Repository und Stand der veröffentlichten App. Prüfe bei Lovable, welches GitHub-Repository verbunden ist.",
           "Verantwortliche für Hosting, Datenbank, Domain, E-Mail und Zahlungsdienst samt Verlängerungsterminen.",
           "Namen der Umgebungsvariablen ohne geheime Werte, eine Startanleitung und erfundene Testdaten."
-        ]
+        ],
+        "diagram": {
+          "title": "Erster Release",
+          "steps": [
+            {
+              "label": "Stand",
+              "text": "Lauffähige Version festhalten."
+            },
+            {
+              "label": "Änderung",
+              "text": "Im Test einen Text ersetzen."
+            },
+            {
+              "label": "Rückkehr",
+              "text": "Alten Text wiederherstellen."
+            }
+          ],
+          "footer": "Anleitung weitergeben"
+        }
       },
       {
         "heading": "Wenn du nur einen Link zum Baukasten hast",
