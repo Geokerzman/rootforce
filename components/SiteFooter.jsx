@@ -1,3 +1,4 @@
+import CookieConsent from '@/components/CookieConsent';
 import Brand from '@/components/Brand';
 import { localePath, messages } from '@/lib/i18n';
 import { legalPath, legalUi } from '@/lib/legal';
@@ -50,6 +51,7 @@ export default function SiteFooter({ locale, document }) {
       <span>© 2026 rootforce.dev</span>
       <a href={legalPath(locale, 'impressum')} aria-current={document === 'impressum' ? 'page' : undefined}>{ui.impressum}</a>
       <a href={legalPath(locale, 'datenschutz')} aria-current={document === 'datenschutz' ? 'page' : undefined}>{ui.datenschutz}</a>
+      <CookieConsent locale={locale} privacy={legalPath(locale, 'datenschutz')} />
       <a className="footer-home" href={home}>{document ? `← ${ui.home}` : t.contact.top}</a>
     </nav>
     <p className="footer-wordmark" aria-hidden="true">rootforce</p>

@@ -1,3 +1,4 @@
+import { contentDates } from '@/lib/content-dates';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import StructuredData from '@/components/StructuredData';
@@ -27,6 +28,7 @@ function Contact({ locale }) {
 }
 
 export default function LegalPage({ locale, document }) {
+  const updated = contentDates.legal[document];
   const ui = legalUi[locale];
   const content = legalDocuments[locale][document];
   const home = localePath(locale);
@@ -40,7 +42,7 @@ export default function LegalPage({ locale, document }) {
         <p className="legal-kicker mono">{ui.eyebrow}</p>
         <h1>{content.title}</h1>
         <p className="legal-description">{content.intro}</p>
-        <p className="legal-updated">{ui.updated}: <time dateTime="2026-10-30">{ui.date}</time></p>
+        <p className="legal-updated">{ui.updated}: <time dateTime={updated}>{new Date(updated).toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
       </div>
       <div className="legal-layout">
         <div className="legal-sidebar">

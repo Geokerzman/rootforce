@@ -1,5 +1,6 @@
 'use client';
 
+import { motionPaused, rememberMotion } from '@/lib/consent';
 import { useEffect, useState } from 'react';
 
 export default function MotionControl({ labels }) {
@@ -7,7 +8,7 @@ export default function MotionControl({ labels }) {
   useEffect(() => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
     const sync = () => {
-      const stopped = reduce.matches || localStorage.getItem('rootforce-motion') === 'off';
+      const stopped = reduce.matches || motionPaused();
       document.documentElement.toggleAttribute('data-motion-paused', stopped);
       setPaused(stopped);
     };
@@ -16,7 +17,7 @@ export default function MotionControl({ labels }) {
     return () => reduce.removeEventListener('change', sync);
   }, []);
   function toggle() {
-    localStorage.setItem('rootforce-motion', paused ? 'on' : 'off');
+    rememberMotion(!paused);
     document.documentElement.toggleAttribute('data-motion-paused', !paused);
     setPaused(!paused);
   }
