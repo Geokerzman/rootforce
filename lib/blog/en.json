@@ -22,6 +22,47 @@
         "list": []
       },
       {
+        "heading": "Did the release break the app?",
+        "paragraphs": [
+          "Find the last successful purchase. If every sale stopped working immediately after a release, ask the engineer to compare the notification destination, live project settings and database version before and after deployment. Moving a prototype to a company domain can leave the payment provider sending perfectly good confirmations to the old address.",
+          "If only two out of twenty purchases failed, put a successful order for the same plan next to one of the failures. Line up the events in a single time zone. Suppose both payments cleared at 14:02 but only one account gained a course enrolment at 14:03. The engineer now has a specific gap to investigate."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Three meanings of “I can’t get in”",
+        "paragraphs": [
+          "The customer reports the same symptom in all three cases. Support needs a different next step for each. Use internal order references so payment details stay out of shared conversations."
+        ],
+        "list": [],
+        "table": [
+          [
+            "What support can see",
+            "Where to look next"
+          ],
+          [
+            "Payment cleared, no order",
+            "Where did the confirmation go and did the server record it?"
+          ],
+          [
+            "Order exists, course locked",
+            "Which plan was purchased and which account received it?"
+          ],
+          [
+            "Signing in again unlocks the lesson",
+            "When does an open session refresh permissions?"
+          ]
+        ]
+      },
+      {
+        "heading": "Keeping sales open during a repair",
+        "paragraphs": [
+          "Nominate one person to reconcile orders. Have them record manual grants against the purchase reference. Otherwise, when delayed work catches up, one buyer may receive two packs while another is still waiting. If a whole plan is affected, consider pausing sales of that plan and offering a notification when checkout reopens.",
+          "Once the fix ships, reconcile the entire interval from the last known good purchase through recovery. Exclude cancellations, refunds and test transactions. Explain each unmatched purchase individually. Matching totals can hide one customer who received double credits and another who got nothing."
+        ],
+        "list": []
+      },
+      {
         "heading": "What should a rescue quote include?",
         "paragraphs": [
           "Separate the cost of restoring affected accounts from the cost of fixing future orders. Ask for a reconciliation report, a repeatable test for a closed tab and a way to spot paid orders without access. A green checkout screen proves none of those things."
@@ -53,6 +94,56 @@
         "list": []
       },
       {
+        "heading": "Why one developer quotes an evening and another quotes a week",
+        "paragraphs": [
+          "Read what each developer calls finished. The first plans to disable the button after a click. That helps when one person taps twice. The second wants to find out whether two people on different phones can book the last appointment. Disabling a button on one phone does nothing to the other.",
+          "Give both bidders the same experiment. Two customers see Friday at 4 pm and confirm together. One receives a confirmation. The other sees that the slot has gone and can choose another without retyping the form. The calendar shows one appointment and the receptionist gets one email. If you collect deposits, agree separately what happens to the second payment."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Where to put the spending limits",
+        "paragraphs": [
+          "When the cause is uncertain, authorise work in stages. At the same illustrative €100 hourly rate, the table shows what you could expect to see before committing more money. The last column is cumulative."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Decision point",
+            "Evidence in hand",
+            "Spent so far"
+          ],
+          [
+            "After 6 hours",
+            "Failure conditions and repair options",
+            "€600"
+          ],
+          [
+            "Another 8 hours",
+            "A change running in staging",
+            "€1,400"
+          ],
+          [
+            "Another 6 hours",
+            "Results for competing bookings and cancellations",
+            "€2,000"
+          ],
+          [
+            "Another 4 hours",
+            "Live verification and reversal instructions",
+            "€2,400"
+          ]
+        ]
+      },
+      {
+        "heading": "What if you can only afford diagnosis?",
+        "paragraphs": [
+          "Agree the format before work begins. A useful report can travel to another developer without a call to the original investigator. It identifies the revision, reproduction steps, confidence in the suspected cause and remaining unknowns. If the bug never appeared during the six hours, ask what observations would capture the next occurrence.",
+          "You can cap the next investigation too. For example, two hours to test a suspected external calendar conflict cost €200. Ask what decision that experiment will unlock. If the only answer is another open-ended search, hold off on buying the next week."
+        ],
+        "list": []
+      },
+      {
         "heading": "When to reopen the estimate",
         "paragraphs": [
           "If staff also edit appointments in a separate calendar, the team needs a rule for which system wins. Decide that before approving extra hours. The cheapest useful first milestone is a written diagnosis you can take to another developer."
@@ -80,6 +171,47 @@
         "heading": "Try the email nobody wants to send",
         "paragraphs": [
           "Remove a contractor, then have the owner request a password reset on the published domain. Check the existing contractor session and the destination of the recovery link. A link pointing back to a preview can strand a paying customer."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Try signing up without the builder in the room",
+        "paragraphs": [
+          "Give a colleague the published URL and one outcome, such as inviting a teammate and handing over a project. Resist the urge to point to a button. Note the first moment they need your help. An invitation might arrive promptly but open an empty workspace after sign-in. The recipient may create a second company and lose track of the first.",
+          "Repeat the exercise with the same address after the invitation expires. Who can issue a replacement? What happens to the original? If recovery requires the creator’s Lovable account, budget for an ordinary support route before opening self-service registration."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What can wait until the end of the pilot?",
+        "paragraphs": [
+          "Review findings with the person who will answer customer emails. Put a cost on each workaround. A manual import that takes 20 minutes adds up to two hours for six companies. At sixty companies the same favour consumes twenty hours."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Rehearsal result",
+            "Launch decision"
+          ],
+          [
+            "An export contains someone else’s invoice",
+            "Pause invitations until the fix passes a repeat test"
+          ],
+          [
+            "An employee has to help with the first import",
+            "Limit invitations and book onboarding slots"
+          ],
+          [
+            "A hint is missing after upload",
+            "Include a sample file in the welcome email"
+          ]
+        ]
+      },
+      {
+        "heading": "Moving from free access to subscriptions",
+        "paragraphs": [
+          "Create a sample company, add a few documents and switch plans. After a downgrade, the customer may own more projects than the new plan permits. Decide whether they can still read and export existing records, which changes remain available and which role gets the billing prompt.",
+          "Write a reply to a customer who accidentally turned off renewal. Check every promise in the reply against what the interface actually allows. You might discover that an owner can reactivate the subscription while the team still needs someone to restore each colleague’s role manually."
         ],
         "list": []
       },
@@ -133,6 +265,51 @@
         ]
       },
       {
+        "heading": "How much did the review actually cover?",
+        "paragraphs": [
+          "Imagine a report with fourteen green rows out of fifteen. The remaining row says former staff can still receive private documents. For an accounting platform, that one finding could outweigh the entire score. Ask what information remains accessible and whether the team can contain the exposure now.",
+          "Keep untested items visible. If the reviewer had no second test customer, they could not confirm separation between companies. A blank findings column would give a misleading impression. Request the reason the check was skipped and the conditions needed to finish it."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What a useful finding looks like",
+        "paragraphs": [
+          "Suppose a contractor loses workspace access but continues to receive weekly reports by email. The membership screen updated immediately. The mailing list lives elsewhere. Without a scheduled delivery during the review, the problem might go unnoticed."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Report field",
+            "Example entry"
+          ],
+          [
+            "Agreed rule",
+            "Removed members receive no new reports"
+          ],
+          [
+            "Observation",
+            "A message containing sample data arrived after removal"
+          ],
+          [
+            "Temporary measure",
+            "The service owner paused scheduled delivery"
+          ],
+          [
+            "Closure condition",
+            "Only the active member received both subsequent test reports"
+          ]
+        ]
+      },
+      {
+        "heading": "What does the retest fee cover?",
+        "paragraphs": [
+          "Ask whether the reviewer will examine the version you actually intend to release. In the email example, confirm that former members stop receiving reports while current members still get them. Switching off all email would also produce zero misdirected messages.",
+          "Agree how long the team has to correct findings, how many retests the fee covers and what evidence you will receive. If the team has replaced file storage or changed sign-in since the initial review, provide a change summary. Some earlier conclusions may no longer apply to the release candidate."
+        ],
+        "list": []
+      },
+      {
         "heading": "What should the auditor hand over?",
         "paragraphs": [
           "Ask for a redacted example of a failed check and its retest, with the remaining risk explained. Agree which OWASP ASVS requirements are in scope. These fifteen checks alone cannot certify a product."
@@ -159,6 +336,47 @@
         "heading": "When the data itself is the problem",
         "paragraphs": [
           "Suppose each order stores only a paid flag. There is no record of amounts refunded, dates or recipients. Moving the calculation won’t reconstruct that history. Price a new payment ledger and a reconciliation process. The catalogue and sign-in can stay."
+        ],
+        "list": []
+      },
+      {
+        "heading": "How to buy a trial refactor",
+        "paragraphs": [
+          "Pick a rule the business has changed several times in the past year. For the shop, it might be how a discount is allocated across returned items. Ask the engineer to isolate that calculation and replay anonymised past orders through it. No money changes hands during the experiment.",
+          "The valuable output is a list of differences. For each one, finance identifies the correct result and the date the rule took effect. If the shop changed policy in July, a June purchase returned in August might still need the old calculation. Discovering that on five examples is considerably cheaper than discovering it after recalculating a year of transactions."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Reading the results",
+        "paragraphs": [
+          "Agree in advance how the findings will change your purchasing decision. Otherwise a small experiment can quietly grow into months of implementation."
+        ],
+        "list": [],
+        "table": [
+          [
+            "What the trial reveals",
+            "What to price next"
+          ],
+          [
+            "Totals agree and one module changed",
+            "Move the remaining screens across in stages"
+          ],
+          [
+            "The answer depends on missing discount history",
+            "Recover the records and document their source"
+          ],
+          [
+            "Every test requires the entire shop to run",
+            "Separate the calculation from email, stock and payments first"
+          ]
+        ]
+      },
+      {
+        "heading": "The cost of running two versions",
+        "paragraphs": [
+          "During a full replacement, someone still answers questions about the old shop while the new one takes shape. Eight hours of support a week over twelve weeks add up to 96 hours. At an illustrative €90 an hour, that is another €8,640 if support is missing from the proposal.",
+          "Ask for the date when orders stop entering the old system. Name the person who will approve the switch and define the condition for reversing it. Pay special attention to purchases made between cutover and a possible reversal. Yesterday’s database backup cannot contain those orders."
         ],
         "list": []
       },
@@ -194,6 +412,47 @@
         "list": []
       },
       {
+        "heading": "Where do people start having doubts?",
+        "paragraphs": [
+          "Take the last ten conversations, including phone calls. Ask the person in sales to write down the first objection in the customer’s own words. “Do you come out to Potsdam?” “Can you build under a sloping ceiling?” “Do I need to book a survey first?” Those questions belong on the page. A visitor with the same doubts who dislikes making phone calls may simply leave.",
+          "Open the page on a phone with those questions in front of you. How far do you have to scroll to discover that the joiner works in lofts? If the answer sits in a caption on the fourth carousel slide, try moving it beside the first installed example."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Which work should you commission first?",
+        "paragraphs": [
+          "Different people in the business may need to solve different parts of the enquiry problem. Ask the supplier to show the observation behind each recommendation."
+        ],
+        "list": [],
+        "table": [
+          [
+            "What you hear",
+            "First thing to check"
+          ],
+          [
+            "Calls come from towns you cannot serve",
+            "Where the service area appears and where ads run"
+          ],
+          [
+            "Customers ask you to email them the form",
+            "Can they attach a phone photo and proceed without a technical drawing?"
+          ],
+          [
+            "Emails arrive but nobody gets a quote",
+            "How quickly sales replies and what they ask for in return"
+          ]
+        ]
+      },
+      {
+        "heading": "Measuring a change with limited data",
+        "paragraphs": [
+          "Imagine 800 visits to service pages and eight enquiries this month. Two fit the budget and delivery area. Next month brings 600 visits, six enquiries and four good prospects. The overall enquiry rate stayed at 1%. The number of potential jobs doubled. At this volume a single large order can change the conclusion, so look at several comparable periods.",
+          "If you don’t measure visits, keep a weekly enquiry log instead. Record the channel, type of job, reason for declining and whether an estimate went out. Ask which page showed the example that caught their eye. This log tells you nothing about people who left quietly. It does reveal which unanswered questions keep holding up an estimate."
+        ],
+        "list": []
+      },
+      {
         "heading": "Test one page before changing the whole site",
         "paragraphs": [
           "Replace “Get in touch” with a specific invitation such as “Send your room dimensions for an estimate”. Compare qualified enquiries per 100 relevant visits over comparable periods. Two good jobs can be worth more than thirty requests outside your delivery area."
@@ -221,6 +480,51 @@
         "heading": "Who picks up the phone?",
         "paragraphs": [
           "If a lead goes missing on Friday afternoon, the account manager needs a named escalation contact. Agree who checks delivery, who speaks to the client and whether weekend support is included. Put response times and exclusions in the proposal you send upstream."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What to send with the design files",
+        "paragraphs": [
+          "Show the partner two real sales screens populated with fictional data. One is what the visitor sees after submission. The other is what the salesperson opens in the CRM. Currency, correspondence language and the selected branch can disappear between those screens. If the CRM uses a numeric branch code, explain where the mapping comes from and who updates it when a new office opens.",
+          "Agree what “Enquiry received” promises. To a visitor it means someone will call. To the developer it might mean the server has stored a message for later delivery. In that case sales needs a view of undelivered enquiries and a way to confirm that a second attempt succeeded."
+        ],
+        "list": []
+      },
+      {
+        "heading": "A working split of responsibilities",
+        "paragraphs": [
+          "Replace each role in the last column with a person’s name. If the CRM approver is still listed as “client”, access requests and deadlines can easily fall between the agency and the buyer."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Event",
+            "Who does the work",
+            "Who signs off"
+          ],
+          [
+            "Required field changes",
+            "Integration developer updates the mapping",
+            "CRM owner"
+          ],
+          [
+            "Form shows an error",
+            "Frontend team checks the agreed response",
+            "Producer"
+          ],
+          [
+            "Delivery resumes",
+            "Partner reconciles queued leads",
+            "Sales lead"
+          ]
+        ]
+      },
+      {
+        "heading": "Check the margin before signing",
+        "paragraphs": [
+          "Suppose the agency sells the integration for €9,000 and pays the partner €5,400. The remaining €3,600 also has to cover internal time. At an internal cost of €60 an hour, twenty hours of coordination and ten hours of testing consume €1,800. That leaves €1,800 before other expenses.",
+          "Two more client review rounds of ten hours each bring that down to €600. Before committing to the price, decide who pays for changes after field approval, how long the client has to review the pilot and whether the partner will repeat the demonstration under your agency’s name."
         ],
         "list": []
       },
@@ -256,6 +560,51 @@
         "list": []
       },
       {
+        "heading": "Where does the investment break even?",
+        "paragraphs": [
+          "Subtract the packaged product’s three-year licence and setup bill of €28,920 from the €56,000 custom budget. Time savings must cover the remaining €27,080. At €40 an hour that means 677 hours over three years. Divide by 144 working weeks and you need to save about four hours and 42 minutes each week.",
+          "That is the minimum saving under these assumptions. If five hours of corrections fall to an hour and a half, you recover only three and a half hours a week. Even then, freed time becomes a financial benefit only if the team can put it to use, for example by taking more orders or reducing overtime."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What if you buy just the missing feature?",
+        "paragraphs": [
+          "Suppose the vendor offers a returns integration for €6,000 upfront and €100 a month in maintenance. It leaves one hour of manual work a week. Compare the options over the same three years, including setup of the existing product."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Option",
+            "Included costs",
+            "Three years"
+          ],
+          [
+            "Subscription",
+            "Licences, setup and five hours a week",
+            "€57,720"
+          ],
+          [
+            "Subscription plus integration",
+            "Licences, setup, integration, maintenance and one hour a week",
+            "€44,280"
+          ],
+          [
+            "Custom system",
+            "Build and operation with no manual corrections",
+            "€56,000"
+          ]
+        ]
+      },
+      {
+        "heading": "Put a price on leaving",
+        "paragraphs": [
+          "Ask for an export of one closed order with line items, adjustments, attachments and return history. Open it outside the vendor’s software. Can you match a credit to the original order line? If all that survives is a daily total, changing systems later will take extra work.",
+          "Find out whether that export is available on your intended plan, how long it takes and who can run it if the administrator leaves. Ask the same questions of a custom developer. Owning the source files says surprisingly little about whether your data is ready to move."
+        ],
+        "list": []
+      },
+      {
         "heading": "Which number should you check first?",
         "paragraphs": [
           "Time the corrections for two weeks. At two hours a week the packaged option falls to €40,440. Before signing either proposal, price a small integration that automates the return and keeps the existing tool."
@@ -282,6 +631,51 @@
         "heading": "Week one starts with old links",
         "paragraphs": [
           "Open last month’s most visited URLs, a link from an old invoice and the QR code on a printed brochure. Check that each lands on the right service. A redirect to the homepage can hide a broken booking journey. Use Search Console to monitor clicks to old and new pages over time."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Who gets the call when bookings disappear?",
+        "paragraphs": [
+          "For a clinic, a working homepage means little if the appointment calendar fails to load on a phone. A basic homepage availability check can miss that outage. Pick one transaction with the supplier whose failure would immediately cost the business money. Agree how often it is checked and who gets the alert.",
+          "A separate test calendar can work if it follows the same route as the customer calendar. Label sample appointments, exclude them from reporting and agree how to remove them. A real patient should never lose a bookable slot to a routine check."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What goes on the first month’s calendar?",
+        "paragraphs": [
+          "Assign an owner and a date for the next check. “The agency looks after the site” offers little comfort on a Friday night if the former director still controls the card used for domain renewal."
+        ],
+        "list": [],
+        "table": [
+          [
+            "When",
+            "Check",
+            "Keep a record of"
+          ],
+          [
+            "Launch day",
+            "Form and sales reply",
+            "Delivery time and test reference"
+          ],
+          [
+            "After one week",
+            "Old addresses and mobile booking",
+            "Failures and named owners"
+          ],
+          [
+            "By month end",
+            "Backup recovery and renewals",
+            "Recovery time and billing calendar"
+          ]
+        ]
+      },
+      {
+        "heading": "Test a backup against one recent edit",
+        "paragraphs": [
+          "Imagine an administrator changes opening hours on Monday and accidentally deletes the page on Tuesday. Ask the supplier to demonstrate a restore on a separate copy of the site. Open the recovered page and compare the hours. If the old schedule comes back, you have learned how much recent work might disappear in a recovery.",
+          "Now ask what happens to enquiries received after the backup. If forms write into the same database, restoring the entire site over the current version could affect those records too. Discuss whether a single page can be recovered independently and agree who will reconcile incoming messages afterwards."
         ],
         "list": []
       },
@@ -317,6 +711,64 @@
         "list": []
       },
       {
+        "heading": "Why page count is a poor predictor of price",
+        "paragraphs": [
+          "A heating company can have twenty services on one template. The photo, description and equipment vary, while the layout stays the same. A neighbouring company has just three pages, but one asks for floor area and insulation details to produce an estimate. Its budget depends on calculation rules, exceptions and an engineer checking the results.",
+          "Before requesting a quote, list distinct page types. For each, include the number of entries, who will supply the material and what visitors need to do. Two studios can then quote on the same brief. For an existing site, attach a list of addresses that must survive the move."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Comparing two proposals on equal terms",
+        "paragraphs": [
+          "Suppose one quote is €3,200 and the other €4,100. The first leaves editing and migration to the buyer. The second includes both. Add an independent estimate of those tasks to the first proposal. This is a separate example for two single-language sites."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Cost item",
+            "Studio A",
+            "Studio B"
+          ],
+          [
+            "Proposal",
+            "€3,200",
+            "€4,100"
+          ],
+          [
+            "Copy editing",
+            "€650",
+            "Included"
+          ],
+          [
+            "Migration and link checks",
+            "€450",
+            "Included"
+          ],
+          [
+            "Comparable total",
+            "€4,300",
+            "€4,100"
+          ]
+        ]
+      },
+      {
+        "heading": "What to cut when opening day is a month away",
+        "paragraphs": [
+          "Imagine the installer has a crew and finished photography for only two services. Launch those pages first. Use one as the pattern for subsequent services, test a mobile enquiry and hand over instructions to an employee. Before paying for a full content management system, ask that person to change a price and a photograph on a test copy unaided.",
+          "If the catalogue changes twice a year, compare the cost of edits with buying and maintaining an editor. At an illustrative €150 per batch, six updates over three years cost €900. The editable catalogue in our example costs €1,600 to build. If sales changes the range weekly, the editor could pay for itself much sooner."
+        ],
+        "list": []
+      },
+      {
+        "heading": "A brief you could send to a studio",
+        "paragraphs": [
+          "“We install heating systems around Cologne. We need site visit requests with a postcode and building type. We have eight pages and German copy. Photos will be ready on 15 March. Two URLs appear on printed leaflets. Please quote for launch, migration and the first year of care, with a separate price for editing services ourselves.”",
+          "That gives a supplier enough information to discuss real cost choices. Timing and the availability of materials matter especially when advertising is already booked for launch."
+        ],
+        "list": []
+      },
+      {
         "heading": "What will the first year cost?",
         "paragraphs": [
           "Ask each bidder to separate setup from hosting, licences and care. At an illustrative €80 a month the smaller site totals €4,160 in year one before tax. Check whether VAT is included in each offer, how many revision rounds you get and who controls the domain."
@@ -343,6 +795,58 @@
         "heading": "Choose one rule with a financial consequence",
         "paragraphs": [
           "For an invoicing product, try editing a draft after it becomes a final invoice. Agree the expected behaviour with finance first. Ask for evidence that the rule holds for both the screen and the import process. A passing test that only checks whether the page opens tells you little here."
+        ],
+        "list": []
+      },
+      {
+        "heading": "The difference between a demo and acceptance",
+        "paragraphs": [
+          "In a demo the builder picks the route. During acceptance the person who will use the software chooses the sequence. Ask finance to bring a redacted example from last month when a customer returned part of an order after the reporting period closed. Walk through it as an ordinary employee. The builder may have permissions the bookkeeper will lack on Monday.",
+          "Record the starting data and expected outcome before opening the application. If two managers disagree about when an invoice becomes final, pause there. A developer could faithfully implement either interpretation and still leave one department unable to work."
+        ],
+        "list": []
+      },
+      {
+        "heading": "A sample acceptance record",
+        "paragraphs": [
+          "“Import works” leaves plenty of room for disagreement. Specify the file contents, expected record count and what the employee sees on a second upload. This example assumes the agreed rule allows valid rows to be accepted separately."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Field",
+            "Example"
+          ],
+          [
+            "Input",
+            "Ten invoices, one missing its number"
+          ],
+          [
+            "Expected result",
+            "Nine records and a clear error with a row number"
+          ],
+          [
+            "Same file uploaded again",
+            "No additional invoices and the error remains visible"
+          ],
+          [
+            "After correction",
+            "One missing invoice is added and the total matches"
+          ]
+        ]
+      },
+      {
+        "heading": "What to request before the final payment",
+        "paragraphs": [
+          "Locate everything the business will need to change the product in six months. Besides the repository, this could include builder settings, database rules, email templates, licensed fonts or automations in a supplier’s personal workspace. For each item, identify an owner, a way to obtain access and the terms of continued use.",
+          "Ask which features still rely on demonstration data. A polished dashboard can refresh when clicked while the revenue figure still comes from a fixture. Add a test sale of a known amount and check when the report, export and customer record each reflect the change."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Which defects can wait?",
+        "paragraphs": [
+          "Consider the impact on the first working week. If invoice totals can change without a trace or starting the application requires the author’s laptop, request a correction and a repeat demonstration. If the columns appear in an awkward order, finance may be able to rearrange them in a spreadsheet for now. Record how much time that takes and when the manual step will end."
         ],
         "list": []
       },
@@ -378,6 +882,58 @@
           "A list of hosting, database, domain, email and payment owners, with renewal dates.",
           "Environment variable names without secret values, setup instructions and fictional test records."
         ]
+      },
+      {
+        "heading": "What if all you have is a builder link?",
+        "paragraphs": [
+          "Start inside your own account. Locate the project, latest published version, connected domain and billing page. Find out what an export actually includes. A download of the interface may leave out database contents, customer uploads, background jobs and sign-in settings managed by other services.",
+          "Ask the developer to map one action. A visitor sends an enquiry, the business sees it on a dashboard and an email arrives. At each step, identify where the data lives and who controls the service. If a workflow in the founder’s personal account sends the email, account for it before cancelling the builder."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Sharing access while keeping control",
+        "paragraphs": [
+          "Invite the developer using each service’s account roles instead of forwarding a shared password. Read access to code and a test environment may be enough for the first assessment. Discuss access to live data separately once the task requiring it is clear."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Resource",
+            "What to confirm at handover"
+          ],
+          [
+            "Domain",
+            "The company receives renewal notices and can recover access"
+          ],
+          [
+            "Code",
+            "The new developer can see history and the published revision"
+          ],
+          [
+            "Database and uploads",
+            "Storage location and recovery on a separate copy are documented"
+          ],
+          [
+            "Email",
+            "A test message arrives from the expected address"
+          ]
+        ]
+      },
+      {
+        "heading": "When to pause edits through chat",
+        "paragraphs": [
+          "Before manual development begins, agree which copy is authoritative. Record the revision and start a queue of new requests. If the founder continues to edit the same form in the builder while an engineer moves it into code, Friday’s meeting will be spent deciding whose changes survive.",
+          "Rehearse on a copy. Ask the developer to edit a button label and show where it changed and how to undo it. Keep the existing builder subscription active during that exercise. Decide whether to cancel only after checking sign-in, email, uploads and scheduled jobs outside the old environment."
+        ],
+        "list": []
+      },
+      {
+        "heading": "How much time should you allow?",
+        "paragraphs": [
+          "Ask for separate estimates for the inventory, an independently running copy and the first release. If the supplier has yet to see the database or establish whether files can be moved, a firm migration date would be guesswork. Close the first stage with a dependency list showing what stays in the builder, what can move and what will need to be recreated."
+        ],
+        "list": []
       },
       {
         "heading": "Make the first release deliberately small",

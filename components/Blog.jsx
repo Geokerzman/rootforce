@@ -32,8 +32,22 @@ function Index({ locale, entries, ui }) {
   </>;
 }
 
+function Comparison({ rows, heading }) {
+  const [columns, ...body] = rows;
+  return <table aria-label={heading}>
+    <thead><tr>{columns.map(label => <th scope="col" key={label}>{label}</th>)}</tr></thead>
+    <tbody>{body.map(([name, ...values]) =>
+      <tr key={name}>
+        <th scope="row">{name}</th>
+        {values.map((value, i) => <td key={columns[i + 1]}>{value}</td>)}
+      </tr>
+    )}</tbody>
+  </table>;
+}
+
 function Article({ locale, post, ui, next }) {
   const service = messages[locale].studio.services.find(item => item.slug === post.service);
+  const toc = post.sections.map(({ heading }, i) => <a key={heading} href={'#s'+i}>{heading}</a>);
   return <article>
     <header className="journal-intro">
       <div>
@@ -46,29 +60,31 @@ function Article({ locale, post, ui, next }) {
     <div className="journal-layout">
       <nav className="journal-toc">
         <p className="mono">{ui.contents}</p>
-        {post.sections.map(({ heading }, i) => <a key={heading} href={'#s'+i}>{heading}</a>)}
+        {toc}
       </nav>
       <div className="journal-copy">
         <p className="journal-lead">{post.answer}</p>
-        {post.sections.map(({ heading, paragraphs, list }, i) =>
+        <details className="journal-mobile-toc"><summary className="mono">{ui.contents}</summary>{toc}</details>
+        {post.sections.map(({ heading, paragraphs, list, table }, i) =>
           <section key={heading} id={'s'+i}>
             <h2>{heading}</h2>
             {paragraphs.map(text => <p key={text}>{text}</p>)}
+            {table && <Comparison rows={table} heading={heading} />}
             {list?.length > 0 && <ol start={1 + post.sections.slice(0,i).reduce((n,s) => n+s.list.length,0)}>
               {list.map(text => <li key={text}>{text}</li>)}
             </ol>}
           </section>
         )}
         {post.sources.length > 0 && <aside className="journal-sources"><span className="mono">{ui.sources}</span>
-          {post.sources.map(([name, href]) => <a key={href} href={href}>{name} <ArrowUpRight /></a>)}
+          {post.sources.map(([name, href]) => <a key={href} href={href} referrerPolicy="no-referrer">{name} <ArrowUpRight /></a>)}
         </aside>}
         <section className="journal-offer">
           <h2>{post.topic}</h2>
           <p>{post.prompt}</p>
           <BriefTrigger className="button light">{ui.discuss} <ArrowUpRight /></BriefTrigger>
-          <a href={servicePath(locale, post.service)}>{ui.related} / {service.title} ↗</a>
+          <a href={servicePath(locale, post.service)}>{ui.related} / {service.title} <ArrowUpRight /></a>
         </section>
-        <a className="journal-next" href={blogPath(locale, next.slug)}><span className="mono">{ui.next} ↗</span>{next.title}</a>
+        <a className="journal-next" href={blogPath(locale, next.slug)}><span className="mono">{ui.next} <ArrowUpRight /></span>{next.title}</a>
       </div>
     </div>
   </article>;

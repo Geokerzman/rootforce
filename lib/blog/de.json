@@ -22,6 +22,47 @@
         "list": []
       },
       {
+        "heading": "Liegt es am letzten Release?",
+        "paragraphs": [
+          "Wann gelang der letzte Kauf? Sind seit einer Veröffentlichung alle Bestellungen betroffen, lass die Zieladresse für Zahlungsbestätigungen, die Einstellungen des Liveprojekts und den Datenbankstand vor und nach der Umstellung vergleichen. Beim Wechsel auf die eigene Domain kann der Zahlungsdienst weiterhin Bestätigungen an die alte Adresse schicken.",
+          "Fehlen dagegen nur zwei von zwanzig Buchungen, lege eine erfolgreiche Bestellung desselben Tarifs daneben. Vergleiche die Zeitpunkte in derselben Zeitzone. Sind beide Zahlungen um 14:02 Uhr eingegangen, aber um 14:03 Uhr wurde nur ein Teilnehmer eingeschrieben? Jetzt hat der Entwickler eine konkrete Spur."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Drei Ursachen für dieselbe Beschwerde",
+        "paragraphs": [
+          "„Ich komme nicht rein“ klingt beim Kundenservice immer gleich. Je nach Befund braucht das Team einen anderen nächsten Schritt. Verwende interne Bestellnummern, damit Zahlungsdaten aus der gemeinsamen Korrespondenz herausbleiben."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Befund",
+            "Nächste Frage"
+          ],
+          [
+            "Bezahlt, Bestellung fehlt",
+            "Wohin ging die Bestätigung und hat der Server sie gespeichert?"
+          ],
+          [
+            "Bestellung vorhanden, Kurs gesperrt",
+            "Welcher Tarif wurde gekauft und welches Konto freigeschaltet?"
+          ],
+          [
+            "Erst nach erneuter Anmeldung geht es",
+            "Wann werden Berechtigungen in offenen Sitzungen aktualisiert?"
+          ]
+        ]
+      },
+      {
+        "heading": "Während der Fehlersuche weiterverkaufen",
+        "paragraphs": [
+          "Bestimme eine Person für den Abgleich. Sie hält manuelle Freischaltungen direkt bei der Bestellnummer fest. Holt das System später ausstehende Buchungen nach, drohen sonst doppelte Gutschriften. Ist ein ganzer Tarif betroffen, kann eine vorübergehende Verkaufspause mit Benachrichtigung zum Neustart sinnvoll sein.",
+          "Gleiche nach der Korrektur den gesamten Zeitraum vom letzten erfolgreichen Kauf bis zur Wiederherstellung ab. Nimm Stornierungen, Erstattungen und Testvorgänge heraus. Kläre jede verbleibende Abweichung einzeln. Selbst bei gleichen Gesamtsummen kann ein Kunde doppelt so viele Punkte erhalten haben und ein anderer gar keine."
+        ],
+        "list": []
+      },
+      {
         "heading": "Was gehört ins Angebot?",
         "paragraphs": [
           "Lass die Korrektur bestehender Buchungen und die dauerhafte Fehlerbehebung getrennt ausweisen. Zur Abnahme gehören ein Abgleich der offenen Fälle, ein wiederholbarer Test mit geschlossenem Tab und eine Meldung, wenn künftig eine bezahlte Bestellung ohne Freischaltung bleibt."
@@ -53,6 +94,56 @@
         "list": []
       },
       {
+        "heading": "Warum ein Abend und eine Woche im Angebot stehen",
+        "paragraphs": [
+          "Schau zuerst nach, wann der Auftrag jeweils als erledigt gilt. Der erste Entwickler will die Schaltfläche nach dem ersten Klick deaktivieren. Das hilft beim Doppeltippen. Der zweite prüft, ob zwei Personen auf verschiedenen Handys denselben freien Termin buchen können. Eine gesperrte Schaltfläche auf dem ersten Gerät hat auf das zweite keinerlei Einfluss.",
+          "Gib beiden denselben Versuch vor. Zwei Kunden sehen Freitag um 16 Uhr und bestätigen gleichzeitig. Einer erhält die Zusage. Der andere erfährt, dass der Termin vergeben ist, und kann ohne erneute Eingabe seiner Daten ausweichen. Im Kalender erscheint ein Termin, am Empfang kommt eine E-Mail an. Bei Anzahlungen muss auch der zweite Zahlungsvorgang geklärt sein."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wo eine Kostengrenze sinnvoll ist",
+        "paragraphs": [
+          "Bei unklarer Ursache kannst du die Arbeiten schrittweise freigeben. Die Tabelle rechnet weiterhin mit 100 € pro Stunde. Rechts stehen die bis dahin insgesamt angefallenen Kosten."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Entscheidungspunkt",
+            "Vorliegendes Ergebnis",
+            "Bisherige Kosten"
+          ],
+          [
+            "Nach 6 Stunden",
+            "Fehlerbedingungen und Lösungswege",
+            "600 €"
+          ],
+          [
+            "Weitere 8 Stunden",
+            "Korrektur im Testsystem",
+            "1.400 €"
+          ],
+          [
+            "Weitere 6 Stunden",
+            "Ergebnisse für parallele Buchungen und Stornos",
+            "2.000 €"
+          ],
+          [
+            "Weitere 4 Stunden",
+            "Kontrolle im Betrieb und Anleitung zur Rücknahme",
+            "2.400 €"
+          ]
+        ]
+      },
+      {
+        "heading": "Wenn das Budget nur für die Diagnose reicht",
+        "paragraphs": [
+          "Vereinbare das Format vor Beginn. Ein anderer Entwickler sollte mit dem Bericht ohne Rücksprache weiterarbeiten können. Dazu gehören die geprüfte Version, die einzelnen Schritte, die Sicherheit der Diagnose und offene Fragen. Trat der Fehler in sechs Stunden nie auf, lass dir erklären, welche Beobachtungen beim nächsten Vorfall helfen würden.",
+          "Auch die nächste Untersuchung lässt sich begrenzen. Zwei Stunden für die Prüfung eines vermuteten Kalenderkonflikts kosten beispielsweise 200 €. Frage, welche Entscheidung du danach treffen kannst. Bleibt nur die Aussicht auf weitere Suche, warte mit der Buchung einer ganzen Woche."
+        ],
+        "list": []
+      },
+      {
         "heading": "Wann muss neu kalkuliert werden?",
         "paragraphs": [
           "Trägt das Team Termine zusätzlich in einen externen Kalender ein, braucht es eine Regel für widersprüchliche Einträge. Kläre zuerst, welcher Kalender Vorrang hat. Lass dir die Diagnose schriftlich geben, damit auch ein anderer Entwickler darauf aufbauen kann."
@@ -80,6 +171,47 @@
         "heading": "Wenn jemand das Team verlässt",
         "paragraphs": [
           "Entferne einen externen Mitarbeiter. Lass anschließend den Inhaber über die veröffentlichte Domain sein Passwort zurücksetzen. Prüfe die noch offene Sitzung des Mitarbeiters und das Ziel des Links in der E-Mail. Ein Verweis auf die Vorschau kann den Inhaber aussperren."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Eine Anmeldung ohne Hilfe des Erstellers",
+        "paragraphs": [
+          "Gib einem Kollegen die veröffentlichte Adresse und ein Ziel, etwa ein Teammitglied einzuladen und ihm ein Projekt zu übergeben. Verrate nicht, wo die Schaltfläche sitzt. Beobachte, wann er zum ersten Mal Hilfe braucht. Eine Einladung kann sofort eintreffen und nach der Anmeldung trotzdem in einem leeren Arbeitsbereich enden. Der Empfänger gründet womöglich eine zweite Firma und findet die erste nicht mehr.",
+          "Wiederhole den Versuch nach Ablauf der Einladung mit derselben Adresse. Wer kann eine neue ausstellen? Was geschieht mit der alten? Braucht der Support dafür das persönliche Lovable-Konto des Erstellers, plane vor der offenen Registrierung einen eigenen Weg für solche Fälle ein."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was kann bis zum Ende des Piloten warten?",
+        "paragraphs": [
+          "Besprich die Ergebnisse mit der Person, die Kundenanfragen beantwortet. Rechne den Aufwand für jede Übergangslösung aus. Ein manueller Import von 20 Minuten dauert bei sechs Firmen insgesamt zwei Stunden. Bei sechzig Firmen sind es bereits zwanzig Stunden."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Beobachtung",
+            "Entscheidung"
+          ],
+          [
+            "Eine fremde Rechnung erscheint im Export",
+            "Einladungen bis zur erfolgreichen Nachprüfung stoppen"
+          ],
+          [
+            "Der erste Import braucht Unterstützung",
+            "Einladungen begrenzen und Termine vereinbaren"
+          ],
+          [
+            "Nach dem Hochladen fehlt ein Hinweis",
+            "Eine Beispieldatei in der Willkommensmail mitsenden"
+          ]
+        ]
+      },
+      {
+        "heading": "Vom Gratiszugang zum Abo",
+        "paragraphs": [
+          "Lege in einer Testfirma mehrere Dokumente an und wechsle den Tarif. Nach einem Wechsel in einen kleineren Tarif besitzt der Kunde eventuell mehr Projekte als erlaubt. Darf er alte Daten weiterhin lesen und exportieren? Welche Änderungen bleiben möglich? Wer sieht die Zahlungsaufforderung?",
+          "Schreib eine Antwort an einen Kunden, der versehentlich die Verlängerung deaktiviert hat. Geh jede Zusage im Produkt durch. Vielleicht kann der Inhaber sein Abo selbst wieder aktivieren, während der Support die Rollen aller Kollegen einzeln wiederherstellen muss."
         ],
         "list": []
       },
@@ -133,6 +265,51 @@
         ]
       },
       {
+        "heading": "Wie viel wurde tatsächlich geprüft?",
+        "paragraphs": [
+          "Stell dir einen Bericht mit vierzehn grünen Zeilen vor. In der letzten steht, dass ehemalige Mitarbeiter weiterhin vertrauliche Dokumente erhalten. Bei einer Buchhaltungsplattform kann dieser eine Befund schwerer wiegen als das Gesamtergebnis. Kläre, welche Informationen noch zugänglich sind und wie sich der Zugriff sofort begrenzen lässt.",
+          "Kennzeichne ungeprüfte Punkte gesondert. Ohne einen zweiten Testkunden konnte der Prüfer die Trennung der Mandanten kaum bestätigen. Eine leere Spalte für Befunde wäre missverständlich. Lass den Grund und die Voraussetzungen für den Abschluss der Prüfung festhalten."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Beispiel für einen brauchbaren Befund",
+        "paragraphs": [
+          "Ein externer Mitarbeiter verliert den Zugriff auf ein Projekt, bekommt aber weiter Wochenberichte per E-Mail. Die Mitgliederliste wurde sofort aktualisiert. Der Verteiler wird separat geführt. Ohne einen Versand während der Prüfung wäre das Problem leicht unentdeckt geblieben."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Feld im Bericht",
+            "Beispieleintrag"
+          ],
+          [
+            "Vereinbarte Regel",
+            "Entfernte Mitglieder erhalten keine neuen Berichte"
+          ],
+          [
+            "Beobachtung",
+            "Nach der Entfernung kam eine E-Mail mit Testdaten an"
+          ],
+          [
+            "Sofortmaßnahme",
+            "Der Verantwortliche hat den automatischen Versand pausiert"
+          ],
+          [
+            "Abschlusskriterium",
+            "Beide folgenden Testberichte kamen nur beim aktiven Mitglied an"
+          ]
+        ]
+      },
+      {
+        "heading": "Was umfasst der Preis für die Nachprüfung?",
+        "paragraphs": [
+          "Frag nach, ob tatsächlich die für die Veröffentlichung vorgesehene Version geprüft wird. Beim Wochenbericht müssen ehemalige Mitglieder ausscheiden und aktive Mitglieder weiterhin Post bekommen. Ein vollständig abgeschalteter Versand hätte ebenfalls keine falsch zugestellten Nachrichten zur Folge.",
+          "Vereinbare die Frist für Korrekturen, die Zahl der enthaltenen Nachprüfungen und die Form der Nachweise. Hat das Team nach der ersten Prüfung den Dateispeicher ausgetauscht oder die Anmeldung geändert, gib dem Prüfer eine Übersicht. Frühere Ergebnisse gelten möglicherweise nur noch für die alte Version."
+        ],
+        "list": []
+      },
+      {
         "heading": "Was gehört in den Prüfbericht?",
         "paragraphs": [
           "Verlange ein anonymisiertes Beispiel eines Befunds samt Nachprüfung und verbleibendem Risiko. Vereinbare vorab, welche Anforderungen des OWASP ASVS geprüft werden. Die Liste allein ist kein Sicherheitszertifikat."
@@ -159,6 +336,47 @@
         "heading": "Wenn Informationen fehlen",
         "paragraphs": [
           "Steht an einer Bestellung lediglich „bezahlt“, fehlen Betrag, Zeitpunkt und Empfänger früherer Erstattungen. Aufräumen im Code bringt diese Angaben nicht zurück. Lass ein separates Buchungsjournal und den Abgleich mit dem Zahlungsanbieter kalkulieren. Katalog und Anmeldung können bleiben."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Ein Refactoring zur Probe",
+        "paragraphs": [
+          "Wähle eine Regel, die sich im letzten Jahr mehrfach geändert hat. Im Shop könnte das die Verteilung eines Rabatts auf zurückgegebene Artikel sein. Lass die Berechnung auslagern und mit anonymisierten früheren Bestellungen durchspielen. Während des Versuchs fließt kein Geld.",
+          "Das wichtigste Ergebnis ist die Liste der Abweichungen. Die Buchhaltung legt jeweils fest, welches Ergebnis stimmt und seit wann die Regel gilt. Hat der Shop im Juli seine Bedingungen geändert, braucht eine im August retournierte Bestellung aus dem Juni womöglich noch die alte Berechnung. An fünf Beispielen lässt sich das günstiger klären als nach der Neuberechnung eines ganzen Jahres."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Ergebnisse richtig einordnen",
+        "paragraphs": [
+          "Vereinbare vorher, wie sich die Ergebnisse auf den nächsten Auftrag auswirken. Sonst kann aus einer kleinen Probe unbemerkt ein monatelanger Umbau werden."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Ergebnis der Probe",
+            "Nächsten Aufwand schätzen"
+          ],
+          [
+            "Beträge stimmen, nur ein Modul war betroffen",
+            "Weitere Ansichten schrittweise umstellen"
+          ],
+          [
+            "Die Rabatthistorie fehlt",
+            "Einträge wiederherstellen und Herkunft dokumentieren"
+          ],
+          [
+            "Für jeden Test muss der ganze Shop laufen",
+            "Die Berechnung zuerst von E-Mail, Lager und Zahlung trennen"
+          ]
+        ]
+      },
+      {
+        "heading": "Was der Parallelbetrieb kostet",
+        "paragraphs": [
+          "Beim Neubau beantwortet jemand weiterhin Fragen zum alten Shop, während die neue Lösung entsteht. Acht Stunden Betreuung pro Woche ergeben in zwölf Wochen 96 Stunden. Bei beispielhaften 90 € pro Stunde kommen 8.640 € hinzu, falls die Betreuung im Angebot fehlt.",
+          "Wann nimmt das alte System die letzte Bestellung an? Wer gibt die Umstellung frei und unter welchen Umständen wird sie rückgängig gemacht? Kläre besonders, wo die Einkäufe zwischen Umstellung und möglicher Rückkehr landen. In der Sicherung vom Vortag fehlen genau diese Bestellungen."
         ],
         "list": []
       },
@@ -194,6 +412,47 @@
         "list": []
       },
       {
+        "heading": "Wo kommen Zweifel auf?",
+        "paragraphs": [
+          "Nimm die letzten zehn Kundengespräche einschließlich der Telefonate. Lass den Vertrieb den ersten Einwand jeweils wörtlich aufschreiben. „Kommen Sie auch nach Potsdam?“ „Geht das unter einer Dachschräge?“ „Muss ich vorher ein Aufmaß buchen?“ Diese Fragen gehören auf die Seite. Wer dieselben Zweifel hat und ungern telefoniert, geht womöglich einfach wieder.",
+          "Öffne die Seite mit diesen Fragen auf dem Handy. Wie weit musst du scrollen, bis klar ist, dass die Tischlerei Dachschrägen einpasst? Steckt die Antwort in der Bildunterschrift des vierten Fotos einer Galerie, stelle sie versuchsweise neben das erste Projekt."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Welche Arbeit zuerst beauftragen?",
+        "paragraphs": [
+          "Je nach Ursache sind unterschiedliche Personen im Betrieb gefragt. Lass dir für jede Empfehlung zeigen, auf welcher Beobachtung sie beruht."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Beobachtung",
+            "Erster Prüfpunkt"
+          ],
+          [
+            "Anrufe aus zu weit entfernten Orten",
+            "Wo steht das Liefergebiet und wo laufen Anzeigen?"
+          ],
+          [
+            "Kunden bitten um ein Formular per E-Mail",
+            "Kann man ein Handyfoto anhängen und ohne technische Zeichnung fortfahren?"
+          ],
+          [
+            "E-Mails kommen an, Angebote bleiben aus",
+            "Wie schnell antwortet der Vertrieb und was fordert er an?"
+          ]
+        ]
+      },
+      {
+        "heading": "Ergebnisse mit wenigen Daten beurteilen",
+        "paragraphs": [
+          "Stell dir 800 Besuche auf Leistungsseiten und acht Anfragen vor. Zwei passen zu Budget und Liefergebiet. Im Folgemonat sind es 600 Besuche, sechs Anfragen und vier passende Projekte. Die Anfragequote bleibt bei 1 %. Die Zahl möglicher Aufträge hat sich verdoppelt. Bei so kleinen Mengen kann ein einziger Großauftrag das Bild ändern. Vergleiche deshalb mehrere ähnliche Zeiträume.",
+          "Wenn du Besuche nicht misst, führe ein Wochenprotokoll. Halte Kanal, Auftragsart, Absagegrund und versandte Angebote fest. Frage, auf welcher Seite das entscheidende Beispiel stand. Über Besucher, die still gegangen sind, erfährst du damit wenig. Dafür siehst du, an welchen Fragen die Angebotserstellung immer wieder hängen bleibt."
+        ],
+        "list": []
+      },
+      {
         "heading": "Erst eine Seite testen",
         "paragraphs": [
           "Ersetze „Kontakt aufnehmen“ durch „Raummaße für eine erste Schätzung senden“. Vergleiche passende Anfragen je 100 relevanter Besuche in ähnlichen Zeiträumen. Zwei Aufträge aus der Umgebung können wertvoller sein als dreißig Anfragen von außerhalb des Liefergebiets."
@@ -221,6 +480,51 @@
         "heading": "Wer geht am Freitag ans Telefon?",
         "paragraphs": [
           "Fehlt kurz vor Feierabend eine Anfrage, braucht die Kundenbetreuung einen festen Ansprechpartner. Wer prüft die Zustellung? Wer informiert den Kunden? Ist das Wochenende abgedeckt? Übernimm die vereinbarten Reaktionszeiten und Ausnahmen in dein eigenes Kundenangebot."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was der Partner zusätzlich zum Entwurf braucht",
+        "paragraphs": [
+          "Zeige zwei echte Ansichten aus dem Vertrieb mit erfundenen Daten. Die erste sieht der Besucher nach dem Absenden. Die zweite öffnet der Vertrieb im CRM. Dazwischen können Währung, Korrespondenzsprache und Standort verloren gehen. Verwendet das CRM eine Filialnummer, kläre die Herkunft der Zuordnung und wer sie bei einer Neueröffnung pflegt.",
+          "Was verspricht „Anfrage eingegangen“? Der Besucher erwartet einen Rückruf. Für den Entwickler bedeutet die Meldung womöglich, dass der Server die Nachricht zur späteren Zustellung gespeichert hat. Dann braucht der Vertrieb eine Übersicht offener Anfragen und eine Bestätigung, sobald der zweite Versuch erfolgreich war."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Beispiel für die Aufgabenverteilung",
+        "paragraphs": [
+          "Ersetzt die Rollen der letzten Spalte durch konkrete Namen. Steht dort für die Freigabe der CRM-Felder nur „Kunde“, gehen Zugriffsanfragen und Termine zwischen Agentur und Auftraggeber leicht verloren."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Ereignis",
+            "Ausführung",
+            "Freigabe"
+          ],
+          [
+            "Pflichtfeld ändert sich",
+            "Integrationspartner passt die Zuordnung an",
+            "CRM-Leitung"
+          ],
+          [
+            "Formular zeigt Fehler",
+            "Frontend prüft die vereinbarte Antwort",
+            "Projektleitung"
+          ],
+          [
+            "Zustellung läuft wieder",
+            "Partner gleicht wartende Anfragen ab",
+            "Vertrieb"
+          ]
+        ]
+      },
+      {
+        "heading": "Marge vor Vertragsabschluss prüfen",
+        "paragraphs": [
+          "Eine Agentur verkauft die Integration für 9.000 € und bezahlt dem Partner 5.400 €. Die verbleibenden 3.600 € müssen auch den eigenen Aufwand decken. Bei internen Kosten von 60 € pro Stunde verschlingen zwanzig Stunden Abstimmung und zehn Stunden Prüfung 1.800 €. Vor weiteren Ausgaben bleiben 1.800 € übrig.",
+          "Zwei zusätzliche Kundenrunden mit je zehn Stunden reduzieren den Betrag auf 600 €. Kläre vor der Preiszusage, wer Änderungen nach der Feldfreigabe bezahlt, wie lange der Kunde den Piloten prüfen darf und ob der Partner die Vorführung unter eurem Namen wiederholt."
         ],
         "list": []
       },
@@ -256,6 +560,51 @@
         "list": []
       },
       {
+        "heading": "Ab wann rechnet sich die Investition?",
+        "paragraphs": [
+          "Ziehe von den 56.000 € für die eigene Lösung die 28.920 € für Lizenzen und Einrichtung der Standardsoftware ab. Die Zeitersparnis muss 27.080 € ausgleichen. Bei 40 € pro Stunde sind das 677 Stunden in drei Jahren. Auf 144 Arbeitswochen verteilt musst du wöchentlich ungefähr vier Stunden und 42 Minuten einsparen.",
+          "Das ist die Mindestersparnis unter diesen Annahmen. Sinkt die Nacharbeit von fünf auf anderthalb Stunden, gewinnst du nur dreieinhalb Stunden pro Woche. Auch diese Zeit bringt erst dann einen finanziellen Vorteil, wenn das Team etwa mehr Aufträge annehmen oder Überstunden abbauen kann."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Nur die fehlende Funktion kaufen?",
+        "paragraphs": [
+          "Angenommen, der Anbieter verlangt für eine Anbindung der Retouren einmalig 6.000 € und monatlich 100 € Wartung. Eine Stunde Nacharbeit pro Woche bleibt übrig. Wir rechnen wieder über drei Jahre einschließlich Einrichtung der Standardsoftware."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Variante",
+            "Enthaltene Kosten",
+            "Drei Jahre"
+          ],
+          [
+            "Abo",
+            "Lizenzen, Einrichtung und fünf Stunden pro Woche",
+            "57.720 €"
+          ],
+          [
+            "Abo mit Anbindung",
+            "Lizenzen, Einrichtung, Anbindung, Wartung und eine Stunde pro Woche",
+            "44.280 €"
+          ],
+          [
+            "Eigene Lösung",
+            "Entwicklung und Betrieb ohne Nacharbeit",
+            "56.000 €"
+          ]
+        ]
+      },
+      {
+        "heading": "Den Ausstieg mitrechnen",
+        "paragraphs": [
+          "Lass einen abgeschlossenen Auftrag samt Positionen, Korrekturen, Anhängen und Retouren exportieren. Öffne das Ergebnis außerhalb der Software. Lässt sich eine Gutschrift der ursprünglichen Position zuordnen? Bleiben nur Tagessummen übrig, verursacht ein späterer Wechsel zusätzliche Arbeit.",
+          "Ist der Export im gewählten Tarif enthalten? Wie lange dauert er? Wer kann ihn ausführen, wenn der Administrator das Unternehmen verlässt? Stelle dem Entwickler einer eigenen Lösung dieselben Fragen. Der Besitz des Quellcodes sagt wenig darüber aus, ob sich die Daten problemlos übertragen lassen."
+        ],
+        "list": []
+      },
+      {
         "heading": "Welche Annahme verdient einen zweiten Blick?",
         "paragraphs": [
           "Miss die Nacharbeit zwei Wochen lang. Bei zwei Stunden pro Woche sinken die Gesamtkosten der Standardlösung auf 40.440 €. Lass zusätzlich eine kleine Schnittstelle kalkulieren, die nur die Retoure automatisiert und die vorhandene Software weiter nutzt."
@@ -282,6 +631,51 @@
         "heading": "Die erste Woche gehört alten Links",
         "paragraphs": [
           "Öffne die meistbesuchten Adressen des Vormonats, den Link auf einer alten Rechnung und den QR-Code im gedruckten Prospekt. Landest du jeweils bei der richtigen Leistung? Eine pauschale Weiterleitung zur Startseite kann einen unterbrochenen Buchungsweg verdecken. Beobachte in der Search Console die Klicks auf alte und neue Seiten."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wen anrufen, wenn die Buchung ausfällt?",
+        "paragraphs": [
+          "Für eine Praxis ist eine erreichbare Startseite wenig wert, wenn auf dem Handy der Terminkalender leer bleibt. Eine einfache Verfügbarkeitsprüfung der Startseite kann diesen Ausfall übersehen. Wähle mit dem Dienstleister einen Vorgang, dessen Ausfall sofort Umsatz kostet. Vereinbare Prüfintervalle und Empfänger der Meldung.",
+          "Ein eigener Testkalender eignet sich, sofern die Buchung denselben Weg nimmt wie beim Kunden. Kennzeichne Testtermine, nimm sie aus der Statistik und vereinbare ihre Löschung. Patienten dürfen durch eine laufende Prüfung keinen freien Termin verlieren."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was kommt im ersten Monat in den Kalender?",
+        "paragraphs": [
+          "Bestimme für jeden Punkt eine Person und den nächsten Prüftermin. „Die Agentur kümmert sich“ hilft am Freitagabend wenig, wenn der frühere Geschäftsführer noch die Karte für die Domainverlängerung verwaltet."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Wann",
+            "Prüfung",
+            "Dokumentation"
+          ],
+          [
+            "Zum Start",
+            "Formular und Antwort des Vertriebs",
+            "Zustellzeit und Testnummer"
+          ],
+          [
+            "Nach einer Woche",
+            "Alte Adressen und mobile Buchung",
+            "Fehler und Zuständigkeiten"
+          ],
+          [
+            "Bis Monatsende",
+            "Wiederherstellung und Verlängerungen",
+            "Dauer und Zahlungstermine"
+          ]
+        ]
+      },
+      {
+        "heading": "Eine Sicherung mit einer aktuellen Änderung prüfen",
+        "paragraphs": [
+          "Am Montag ändert die Verwaltung die Öffnungszeiten, am Dienstag löscht sie versehentlich die Seite. Lass die Wiederherstellung auf einer separaten Kopie vorführen. Öffne die Seite und vergleiche die Zeiten. Erscheint der alte Plan, weißt du, wie viel aktuelle Arbeit bei einer Wiederherstellung verloren gehen kann.",
+          "Was passiert mit Anfragen, die nach der Sicherung eingingen? Speichert das Formular in derselben Datenbank, kann das Zurückspielen der gesamten Website auch diese Einträge betreffen. Kläre, ob sich eine einzelne Seite separat wiederherstellen lässt und wer anschließend die eingegangenen Anfragen abgleicht."
         ],
         "list": []
       },
@@ -317,6 +711,64 @@
         "list": []
       },
       {
+        "heading": "Warum die Seitenzahl wenig über den Preis sagt",
+        "paragraphs": [
+          "Ein Heizungsbetrieb kann zwanzig Leistungsseiten mit derselben Vorlage haben. Bild, Beschreibung und Gerät wechseln, der Aufbau bleibt gleich. Der Nachbar hat nur drei Seiten, doch eine davon fragt Wohnfläche und Dämmung ab und berechnet einen Richtwert. Hier bestimmen Rechenregeln, Sonderfälle und die fachliche Prüfung durch den Betrieb den Aufwand.",
+          "Liste vor der Anfrage die unterschiedlichen Seitentypen auf. Ergänze jeweils die Anzahl der Inhalte, die zuständige Person und die gewünschte Aktion der Besucher. Damit kalkulieren zwei Agenturen auf derselben Grundlage. Lege beim Umzug die Adressen bei, die erhalten bleiben müssen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Zwei Angebote vergleichbar machen",
+        "paragraphs": [
+          "Angenommen, eine Agentur verlangt 3.200 €, die andere 4.100 €. Beim ersten Angebot erledigt der Auftraggeber Redaktion und Umzug selbst. Beim zweiten sind beide Arbeiten enthalten. Wir ergänzen beim ersten Angebot eine unabhängige Schätzung dieser Aufgaben. Dieses Beispiel vergleicht zwei einsprachige Websites."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Position",
+            "Agentur A",
+            "Agentur B"
+          ],
+          [
+            "Angebot",
+            "3.200 €",
+            "4.100 €"
+          ],
+          [
+            "Textredaktion",
+            "650 €",
+            "Inklusive"
+          ],
+          [
+            "Umzug und Linkprüfung",
+            "450 €",
+            "Inklusive"
+          ],
+          [
+            "Vergleichspreis",
+            "4.300 €",
+            "4.100 €"
+          ]
+        ]
+      },
+      {
+        "heading": "In vier Wochen ist Eröffnung. Wo lässt sich sparen?",
+        "paragraphs": [
+          "Der Betrieb hat erst für zwei Leistungen ein Montageteam und fertige Bilder. Veröffentliche diese Seiten zuerst. Nutze eine als Vorlage, teste die Anfrage am Handy und übergib einem Mitarbeiter die Anleitung. Bevor du ein umfangreiches Redaktionssystem kaufst, lass ihn auf einer Testkopie ohne Hilfe einen Preis und ein Foto ändern.",
+          "Wechselt das Angebot zweimal jährlich, vergleiche die Kosten einzelner Änderungen mit Anschaffung und Pflege eines Editors. Bei angenommenen 150 € pro Änderungspaket kosten sechs Aktualisierungen in drei Jahren 900 €. Der bearbeitbare Katalog aus unserem Beispiel kostet 1.600 € in der Entwicklung. Bei wöchentlichen Änderungen kann er sich deutlich früher rechnen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Muster für die erste Anfrage",
+        "paragraphs": [
+          "„Wir installieren Heizungen im Raum Köln. Wir brauchen Anfragen für Vor-Ort-Termine mit Postleitzahl und Gebäudetyp. Acht Seiten und deutsche Texte sind vorhanden. Fotos kommen am 15. März. Zwei Adressen stehen auf gedruckten Flyern. Bitte kalkulieren Sie Start, Umzug und das erste Jahr Betreuung sowie separat die Möglichkeit, Leistungen selbst zu pflegen.“",
+          "Damit kann eine Agentur die entscheidenden Kostenfragen stellen. Termine und verfügbare Inhalte sind besonders wichtig, wenn zum Start bereits Werbung gebucht ist."
+        ],
+        "list": []
+      },
+      {
         "heading": "Was kostet das erste Jahr?",
         "paragraphs": [
           "Lass Hosting, Lizenzen und Wartung getrennt ausweisen. Bei beispielhaften 80 € monatlich kostet die kleinere Variante im ersten Jahr 4.160 € netto. Prüfe, ob die Angebote Umsatzsteuer enthalten, wie viele Korrekturrunden vorgesehen sind und auf wen die Domain registriert wird."
@@ -343,6 +795,58 @@
         "heading": "Eine Regel mit finanziellen Folgen",
         "paragraphs": [
           "Versuche in einem Rechnungsprogramm, einen Entwurf nach der Freigabe als Rechnung erneut zu ändern. Kläre vorab mit der Buchhaltung, was passieren soll. Lass dir zeigen, dass die Regel in der Oberfläche und beim Import greift. Ein Test, der lediglich die Seite öffnet, hilft hier kaum."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was unterscheidet Vorführung und Abnahme?",
+        "paragraphs": [
+          "Bei der Vorführung bestimmt der Entwickler den Ablauf. Bei der Abnahme entscheidet die Person, die später damit arbeitet. Bitte die Buchhaltung um ein anonymisiertes Beispiel aus dem Vormonat, etwa eine Teilretoure nach Monatsabschluss. Spiele den Vorgang mit einem gewöhnlichen Mitarbeiterkonto durch. Der Entwickler hat vielleicht Rechte, die der Buchhaltung am Montag fehlen.",
+          "Halte Ausgangsdaten und Sollzustand vor dem Termin fest. Sind zwei Abteilungen uneinig, wann eine Rechnung endgültig wird, klärt zuerst diese Frage. Ein Entwickler könnte beide Varianten korrekt umsetzen und trotzdem eine Abteilung im Alltag blockieren."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Ein Eintrag im Abnahmeprotokoll",
+        "paragraphs": [
+          "„Import funktioniert“ lässt viel Spielraum. Beschreibe die Datei, die erwartete Anzahl der Einträge und das Verhalten bei erneutem Hochladen. Das Beispiel setzt voraus, dass gültige Zeilen einzeln übernommen werden dürfen."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Feld",
+            "Beispiel"
+          ],
+          [
+            "Eingabe",
+            "Zehn Rechnungen, bei einer fehlt die Nummer"
+          ],
+          [
+            "Sollzustand",
+            "Neun Einträge und eine verständliche Meldung mit Zeilennummer"
+          ],
+          [
+            "Erneuter Import",
+            "Keine zusätzlichen Rechnungen, der Hinweis bleibt sichtbar"
+          ],
+          [
+            "Nach Korrektur",
+            "Eine Rechnung kommt hinzu und die Gesamtsumme stimmt"
+          ]
+        ]
+      },
+      {
+        "heading": "Was vor der letzten Zahlung vorliegen sollte",
+        "paragraphs": [
+          "Wo liegt alles, was die Firma in sechs Monaten für Änderungen braucht? Neben dem Repository können das Einstellungen im Baukasten, Datenbankregeln, E-Mail-Vorlagen, lizenzierte Schriften oder Automatisierungen im persönlichen Konto des Dienstleisters sein. Halte jeweils Inhaber, Zugangsweg und Bedingungen der weiteren Nutzung fest.",
+          "Frag ausdrücklich nach Funktionen, die noch Beispieldaten verwenden. Ein fertiges Dashboard kann sich auf Knopfdruck aktualisieren, obwohl der Umsatz aus einer Beispieldatei stammt. Erfasse einen Testverkauf mit bekanntem Betrag und beobachte, wann sich Bericht, Export und Kundenakte ändern."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Welche Mängel können warten?",
+        "paragraphs": [
+          "Betrachte die Folgen für die erste Arbeitswoche. Lassen sich Rechnungsbeträge unbemerkt ändern oder braucht man zum Start den Laptop des Entwicklers, verlange eine Korrektur und eine erneute Vorführung. Bei einer ungünstigen Spaltenfolge kann die Buchhaltung vorübergehend selbst umsortieren. Halte Zeitaufwand und Ende dieser Übergangslösung fest."
         ],
         "list": []
       },
@@ -378,6 +882,58 @@
           "Verantwortliche für Hosting, Datenbank, Domain, E-Mail und Zahlungsdienst samt Verlängerungsterminen.",
           "Namen der Umgebungsvariablen ohne geheime Werte, eine Startanleitung und erfundene Testdaten."
         ]
+      },
+      {
+        "heading": "Wenn du nur einen Link zum Baukasten hast",
+        "paragraphs": [
+          "Beginne im eigenen Konto. Suche das Projekt, die zuletzt veröffentlichte Version, die verbundene Domain und die Abrechnung. Kläre, was der Export umfasst. In einem Download der Oberfläche können Datenbankinhalte, hochgeladene Dateien, Hintergrundaufgaben und Einstellungen für externe Anmeldedienste fehlen.",
+          "Lass den Entwickler einen Vorgang aufzeichnen. Ein Besucher schickt eine Anfrage, der Betrieb sieht sie im Kundenbereich und eine E-Mail kommt an. Kläre für jeden Schritt Speicherort und Kontoinhaber. Verschickt eine Automatisierung im persönlichen Konto des Gründers die E-Mail, muss diese Abhängigkeit vor der Kündigung des Baukastens geklärt sein."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Zugänge vergeben und die Kontrolle behalten",
+        "paragraphs": [
+          "Lade den Entwickler über die vorgesehenen Rollen der einzelnen Dienste ein. Ein gemeinsames Passwort muss dafür niemand verschicken. Für die erste Einschätzung reichen eventuell Lesezugriff auf den Code und eine Testumgebung. Besprecht den Zugriff auf echte Kundendaten gesondert, sobald der Zweck feststeht."
+        ],
+        "list": [],
+        "table": [
+          [
+            "Bereich",
+            "Prüfung bei der Übergabe"
+          ],
+          [
+            "Domain",
+            "Die Firma erhält Verlängerungshinweise und kann den Zugang wiederherstellen"
+          ],
+          [
+            "Code",
+            "Der Entwickler sieht Versionsverlauf und veröffentlichten Stand"
+          ],
+          [
+            "Datenbank und Dateien",
+            "Speicherort und Wiederherstellung auf einer Kopie sind dokumentiert"
+          ],
+          [
+            "E-Mail",
+            "Eine Testnachricht vom richtigen Absender kommt an"
+          ]
+        ]
+      },
+      {
+        "heading": "Wann sollten Änderungen im Chat pausieren?",
+        "paragraphs": [
+          "Legt vor der manuellen Entwicklung fest, welche Kopie maßgeblich ist. Haltet die Version fest und sammelt neue Wünsche in einer Liste. Bearbeitet der Gründer im Baukasten dasselbe Formular, das der Entwickler gerade überträgt, dreht sich der Freitagstermin womöglich nur noch darum, welche Änderungen bleiben.",
+          "Probiert es an einer Kopie aus. Lass die Beschriftung einer Schaltfläche ändern und zeigen, wo die Änderung ankommt und wie sie sich zurücknehmen lässt. Behalte das bestehende Abo währenddessen. Entscheide erst über die Kündigung, wenn Anmeldung, E-Mail, Uploads und geplante Aufgaben außerhalb der alten Umgebung funktionieren."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wie viel Zeit braucht die Übergabe?",
+        "paragraphs": [
+          "Lass Bestandsaufnahme, unabhängige Kopie und erste Veröffentlichung getrennt schätzen. Solange der Dienstleister die Datenbank nicht gesehen hat und die Übertragbarkeit der Dateien unklar ist, bleibt ein fester Umzugstermin Spekulation. Am Ende der ersten Phase sollte eine Liste zeigen, was im Baukasten bleibt, was umzieht und was neu entstehen muss."
+        ],
+        "list": []
       },
       {
         "heading": "Der erste Release darf klein sein",

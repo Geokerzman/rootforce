@@ -1,3 +1,4 @@
+import ArrowUpRight from '@/components/ArrowUpRight';
 import { blogPath, journal } from '@/lib/blog';
 import Brand from '@/components/Brand';
 import HeaderState from '@/components/HeaderState';
@@ -21,7 +22,7 @@ export default function SiteHeader({ locale, service, document, page, contactAct
     <Brand label={t.homeLabel} href={pagePath ? home : undefined} />
     <nav className={document ? 'legal-header-nav' : undefined} aria-label={t.navigation}>
       {service && <a className="service-header-home" href={`${home}#approach`}>{serviceUi[locale].back}</a>}
-      {document && <a className="legal-home-link" href={home}>{legal.homeShort}</a>}
+      {document && <a className="legal-home-link" href={home}>{legal.homeShort} <ArrowUpRight /></a>}
       {variant === 'landing' && <div className="landing-shortcuts">
         <a href="#approach" data-sections="approach services"><span className="nav-index">01</span>{t.nav.services}</a>
         <a href="#process" data-sections="process"><span className="nav-index">02</span>{t.nav.process}</a>

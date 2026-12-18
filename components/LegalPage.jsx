@@ -1,3 +1,4 @@
+import ArrowUpRight from '@/components/ArrowUpRight';
 import { contentDates } from '@/lib/content-dates';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
@@ -71,7 +72,7 @@ export default function LegalPage({ locale, document }) {
               <span>70191 Stuttgart</span>
               <span>{ui.country}</span>
             </address>}
-            {section.links && <ul className="legal-sources">{section.links.map(link => <li key={link.href}><a href={link.href}>{link.label} <span aria-hidden="true">↗</span></a></li>)}</ul>}
+            {section.links && <ul className="legal-sources">{section.links.map(link => <li key={link.href}><a href={link.href}>{link.label} <ArrowUpRight /></a></li>)}</ul>}
           </section>)}
         </div>
       </div>
