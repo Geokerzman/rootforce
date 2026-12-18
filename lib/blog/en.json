@@ -1,0 +1,391 @@
+{
+  "ai-app-production-failures": {
+    "title": "Why your AI-built app breaks in production",
+    "topic": "AI Project Rescue",
+    "description": "A customer pays and still sees a locked account. Follow one order from checkout to access before paying for a rewrite.",
+    "answer": "A demo usually proves that one person can finish a task once. Production asks a different question. What happens when the same task runs twice, finishes late or stops halfway through?",
+    "prompt": "Tell us which action failed, who was affected and when it last worked. Leave out personal data and passwords.",
+    "sections": [
+      {
+        "heading": "Payment received, account still locked",
+        "paragraphs": [
+          "Imagine a course platform that grants access when the buyer returns from checkout. It works perfectly in a recorded demo. A real buyer pays on their phone and closes the tab. The money arrives. The lesson stays locked.",
+          "Ask the developer to trace a single order through the payment provider, your order record and the permission to view the course. If the third step depends on the customer returning, sending another confirmation email won’t fix it."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Can the same event arrive twice?",
+        "paragraphs": [
+          "Stripe can deliver a webhook more than once. A repair should let the server verify payment and grant access exactly once per purchase. Test that promise with a credit pack. Buy 50 credits in a test environment, repeat delivery and check that the balance stays at 50."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What should a rescue quote include?",
+        "paragraphs": [
+          "Separate the cost of restoring affected accounts from the cost of fixing future orders. Ask for a reconciliation report, a repeatable test for a closed tab and a way to spot paid orders without access. A green checkout screen proves none of those things."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "vibe-coding-repair-cost": {
+    "title": "How much does it cost to fix a vibe-coded app?",
+    "topic": "Pricing / Audit",
+    "description": "Compare a €600 investigation with a €2,400 repair scenario. Learn which unknowns to settle before agreeing to a fixed price.",
+    "answer": "At an illustrative €100 an hour, six hours of diagnosis cost €600. Add 18 hours for a focused repair and the total becomes €2,400 before tax. These are sample budgets, not a rootforce price list.",
+    "prompt": "Share a short recording with dummy data and the outcome you expected. Ask for a spending cap on the first investigation.",
+    "sections": [
+      {
+        "heading": "What can six hours buy?",
+        "paragraphs": [
+          "Take a booking app that occasionally sells the same time slot twice. Budget two hours to run it with sample appointments, two to reproduce simultaneous bookings and two to trace the write and document options. Stop there if the failure is still a guess.",
+          "For context, Freelancer-Kompass 2026 reports an average hourly rate of €103 across its respondents. A specialist’s quote may differ considerably."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Where the other €1,800 goes",
+        "paragraphs": [
+          "Suppose there is one calendar and one place that confirms bookings. Allow eight hours to change the reservation logic, six for concurrent booking and cancellation tests and four for deployment and verification. Ask who will contact customers with existing clashes."
+        ],
+        "list": []
+      },
+      {
+        "heading": "When to reopen the estimate",
+        "paragraphs": [
+          "If staff also edit appointments in a separate calendar, the team needs a rule for which system wins. Decide that before approving extra hours. The cheapest useful first milestone is a written diagnosis you can take to another developer."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "lovable-launch-checklist": {
+    "title": "Is your Lovable app ready for real users?",
+    "topic": "Production Readiness",
+    "description": "Run a two-company rehearsal before inviting customers. Check workspace privacy, account recovery and who can ship a fix.",
+    "answer": "Invite the first paying customer when two unrelated teams can use the app independently, a locked-out user can recover access and someone besides the builder can release a fix.",
+    "prompt": "Tell us what users can upload, which roles exist and what you plan to charge for. We can scope a launch review around that journey.",
+    "sections": [
+      {
+        "heading": "Rehearse a Monday morning",
+        "paragraphs": [
+          "Create two fictional companies in a staging environment. Give both a project called May. Add a sample invoice to one. Ask a colleague to switch organisations, search for May and export the results. Each export should contain only the records that person is allowed to see.",
+          "If you use Supabase, include database row policies and file storage permissions in the review. Lovable’s security checks are a useful starting point. Only your team knows whether a contractor should see that invoice."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Try the email nobody wants to send",
+        "paragraphs": [
+          "Remove a contractor, then have the owner request a password reset on the published domain. Check the existing contractor session and the destination of the recovery link. A link pointing back to a preview can strand a paying customer."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Can you release a correction tomorrow?",
+        "paragraphs": [
+          "Confirm the company controls the project and any connected GitHub repository. Have a second maintainer release a harmless change in staging and reverse it. Postpone invitations if access crosses company boundaries. A typo in the welcome email can wait."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "saas-security-checklist": {
+    "title": "15 security checks before launching an AI-built SaaS",
+    "topic": "Security Audit",
+    "description": "A launch checklist for founders covering tenant isolation, billing, secrets, backups and the evidence to request from your developer.",
+    "answer": "For each check, record the release tested, the result, the evidence and an owner. Use fictional data in an authorised test environment. Unresolved access to another customer’s records should stop the launch.",
+    "prompt": "Describe the most sensitive customer record and who may read or change it. We’ll use that boundary to discuss the audit scope.",
+    "sections": [
+      {
+        "heading": "Accounts and customer boundaries",
+        "paragraphs": [],
+        "list": [
+          "Document what owners, staff and guests may do.",
+          "Verify that the server enforces each privileged action.",
+          "Confirm that one organisation’s exports exclude all other customers.",
+          "Review permissions on private attachments and shared links.",
+          "Check that removing a member ends their access, including active sessions."
+        ]
+      },
+      {
+        "heading": "Data and money",
+        "paragraphs": [],
+        "list": [
+          "Confirm server credentials stay out of browser bundles.",
+          "Separate payment test keys and live credentials.",
+          "Verify payment notifications before changing entitlements.",
+          "Confirm repeated delivery credits a purchase only once.",
+          "Review logs for passwords, tokens and unnecessary personal details."
+        ]
+      },
+      {
+        "heading": "Operating the service",
+        "paragraphs": [],
+        "list": [
+          "Require multifactor authentication for production administrators.",
+          "Assign an owner to review dependency alerts and resolve serious findings.",
+          "Check upload size, file type and storage restrictions.",
+          "Restore a backup into an isolated environment and verify a sample record.",
+          "Rehearse an incident alert, including who can suspend the affected feature."
+        ]
+      },
+      {
+        "heading": "What should the auditor hand over?",
+        "paragraphs": [
+          "Ask for a redacted example of a failed check and its retest, with the remaining risk explained. Agree which OWASP ASVS requirements are in scope. These fifteen checks alone cannot certify a product."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "refactor-or-rebuild": {
+    "title": "When to refactor AI code instead of rebuilding",
+    "topic": "AI Code Repair",
+    "description": "Use one refund to compare the cost of a targeted refactor with the migration risk of replacing an entire app.",
+    "answer": "Refactor when you can describe the correct behaviour, protect it with a test and change one part independently. Consider replacement when the data model cannot express the business rules and every change needs an exception.",
+    "prompt": "Send one example of a change that keeps breaking another feature. We can compare a limited repair with replacement of the affected module.",
+    "sections": [
+      {
+        "heading": "Follow a partial refund",
+        "paragraphs": [
+          "A shop calculates refunds in the checkout, the admin panel and a nightly report. They disagree by one cent. A sensible first purchase is a test covering a discounted order, tax rounding and two partial refunds. Once finance signs off the expected amounts, move the calculation into one place."
+        ],
+        "list": []
+      },
+      {
+        "heading": "When the data itself is the problem",
+        "paragraphs": [
+          "Suppose each order stores only a paid flag. There is no record of amounts refunded, dates or recipients. Moving the calculation won’t reconstruct that history. Price a new payment ledger and a reconciliation process. The catalogue and sign-in can stay."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Compare the same finish line",
+        "paragraphs": [
+          "Ask both bidders to include old orders, support during cutover and a reversal plan. Give each a sample of ten anonymised orders with expected balances. If a rebuild quote ends at an empty working database, it leaves the most expensive question unanswered."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "traffic-without-enquiries": {
+    "title": "Why your website gets visitors but no enquiries",
+    "topic": "Website Redesign",
+    "description": "Trace a real search from Google to the sales inbox. Find out whether to change the offer, repair the form or redesign the page.",
+    "answer": "Send a test enquiry from your phone before buying more traffic. If it reaches the right person, compare the searches bringing people in with the work you actually sell.",
+    "prompt": "Share one landing page, the type of job you want and the first question a qualified customer usually asks.",
+    "sections": [
+      {
+        "heading": "Is the thank-you screen telling the truth?",
+        "paragraphs": [
+          "Use a recognisable test name. Check the inbox, spam folder, CRM owner and reply address. Try replying. A form can show success while routing every request to an old employee. Record when the message appears and who is expected to answer."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Which visitors could become customers?",
+        "paragraphs": [
+          "In Search Console, select a landing page and inspect the queries behind its clicks. A Berlin joinery business might attract searches for free wardrobe plans and fitted wardrobes in Berlin. Only the second group clearly signals a local buying decision.",
+          "Keep the useful guide. Add a link near the dimensions to an installed example with a service area, cost drivers and a way to send measurements."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Test one page before changing the whole site",
+        "paragraphs": [
+          "Replace “Get in touch” with a specific invitation such as “Send your room dimensions for an estimate”. Compare qualified enquiries per 100 relevant visits over comparable periods. Two good jobs can be worth more than thirty requests outside your delivery area."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "backend-outsourcing-agencies": {
+    "title": "How agencies can outsource backend development",
+    "topic": "Agency Partner",
+    "description": "A paid pilot for agencies that need a backend partner. Define the API, client contact, failure handling and handover before committing a full build.",
+    "answer": "Start with one paid workflow your frontend team can accept independently. Put the API contract, client communications and responsibility after launch in writing before allocating the rest of the project.",
+    "prompt": "Send the delivery date, your frontend stack and one workflow you want a partner to own. Mention any white-label requirements.",
+    "sections": [
+      {
+        "heading": "A useful pilot for a design agency",
+        "paragraphs": [
+          "Suppose the client approved a quote form that sends leads to a CRM. Give the partner a sample request, mandatory fields and three expected outcomes. The lead arrives, the email is invalid or the CRM is unavailable. Agree what the visitor sees in each case.",
+          "Have your frontend team build against sample responses while the partner implements the integration. A change to a field name now has a visible cost and an obvious owner."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Who picks up the phone?",
+        "paragraphs": [
+          "If a lead goes missing on Friday afternoon, the account manager needs a named escalation contact. Agree who checks delivery, who speaks to the client and whether weekend support is included. Put response times and exclusions in the proposal you send upstream."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Pay for an exit as well as an entry",
+        "paragraphs": [
+          "Before the next milestone, have someone from your agency deploy the pilot from the agreed repository using the partner’s notes. Include sample data and a description of recurring hosting costs. That exercise tells you how dependent the agency will be six months from now."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "custom-vs-off-the-shelf": {
+    "title": "Custom software vs off-the-shelf tools",
+    "topic": "Consulting",
+    "description": "Compare three years of licences, manual work and maintenance. A worked example shows how one assumption changes the buying decision.",
+    "answer": "Buy an existing tool when your team can complete its hardest routine task without expensive workarounds. Price custom development when a recurring exception consumes enough paid time to justify owning software.",
+    "prompt": "Bring the current subscription bill, team size and one recurring workaround. We can calculate where a custom feature starts to pay off.",
+    "sections": [
+      {
+        "heading": "Ask for a demo of the awkward order",
+        "paragraphs": [
+          "A wholesaler splits a single order between two warehouses. One item is returned after month end. Ask the vendor to process that return and produce the corrected statement. Count every spreadsheet and manual adjustment the salesperson needs."
+        ],
+        "list": []
+      },
+      {
+        "heading": "A three-year comparison",
+        "paragraphs": [
+          "Consider 12 users at €60 a month. Licences cost €25,920 over 36 months. Add €3,000 for setup and five hours of corrections a week at €40 for 48 weeks a year. The total reaches €57,720.",
+          "Suppose a custom system costs €38,000 to build and €500 a month to run and maintain. That totals €56,000 if it removes all those corrections. A €1,720 advantage leaves little room for overruns."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Which number should you check first?",
+        "paragraphs": [
+          "Time the corrections for two weeks. At two hours a week the packaged option falls to €40,440. Before signing either proposal, price a small integration that automates the return and keeps the existing tool."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "website-after-launch": {
+    "title": "What happens after your website launches?",
+    "topic": "Rootforce Care",
+    "description": "A first-month maintenance plan for a business website. Decide who checks leads, redirects, backups and renewals before the launch team leaves.",
+    "answer": "The first day is for proving customers can reach you. The first week is for catching broken paths from the old site. By the end of the month, a named person should own maintenance and renewals.",
+    "prompt": "Tell us who hosts your site, what a missed enquiry costs and which hours matter. We can scope a care plan around those priorities.",
+    "sections": [
+      {
+        "heading": "Launch day starts in the inbox",
+        "paragraphs": [
+          "Submit a short enquiry from a phone using mobile data. Reply from the shared inbox. Open the reply on the phone and follow the links in the signature. You’ve just tested a sales conversation, including the parts the website developer may never see."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Week one starts with old links",
+        "paragraphs": [
+          "Open last month’s most visited URLs, a link from an old invoice and the QR code on a printed brochure. Check that each lands on the right service. A redirect to the homepage can hide a broken booking journey. Use Search Console to monitor clicks to old and new pages over time."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What is worth paying for every month?",
+        "paragraphs": [
+          "Ask for a sample maintenance report showing a tested form, changes made, outstanding issues and the last successful restore test. Record who controls the domain renewal and where alerts go during holidays. Agree how quickly someone acknowledges an outage and which repairs cost extra. Those are two separate commitments."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "website-cost-germany": {
+    "title": "How much does a business website cost in Germany?",
+    "topic": "Website Launch",
+    "description": "Compare €3,200 and €8,000 website budgets for the same German business. See what changes when you add a second language, CMS and migration.",
+    "answer": "At a planning rate of €100 per hour, a 32-hour website costs €3,200 and an 80-hour project costs €8,000 before tax. These examples show how scope changes a quote. They are neither market averages nor fixed offers.",
+    "prompt": "List your services, languages and existing pages. Tell us who will write the copy and who needs to edit the site after launch.",
+    "sections": [
+      {
+        "heading": "What fits into 32 hours?",
+        "paragraphs": [
+          "Imagine a heating installer in Cologne with approved German copy, photos and one contact form. Allow four hours for planning, eight for design, fourteen for implementation and six for testing and launch. The business supplies its legal pages and asks the developer to handle future edits.",
+          "The €100 assumption is close to the €103 average reported in Freelancer-Kompass 2026 across freelance respondents. It is not a German agency tariff."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Why can the same business spend €8,000?",
+        "paragraphs": [
+          "Add 16 hours for an editable service catalogue, 12 to integrate a supplied English translation, 12 to migrate old pages and redirects and eight for training and review. Those 48 extra hours account for the full difference. Translation and photography still need separate budgets."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What will the first year cost?",
+        "paragraphs": [
+          "Ask each bidder to separate setup from hosting, licences and care. At an illustrative €80 a month the smaller site totals €4,160 in year one before tax. Check whether VAT is included in each offer, how many revision rounds you get and who controls the domain."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "ai-code-acceptance": {
+    "title": "What to check before accepting an AI-generated codebase",
+    "topic": "Technical Audit",
+    "description": "Before signing off a software delivery, ask another developer to reproduce the release, check a business rule and document the remaining risks.",
+    "answer": "Accept a release you can identify, build and operate. Ask for the exact revision running in production, proof that critical business rules hold and a list of accounts your company controls.",
+    "prompt": "Share the agreed deliverables, the acceptance date and the workflow you cannot afford to lose. Omit credentials and customer records.",
+    "sections": [
+      {
+        "heading": "Can someone else build what you saw?",
+        "paragraphs": [
+          "Ask a developer outside the delivery team to start from a clean checkout. Use the documented runtime, dependency lockfile, empty database and sample data. If a folder has to arrive by private message, record it as a missing deliverable. Compare the resulting build with the version demonstrated."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Choose one rule with a financial consequence",
+        "paragraphs": [
+          "For an invoicing product, try editing a draft after it becomes a final invoice. Agree the expected behaviour with finance first. Ask for evidence that the rule holds for both the screen and the import process. A passing test that only checks whether the page opens tells you little here."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Leave the meeting with a decision",
+        "paragraphs": [
+          "Record each finding against a release identifier. Separate blockers from accepted limitations and assign owners and retest dates. Check repository ownership, third-party licences, billing and backup access. “Export fails for large accounts” needs a size threshold and a sample that proves the repair."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "ai-project-handover": {
+    "title": "How to hand over an AI-built project to a developer",
+    "topic": "Engineering Takeover",
+    "description": "Turn a prototype and a long AI chat into a usable handover. Prepare the working version, account inventory and a safe first release.",
+    "answer": "Give the developer a known working version, a short recording of the main customer journey and a map of the services it depends on. Keep company accounts under your control and grant individual access.",
+    "prompt": "Tell us which builder you used, where the app runs and what you want the new developer to change first.",
+    "sections": [
+      {
+        "heading": "Keep the decisions, trim the chat",
+        "paragraphs": [
+          "Record a three-minute walkthrough using a sample account. Pause where a result looks strange but is deliberate. For example, a booking stays pending until a manager approves it. That sentence may save a developer hours of “fixing” a feature you need.",
+          "Include the last version that worked and the first one that failed. Link relevant prompts only where they explain a decision."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What should the handover folder contain?",
+        "paragraphs": [],
+        "list": [
+          "A repository link and the revision matching the live app. For Lovable, confirm which GitHub repository is connected.",
+          "A list of hosting, database, domain, email and payment owners, with renewal dates.",
+          "Environment variable names without secret values, setup instructions and fictional test records."
+        ]
+      },
+      {
+        "heading": "Make the first release deliberately small",
+        "paragraphs": [
+          "Ask the new developer to change a confirmation message in staging, demonstrate the previous version can be restored and document the steps. After a successful release, review old access with the outgoing team. Schedule feature work once someone else can repeat the process."
+        ],
+        "list": []
+      }
+    ]
+  }
+}

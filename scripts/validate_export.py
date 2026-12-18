@@ -3,6 +3,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -11,6 +12,7 @@ import xml.etree.ElementTree as ET
 class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
+        self.alternates = {}
         self.language = None
         self.canonical = None
         self.resources = []
@@ -19,6 +21,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == 'link' and attrs.get('hreflang'):
+            self.alternates[attrs['hreflang']] = attrs.get('href')
         if tag == 'html':
             self.language = attrs.get('lang')
         if tag == 'link' and attrs.get('rel') == 'canonical':
@@ -45,9 +49,11 @@ def validate(directory):
         require(path.is_file() or path.is_dir(), f'Non-regular export entry: {path}')
 
     expected = set()
+    posts = sorted(p.parent.name for p in (base / 'blog').glob('*/index.html'))
+    require(len(posts) >= 12, 'Missing blog articles')
     services = ('redesign', 'design', 'development', 'ai-code-repair', 'consulting')
     for language, prefix in [('en', ''), ('de', 'de/'), ('ru', 'ru/')]:
-        for suffix in ('', 'impressum/', 'datenschutz/', 'work/', 'work/albina-beauty-concept/', *(f'services/{s}/' for s in services)):
+        for suffix in ('', 'blog/', *(f'blog/{slug}/' for slug in posts), 'impressum/', 'datenschutz/', 'work/', 'work/albina-beauty-concept/', *(f'services/{s}/' for s in services)):
             path = base / prefix / suffix / 'index.html'
             html = path.read_text()
             page = Page()
@@ -58,6 +64,14 @@ def validate(directory):
             require('rootforce' in html.lower(), f'Invalid page: {path}')
             require(not {'noindex', 'none'}.intersection(page.robots), f'Page blocked from indexing: {path}')
             require(page.icons == ['/favicon.ico', '/icon.svg'], f'Unexpected favicon URLs: {path}: {page.icons}')
+            if suffix.startswith('blog/'):
+                for lang, directory in [('en', ''), ('de', 'de/'), ('ru', 'ru/'), ('x-default', '')]:
+                    require(page.alternates.get(lang) == f'https://rootforce.dev/{directory}{suffix}', f'Wrong alternate {lang}: {path}')
+                schema = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+                require(schema, f'Missing blog schema: {path}')
+                graph = json.loads(schema.group(1))['@graph']
+                kind = 'Blog' if suffix == 'blog/' else 'BlogPosting'
+                require(any(node['@type'] == kind and node['url'] == url and node['inLanguage'] == language for node in graph), f'Wrong blog data: {path}')
             expected.add(url)
 
     references = 0

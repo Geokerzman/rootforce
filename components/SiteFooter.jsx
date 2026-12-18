@@ -1,3 +1,4 @@
+import { blogPath, journal } from '@/lib/blog';
 import CookieConsent from '@/components/CookieConsent';
 import Brand from '@/components/Brand';
 import { localePath, messages } from '@/lib/i18n';
@@ -27,6 +28,7 @@ export default function SiteFooter({ locale, document }) {
           <a href={root}>{t.nav.home}</a>
           <a href={`${root}#process`}>{t.nav.process}</a>
           <a href={workPath(locale)}>{t.work.title}</a>
+          <a href={blogPath(locale)}>{journal[locale].title}</a>
           <a href={`${root}#contact`}>{t.nav.contact}</a>
         </div>
         <div>

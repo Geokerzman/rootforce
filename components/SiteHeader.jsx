@@ -1,3 +1,4 @@
+import { blogPath, journal } from '@/lib/blog';
 import Brand from '@/components/Brand';
 import HeaderState from '@/components/HeaderState';
 import LanguageSelect from '@/components/LanguageSelect';
@@ -25,6 +26,7 @@ export default function SiteHeader({ locale, service, document, page, contactAct
         <a href="#approach" data-sections="approach services"><span className="nav-index">01</span>{t.nav.services}</a>
         <a href="#process" data-sections="process"><span className="nav-index">02</span>{t.nav.process}</a>
         <a href="#work" data-sections="work"><span className="nav-index">03</span>{t.work.title}</a>
+        <a href={blogPath(locale)}><span className="nav-index">04</span>{journal[locale].title}</a>
       </div>}
       {contactAction}
       <LanguageSelect locale={locale} label={t.language} pagePath={pagePath} />
@@ -45,6 +47,7 @@ export default function SiteHeader({ locale, service, document, page, contactAct
             <li><a href={home} aria-current={!pagePath ? 'page' : undefined}>{t.nav.home}</a></li>
             <li><a href={`${home}#process`}>{t.nav.process}</a></li>
             <li><a href={workPath(locale)} aria-current={page === workPage ? 'page' : undefined}>{t.work.title}</a></li>
+            <li><a href={blogPath(locale)} aria-current={page === 'blog' ? 'page' : undefined}>{journal[locale].title}</a></li>
             <li><a href={service ? '#contact' : `${home}#contact`}>{t.nav.contact}</a></li>
           </ul>
           <p className="site-menu-label mono">{legal.navigation}</p>

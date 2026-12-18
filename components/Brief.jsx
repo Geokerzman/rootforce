@@ -14,7 +14,7 @@ export function BriefTrigger({ children, className, id }) {
   </button>;
 }
 
-export default function Brief({ labels, locale, children }) {
+export default function Brief({ labels, locale, children, topic }) {
   const dialog = useRef(null);
   const sending = useRef(false);
   const lastAttempt = useRef(0);
@@ -90,7 +90,7 @@ export default function Brief({ labels, locale, children }) {
         <p className="mono">{labels.eyebrow}</p>
         <h2 id="brief-title">{labels.title}</h2>
         <p>{labels.description}</p>
-        <label>{labels.project}<input name="project" placeholder={labels.projectPlaceholder} required maxLength={100} disabled={status === 'sending' || status === 'success'} /></label>
+        <label>{labels.project}<input name="project" defaultValue={topic} placeholder={labels.projectPlaceholder} required maxLength={100} disabled={status === 'sending' || status === 'success'} /></label>
         <label>{labels.email}<input name="email" type="email" autoComplete="email" placeholder="you@example.com" required maxLength={254} disabled={status === 'sending' || status === 'success'} /></label>
         <label>{labels.idea}<textarea name="idea" rows={4} placeholder={labels.ideaPlaceholder} required maxLength={1500} disabled={status === 'sending' || status === 'success'} /></label>
         <p className="brief-privacy">{labels.privacy} <a href={locale === 'en' ? '/datenschutz/' : `/${locale}/datenschutz/`}>{labels.privacyLink}</a></p>

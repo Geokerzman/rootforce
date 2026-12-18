@@ -38,6 +38,15 @@ rootforce is an independent digital studio. Collaboration is available in Englis
 - [Настройка рекламных кабинетов](https://rootforce.dev/ru/#advertising): Рекламные кабинеты, аналитика, отслеживание конверсий и подготовка кампаний.
 - [Консультации](https://rootforce.dev/ru/services/consulting/): Практические рекомендации по дизайну, разработке и рекламе.
 
+## Blog
+
+- [Buying guides](https://rootforce.dev/blog/) cover software handover, SaaS launch checks, website budgets and AI code repair.
+- [Beiträge auf Deutsch](https://rootforce.dev/de/blog/) zu Website-Kosten, Softwareabnahme und KI-Projekten.
+- [Статьи на русском](https://rootforce.dev/ru/blog/) о стоимости разработки, запуске SaaS и передаче проекта.
+- [Business website costs in Germany](https://rootforce.dev/blog/website-cost-germany/) compares two illustrative budgets.
+- [AI app repair costs](https://rootforce.dev/blog/vibe-coding-repair-cost/) separates diagnosis from implementation.
+- [SaaS security checklist](https://rootforce.dev/blog/saas-security-checklist/) includes 15 checks before launch.
+
 ## Optional
 
 - [Legal notice](https://rootforce.dev/impressum/): Website provider and legal contact details in English.

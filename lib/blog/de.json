@@ -1,0 +1,391 @@
+{
+  "ai-app-production-failures": {
+    "title": "Warum deine KI-App im Livebetrieb ausfällt",
+    "topic": "KI-Projekt retten",
+    "description": "Bezahlt und trotzdem ausgesperrt? So lässt sich der Fehler zwischen Checkout und Freischaltung eingrenzen, bevor du eine Neuentwicklung beauftragst.",
+    "answer": "Bei der Vorführung schließt eine Person den Kauf einmal ab. Im Betrieb kommen Bestätigungen verspätet oder doppelt an. Manchmal schließt der Käufer einfach den Tab. Genau an diesen Stellen lohnt sich die Fehlersuche.",
+    "prompt": "Beschreibe den betroffenen Vorgang, das Ausmaß und den letzten erfolgreichen Versuch. Bitte ohne Kundendaten oder Passwörter.",
+    "sections": [
+      {
+        "heading": "Die Zahlung ist da, der Kurs bleibt gesperrt",
+        "paragraphs": [
+          "Eine Kursplattform schaltet Lektionen frei, sobald der Käufer vom Zahlungsanbieter zurückkehrt. In der Demo klappt das immer. Wer auf dem Handy bezahlt und danach den Browser schließt, wartet dagegen vergeblich auf den Zugang.",
+          "Lass eine einzelne Bestellung verfolgen. Hat der Anbieter die Zahlung bestätigt? Steht die Bestellung in deiner Datenbank? Liegt für genau dieses Konto eine Kursberechtigung vor? Fehlt der letzte Schritt, hilft auch eine zweite Bestätigungsmail wenig."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was passiert bei doppelter Zustellung?",
+        "paragraphs": [
+          "Stripe kann dieselbe Benachrichtigung mehrfach zustellen. Der Server muss die Zahlung prüfen und die Leistung pro Kauf genau einmal buchen. Das lässt sich mit einem Testkauf über 50 Guthabenpunkte zeigen. Nach erneuter Zustellung müssen immer noch 50 Punkte im Konto stehen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was gehört ins Angebot?",
+        "paragraphs": [
+          "Lass die Korrektur bestehender Buchungen und die dauerhafte Fehlerbehebung getrennt ausweisen. Zur Abnahme gehören ein Abgleich der offenen Fälle, ein wiederholbarer Test mit geschlossenem Tab und eine Meldung, wenn künftig eine bezahlte Bestellung ohne Freischaltung bleibt."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "vibe-coding-repair-cost": {
+    "title": "Was kostet die Reparatur einer Vibe-Coding-App?",
+    "topic": "Kosten und Erstanalyse",
+    "description": "600 € für die Fehlersuche oder 2.400 € inklusive Reparatur? Ein Rechenbeispiel für eine Buchungsapp mit Doppelbelegungen.",
+    "answer": "Bei angenommenen 100 € pro Stunde kosten sechs Stunden Fehlersuche 600 €. Mit weiteren 18 Stunden für die Reparatur ergibt das 2.400 € netto. Die Rechnung dient zur Planung und ist keine Preisliste von rootforce.",
+    "prompt": "Schick uns eine kurze Aufnahme mit Testdaten und beschreibe das gewünschte Ergebnis. Vereinbare für die erste Prüfung eine Kostenobergrenze.",
+    "sections": [
+      {
+        "heading": "Was bringen sechs Stunden Analyse?",
+        "paragraphs": [
+          "Eine Terminbuchung vergibt denselben Platz gelegentlich zweimal. Im Beispiel braucht der Entwickler zwei Stunden für die Testumgebung, zwei für zwei zeitgleiche Buchungen und zwei, um den Speichervorgang nachzuvollziehen und Lösungswege festzuhalten. Bleibt die Ursache unklar, steht an dieser Stelle eine Entscheidung an.",
+          "Zur Einordnung nennt der Freelancer-Kompass 2026 im Schnitt 103 € pro Stunde. Das konkrete Angebot einer Fachkraft kann deutlich abweichen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wie kommen die weiteren 1.800 € zustande?",
+        "paragraphs": [
+          "Bei einem Kalender und einer zentralen Buchungsfunktion könnten acht Stunden für die Korrektur anfallen, sechs für parallele Buchungen und Stornotests sowie vier für die Veröffentlichung und Kontrolle. Wer bereits doppelt gebuchte Kunden anruft, sollte ebenfalls feststehen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wann muss neu kalkuliert werden?",
+        "paragraphs": [
+          "Trägt das Team Termine zusätzlich in einen externen Kalender ein, braucht es eine Regel für widersprüchliche Einträge. Kläre zuerst, welcher Kalender Vorrang hat. Lass dir die Diagnose schriftlich geben, damit auch ein anderer Entwickler darauf aufbauen kann."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "lovable-launch-checklist": {
+    "title": "Ist deine Lovable-App bereit für echte Kunden?",
+    "topic": "Prüfung vor dem Launch",
+    "description": "Zwei fiktive Firmen, ein gleichnamiges Projekt und ein Passwort-Reset zeigen, wo es vor dem ersten zahlenden Kunden noch hakt.",
+    "answer": "Lade zahlende Kunden ein, wenn zwei Firmen unabhängig arbeiten können, die Kontowiederherstellung funktioniert und eine zweite Person eine Korrektur veröffentlichen kann.",
+    "prompt": "Welche Dateien laden Kunden hoch? Welche Rollen gibt es? Wofür bezahlen sie? Daraus lässt sich eine konkrete Prüfung vor dem Start ableiten.",
+    "sections": [
+      {
+        "heading": "Ein Montag mit zwei Firmen",
+        "paragraphs": [
+          "Lege in der Testumgebung zwei Firmen mit je einem Projekt namens Mai an. Hinterlege bei einer Firma eine Musterrechnung. Lass einen Kollegen die Organisation wechseln, nach Mai suchen und die Treffer exportieren. In jede Datei gehören ausschließlich die jeweils freigegebenen Datensätze.",
+          "Bei Supabase gehören die Zugriffsregeln für Datenbankzeilen und Dateien auf den Prüfstand. Die Sicherheitsprüfungen von Lovable helfen beim Einstieg. Ob ein externer Mitarbeiter Rechnungen sehen darf, entscheidet dein Unternehmen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wenn jemand das Team verlässt",
+        "paragraphs": [
+          "Entferne einen externen Mitarbeiter. Lass anschließend den Inhaber über die veröffentlichte Domain sein Passwort zurücksetzen. Prüfe die noch offene Sitzung des Mitarbeiters und das Ziel des Links in der E-Mail. Ein Verweis auf die Vorschau kann den Inhaber aussperren."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wer spielt morgen eine Korrektur ein?",
+        "paragraphs": [
+          "Prüfe, ob die Firma das Projekt und das angebundene GitHub-Repository kontrolliert. Eine zweite Person sollte eine harmlose Änderung im Testsystem veröffentlichen und zurücknehmen können. Sieht eine Firma Daten der anderen, muss der Start warten. Ein Tippfehler in der Begrüßung hat weniger Gewicht."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "saas-security-checklist": {
+    "title": "15 Sicherheitschecks vor dem Start deines KI-SaaS",
+    "topic": "Sicherheitsaudit",
+    "description": "Prüfliste für Mandantentrennung, Zahlungen, Zugangsdaten und Backups. Welche Nachweise du vor der Freigabe verlangen solltest.",
+    "answer": "Halte für jeden Punkt die geprüfte Version, das Ergebnis, einen Beleg und die zuständige Person fest. Verwende Testdaten in einer freigegebenen Umgebung. Kann ein Kunde fremde Datensätze einsehen, muss der Start warten.",
+    "prompt": "Beschreibe den sensibelsten Datensatz und wer ihn lesen oder ändern darf. Damit lässt sich der Prüfauftrag eingrenzen.",
+    "sections": [
+      {
+        "heading": "Konten und Mandanten",
+        "paragraphs": [],
+        "list": [
+          "Halte die Rechte von Inhabern, Mitarbeitern und Gästen fest.",
+          "Prüfe, ob der Server privilegierte Aktionen nur Berechtigten erlaubt.",
+          "Kontrolliere, dass Exporte ausschließlich Daten des eigenen Mandanten enthalten.",
+          "Prüfe Zugriffsrechte auf private Anhänge und Freigabelinks.",
+          "Stelle sicher, dass entfernte Mitglieder auch in offenen Sitzungen keinen Zugriff mehr haben."
+        ]
+      },
+      {
+        "heading": "Daten und Zahlungen",
+        "paragraphs": [],
+        "list": [
+          "Halte geheime Serverzugänge aus dem Browsercode heraus.",
+          "Trenne Testschlüssel von echten Zahlungszugängen.",
+          "Prüfe die Echtheit von Zahlungsbestätigungen vor der Freischaltung.",
+          "Kontrolliere, dass wiederholte Meldungen nur eine Gutschrift erzeugen.",
+          "Suche in Protokollen nach Passwörtern, Tokens und unnötigen personenbezogenen Daten."
+        ]
+      },
+      {
+        "heading": "Betrieb",
+        "paragraphs": [],
+        "list": [
+          "Verlange Mehrfaktorauthentifizierung für die Produktionsadministration.",
+          "Benenne eine Person für Sicherheitsmeldungen zu Abhängigkeiten und deren Behebung.",
+          "Prüfe Größenlimits, Dateitypen und Speicherorte für Uploads.",
+          "Stelle ein Backup isoliert wieder her und kontrolliere einen Beispieldatensatz.",
+          "Spiele einen Alarm durch. Wer darf die betroffene Funktion abschalten?"
+        ]
+      },
+      {
+        "heading": "Was gehört in den Prüfbericht?",
+        "paragraphs": [
+          "Verlange ein anonymisiertes Beispiel eines Befunds samt Nachprüfung und verbleibendem Risiko. Vereinbare vorab, welche Anforderungen des OWASP ASVS geprüft werden. Die Liste allein ist kein Sicherheitszertifikat."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "refactor-or-rebuild": {
+    "title": "KI-Code überarbeiten oder neu entwickeln?",
+    "topic": "KI-Code reparieren",
+    "description": "An einer Teilerstattung lässt sich prüfen, ob sich ein Refactoring lohnt und welche Kosten ein Neuaufbau oft auslässt.",
+    "answer": "Refactoring lohnt sich, wenn das gewünschte Verhalten klar ist, sich mit einem Test absichern lässt und ein Teil unabhängig geändert werden kann. Passt das Geschäftsmodell kaum noch in die Datenstruktur, lohnt ein Vergleich mit einem Ersatz.",
+    "prompt": "Nenne eine Änderung, die regelmäßig eine andere Funktion beeinträchtigt. Wir vergleichen die Reparatur mit dem Austausch des betroffenen Moduls.",
+    "sections": [
+      {
+        "heading": "Ein Cent Unterschied",
+        "paragraphs": [
+          "Ein Shop berechnet Erstattungen an der Kasse, in der Verwaltung und im Tagesbericht. Eine Ansicht weicht um einen Cent ab. Bezahle zuerst für einen Test mit Rabatt, Steuerrundung und zwei Teilerstattungen. Sobald die Buchhaltung die Sollbeträge bestätigt, kann die Berechnung an einer Stelle zusammengeführt werden."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wenn Informationen fehlen",
+        "paragraphs": [
+          "Steht an einer Bestellung lediglich „bezahlt“, fehlen Betrag, Zeitpunkt und Empfänger früherer Erstattungen. Aufräumen im Code bringt diese Angaben nicht zurück. Lass ein separates Buchungsjournal und den Abgleich mit dem Zahlungsanbieter kalkulieren. Katalog und Anmeldung können bleiben."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Angebote vergleichbar machen",
+        "paragraphs": [
+          "Beide Angebote sollten Altdaten, Betreuung beim Wechsel und einen Rückweg enthalten. Gib beiden Anbietern zehn anonymisierte Bestellungen mit erwarteten Salden. Endet das Angebot für den Neubau bei einer leeren Datenbank, fehlt ein wesentlicher Kostenpunkt."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "traffic-without-enquiries": {
+    "title": "Warum deine Website Besucher hat, aber keine Anfragen bekommt",
+    "topic": "Website-Redesign",
+    "description": "Vom Suchbegriff bis zum Vertriebspostfach. So findest du heraus, ob ein Formularfehler, das Angebot oder die Seite selbst Anfragen kostet.",
+    "answer": "Schick zuerst vom Handy eine Testanfrage. Kommt sie bei der richtigen Person an, vergleiche die Suchbegriffe deiner Besucher mit den Aufträgen, die du gewinnen möchtest.",
+    "prompt": "Schick uns eine Einstiegsseite, deinen Wunschauftrag und die Frage, die ein passender Kunde meist zuerst stellt.",
+    "sections": [
+      {
+        "heading": "Was passiert nach der Danke-Seite?",
+        "paragraphs": [
+          "Verwende einen eindeutigen Testnamen. Prüfe Posteingang, Spamordner, Zuständigkeit im CRM und Antwortadresse. Antworte probeweise. Eine Erfolgsmeldung kann selbst dann erscheinen, wenn sämtliche Anfragen an das Postfach eines ehemaligen Mitarbeiters gehen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Welche Besucher kommen als Kunden infrage?",
+        "paragraphs": [
+          "Wähle in der Search Console eine einzelne Seite und sieh dir die Suchanfragen hinter den Klicks an. Eine Berliner Tischlerei könnte für „Schrank Bauplan kostenlos“ und „Einbauschrank nach Maß Berlin“ gefunden werden. Nur die zweite Suche zeigt eine klare regionale Kaufabsicht.",
+          "Der Bauplan darf bleiben. Verlinke direkt bei den Maßen ein eingebautes Beispiel mit Liefergebiet, Preisfaktoren und einer Möglichkeit, eigene Maße einzureichen."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Erst eine Seite testen",
+        "paragraphs": [
+          "Ersetze „Kontakt aufnehmen“ durch „Raummaße für eine erste Schätzung senden“. Vergleiche passende Anfragen je 100 relevanter Besuche in ähnlichen Zeiträumen. Zwei Aufträge aus der Umgebung können wertvoller sein als dreißig Anfragen von außerhalb des Liefergebiets."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "backend-outsourcing-agencies": {
+    "title": "Backend-Entwicklung als Agentur auslagern",
+    "topic": "Agenturpartnerschaft",
+    "description": "Ein bezahlter Pilot für Agenturen. So regelst du Schnittstellen, Kundenkontakt, Störungen und Übergabe, bevor du ein ganzes Projekt vergibst.",
+    "answer": "Vergib zuerst einen bezahlten Ablauf, den dein Frontend-Team selbst abnehmen kann. Halte Schnittstelle, Kundenkommunikation und Zuständigkeiten nach dem Start schriftlich fest.",
+    "prompt": "Nenne uns Liefertermin, Frontend-Technik und einen Ablauf, den wir übernehmen sollen. Sag dazu, ob wir unter eurem Namen auftreten sollen.",
+    "sections": [
+      {
+        "heading": "Ein Pilot mit erkennbarem Ergebnis",
+        "paragraphs": [
+          "Der Kunde hat ein Angebotsformular freigegeben, das Anfragen ins CRM überträgt. Gib dem Partner einen Beispieldatensatz, die Pflichtfelder und drei Fälle vor. Die Anfrage kommt an, die E-Mail-Adresse ist ungültig oder das CRM ist nicht erreichbar. Was sieht der Besucher jeweils?",
+          "Anhand vereinbarter Beispielantworten kann dein Team bereits das Frontend bauen. Ändert jemand später einen Feldnamen, ist klar, welche Seite die Anpassung übernehmen muss."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wer geht am Freitag ans Telefon?",
+        "paragraphs": [
+          "Fehlt kurz vor Feierabend eine Anfrage, braucht die Kundenbetreuung einen festen Ansprechpartner. Wer prüft die Zustellung? Wer informiert den Kunden? Ist das Wochenende abgedeckt? Übernimm die vereinbarten Reaktionszeiten und Ausnahmen in dein eigenes Kundenangebot."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Übergabe schon im Pilot prüfen",
+        "paragraphs": [
+          "Lass jemanden aus deiner Agentur die Funktion anhand der Anleitung aus dem vereinbarten Repository bereitstellen. Testdaten und laufende Hostingkosten gehören dazu. Danach kannst du besser einschätzen, wie abhängig ihr in sechs Monaten vom Partner seid."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "custom-vs-off-the-shelf": {
+    "title": "Individualsoftware oder Standardsoftware?",
+    "topic": "IT-Beratung",
+    "description": "Drei Jahre Lizenzen, Nacharbeit und Wartung durchgerechnet. Schon wenige Stunden pro Woche können die Kaufentscheidung drehen.",
+    "answer": "Standardsoftware passt, wenn dein Team auch schwierige Routinefälle ohne teure Umwege erledigt. Eine Eigenentwicklung lohnt die Kalkulation, sobald wiederkehrende Ausnahmen viel bezahlte Arbeitszeit binden.",
+    "prompt": "Bring die letzte Lizenzrechnung, die Teamgröße und einen wiederkehrenden Umweg mit. Daraus lässt sich eine Wirtschaftlichkeitsrechnung ableiten.",
+    "sections": [
+      {
+        "heading": "Lass dir die komplizierte Bestellung zeigen",
+        "paragraphs": [
+          "Ein Großhandel liefert einen Auftrag aus zwei Lagern. Nach Monatsabschluss kommt ein Artikel zurück. Bitte den Anbieter, die Retoure zu buchen und die Abrechnung zu korrigieren. Zähle mit, wie viele Tabellen und manuelle Eingriffe dafür nötig sind."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Drei Jahre im Vergleich",
+        "paragraphs": [
+          "Zwölf Nutzer zu je 60 € monatlich kosten in 36 Monaten 25.920 €. Hinzu kommen 3.000 € Einrichtung und jede Woche fünf Stunden Nacharbeit zu 40 € über 48 Wochen im Jahr. Zusammen ergibt das 57.720 €.",
+          "Eine eigene Lösung für 38.000 € plus monatlich 500 € für Betrieb und Wartung kostet 56.000 €, sofern die Nacharbeit komplett entfällt. Bei 1.720 € Vorsprung reicht schon eine kleine Budgetüberschreitung."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Welche Annahme verdient einen zweiten Blick?",
+        "paragraphs": [
+          "Miss die Nacharbeit zwei Wochen lang. Bei zwei Stunden pro Woche sinken die Gesamtkosten der Standardlösung auf 40.440 €. Lass zusätzlich eine kleine Schnittstelle kalkulieren, die nur die Retoure automatisiert und die vorhandene Software weiter nutzt."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "website-after-launch": {
+    "title": "Was passiert nach dem Website-Launch?",
+    "topic": "Rootforce Care",
+    "description": "Ein Wartungsplan für den ersten Monat. Wer kümmert sich nach dem Start um Anfragen, Weiterleitungen, Backups und Verlängerungen?",
+    "answer": "Am ersten Tag zählt die Erreichbarkeit. In der ersten Woche geht es um alte Links. Spätestens nach einem Monat sollte feststehen, wer Wartung, Störungen und Verlängerungen übernimmt.",
+    "prompt": "Nenne uns Hostinganbieter, Wert einer verpassten Anfrage und wichtige Geschäftszeiten. So können wir die Betreuung passend eingrenzen.",
+    "sections": [
+      {
+        "heading": "Der erste Tag beginnt im Postfach",
+        "paragraphs": [
+          "Schick über das Mobilfunknetz eine Anfrage vom Handy. Antworte aus dem gemeinsamen Postfach. Öffne die Antwort auf dem Handy und prüfe die Links in der Signatur. Damit hast du auch den Teil des Verkaufsgesprächs getestet, den ein Webentwickler selten zu sehen bekommt."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Die erste Woche gehört alten Links",
+        "paragraphs": [
+          "Öffne die meistbesuchten Adressen des Vormonats, den Link auf einer alten Rechnung und den QR-Code im gedruckten Prospekt. Landest du jeweils bei der richtigen Leistung? Eine pauschale Weiterleitung zur Startseite kann einen unterbrochenen Buchungsweg verdecken. Beobachte in der Search Console die Klicks auf alte und neue Seiten."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wofür lohnt sich die monatliche Pauschale?",
+        "paragraphs": [
+          "Bitte um einen Musterbericht mit Formularprüfung, erledigten Änderungen, offenen Punkten und dem letzten erfolgreichen Wiederherstellungstest. Wer verlängert die Domain? Wer erhält im Urlaub die Warnungen? Vereinbare getrennt, wie schnell der Dienstleister einen Ausfall bestätigt und welche Reparaturen zusätzlich kosten."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "website-cost-germany": {
+    "title": "Was kostet eine Firmenwebsite in Deutschland?",
+    "topic": "Website erstellen lassen",
+    "description": "3.200 € oder 8.000 € für denselben Betrieb? Eine Beispielkalkulation mit Zweitsprache, Redaktionssystem und Umzug der alten Website.",
+    "answer": "Bei einem kalkulierten Stundensatz von 100 € kostet eine Firmenwebsite mit 32 Stunden Aufwand 3.200 € netto. Bei 80 Stunden sind es 8.000 €. Beide Zahlen sind Rechenbeispiele und keine Marktpreise oder Festangebote.",
+    "prompt": "Welche Leistungen und Sprachen brauchst du? Wer liefert die Texte und wer soll nach dem Start selbst Änderungen vornehmen?",
+    "sections": [
+      {
+        "heading": "Was passt in 32 Stunden?",
+        "paragraphs": [
+          "Ein Kölner Heizungsbetrieb liefert freigegebene Texte, Fotos und Rechtstexte. Er braucht ein Kontaktformular und lässt spätere Änderungen vom Entwickler erledigen. Rechne mit vier Stunden Planung, acht Stunden Gestaltung, 14 Stunden Umsetzung und sechs Stunden für Prüfung und Veröffentlichung.",
+          "Zur Orientierung liegen die angenommenen 100 € nahe am Durchschnitt von 103 € aus dem Freelancer-Kompass 2026. Die Befragung umfasst verschiedene Fachrichtungen und gibt keinen Agenturtarif vor."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Warum kann dieselbe Website 8.000 € kosten?",
+        "paragraphs": [
+          "Ein selbst pflegbarer Leistungskatalog kommt mit 16 Stunden hinzu. Die gelieferte englische Übersetzung einzupflegen kostet zwölf Stunden, der Umzug alter Seiten samt Weiterleitungen weitere zwölf. Acht Stunden für Schulung und Abnahme ergeben zusammen 48 zusätzliche Stunden. Übersetzung und Fotografie bleiben eigene Posten."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was kostet das erste Jahr?",
+        "paragraphs": [
+          "Lass Hosting, Lizenzen und Wartung getrennt ausweisen. Bei beispielhaften 80 € monatlich kostet die kleinere Variante im ersten Jahr 4.160 € netto. Prüfe, ob die Angebote Umsatzsteuer enthalten, wie viele Korrekturrunden vorgesehen sind und auf wen die Domain registriert wird."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "ai-code-acceptance": {
+    "title": "KI-generierten Code abnehmen – was solltest du prüfen?",
+    "topic": "Technisches Audit",
+    "description": "Vor der Abnahme eine Version unabhängig bauen lassen, eine wichtige Geschäftsregel testen und offene Risiken schriftlich festhalten.",
+    "answer": "Nimm eine Version ab, die dein Team eindeutig zuordnen, bauen und betreiben kann. Verlange den genauen Stand der Liveversion, Belege für wichtige Geschäftsregeln und eine Liste der Firmenkonten.",
+    "prompt": "Schick uns den vereinbarten Lieferumfang, den Abnahmetermin und den wichtigsten Geschäftsablauf. Zugangsdaten und Kundenunterlagen bleiben bei dir.",
+    "sections": [
+      {
+        "heading": "Kann ein Außenstehender die gezeigte Version bauen?",
+        "paragraphs": [
+          "Lass einen zweiten Entwickler mit einer frischen Kopie des Repositorys beginnen. Er nutzt die dokumentierte Laufzeitumgebung, festgelegte Paketversionen, eine leere Datenbank und Testdaten. Muss jemand einen Ordner privat nachreichen, fehlt er in der Lieferung. Vergleiche das Ergebnis mit der vorgeführten Version."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Eine Regel mit finanziellen Folgen",
+        "paragraphs": [
+          "Versuche in einem Rechnungsprogramm, einen Entwurf nach der Freigabe als Rechnung erneut zu ändern. Kläre vorab mit der Buchhaltung, was passieren soll. Lass dir zeigen, dass die Regel in der Oberfläche und beim Import greift. Ein Test, der lediglich die Seite öffnet, hilft hier kaum."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Mit einer Entscheidung aus dem Termin gehen",
+        "paragraphs": [
+          "Ordne jeden Befund einer Version zu. Trenne Hindernisse für die Abnahme von akzeptierten Einschränkungen. Halte Zuständigkeit und Nachprüfung fest. Prüfe Repository, Fremdlizenzen, Abrechnung und Zugriff auf Backups. Für „Export scheitert bei großen Konten“ fehlen noch eine konkrete Größenangabe und ein Testfall."
+        ],
+        "list": []
+      }
+    ]
+  },
+  "ai-project-handover": {
+    "title": "Ein KI-Projekt an einen Entwickler übergeben",
+    "topic": "Projektübernahme",
+    "description": "Vom Prototyp zur ersten betreuten Veröffentlichung. Welche Version, Zugänge und Entscheidungen der neue Entwickler wirklich braucht.",
+    "answer": "Übergib eine funktionierende Version, eine kurze Aufnahme des wichtigsten Kundenablaufs und eine Übersicht der beteiligten Dienste. Behalte die Firmenkonten und vergib persönliche Zugänge.",
+    "prompt": "Mit welchem Werkzeug hast du die App gebaut? Wo läuft sie? Was soll der neue Entwickler als Erstes ändern?",
+    "sections": [
+      {
+        "heading": "Entscheidungen aus dem Chat herausziehen",
+        "paragraphs": [
+          "Zeige in einem dreiminütigen Video mit einem Testkonto, wie die App funktioniert. Halte dort an, wo etwas ungewöhnlich aussieht, aber gewollt ist. Eine Buchung bleibt beispielsweise offen, bis die Filialleitung zustimmt. Dieser Satz kann Stunden unnötiger Fehlersuche sparen.",
+          "Markiere die letzte funktionierende Version und die erste mit dem Fehler. Verlinke nur Chatstellen, die eine Entscheidung erklären."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was gehört in die Übergabemappe?",
+        "paragraphs": [],
+        "list": [
+          "Repository und Stand der veröffentlichten App. Prüfe bei Lovable, welches GitHub-Repository verbunden ist.",
+          "Verantwortliche für Hosting, Datenbank, Domain, E-Mail und Zahlungsdienst samt Verlängerungsterminen.",
+          "Namen der Umgebungsvariablen ohne geheime Werte, eine Startanleitung und erfundene Testdaten."
+        ]
+      },
+      {
+        "heading": "Der erste Release darf klein sein",
+        "paragraphs": [
+          "Lass den neuen Entwickler eine Bestätigung im Testsystem umformulieren, die frühere Version wiederherstellen und die Schritte dokumentieren. Prüfe nach erfolgreicher Veröffentlichung die alten Zugänge mit dem bisherigen Team. Plane neue Funktionen ein, sobald eine weitere Person den Ablauf wiederholen kann."
+        ],
+        "list": []
+      }
+    ]
+  }
+}
