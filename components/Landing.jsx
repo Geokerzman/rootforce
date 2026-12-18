@@ -1,6 +1,6 @@
 import ArrowUpRight from '@/components/ArrowUpRight';
 import AsciiMark from '@/components/AsciiMark';
-import AsciiObject from '@/components/AsciiObject';
+import AsciiObject, { Terrain } from '@/components/AsciiObject';
 import MotionControl from '@/components/MotionControl';
 import Brief, { BriefTrigger } from '@/components/Brief';
 import './Landing.css';
@@ -10,19 +10,12 @@ import SiteHeader from '@/components/SiteHeader';
 import WorkSection from '@/components/WorkSection';
 import { messages } from '@/lib/i18n';
 import { servicePath } from '@/lib/services';
-import { asciiTerrain } from '@/lib/ascii3d';
 import StructuredData from '@/components/StructuredData';
 import { homeStructuredData } from '@/lib/structured-data';
 import { Fragment } from 'react';
 
-const terrain = asciiTerrain(320, 40, 0);
-
 function Lines({ lines }) {
   return lines.map((line, index) => <Fragment key={line}>{index > 0 && <br />}{line}</Fragment>);
-}
-
-function Terrain({ className }) {
-  return <div className={`rf-terrain ${className}`} aria-hidden="true"><pre>{terrain}</pre></div>;
 }
 
 export default function Landing({ locale }) {
@@ -48,14 +41,18 @@ export default function Landing({ locale }) {
             <p className="rf-wordmark" aria-hidden="true">rootforce</p>
             <p className="rf-figure mono" aria-hidden="true"><span className="rf-pointer" /><span><b>[ FIG. 01 ]</b><br />{t.hero.figure[0]}<br />{t.hero.figure[1]}</span></p>
           </div>
-          <h1>{t.hero.intro}</h1>
+          <div className="rf-pitch">
+            <p className="rf-label-inline mono">{t.hero.studio}</p>
+            <h1>{t.hero.headline}</h1>
+            <p className="rf-intro">{t.hero.intro}</p>
+          </div>
           <div className="rf-actions">
             <BriefTrigger className="button light">{t.nav.contact} <ArrowUpRight /></BriefTrigger>
             <a className="button outline" href="#services">{t.hero.cta} <span aria-hidden="true">↓</span></a>
           </div>
           <div className="rf-hero-foot mono">
             <span>[ {t.hero.journey} ]</span>
-            <span className="rf-tags"><span>{t.hero.studio}</span><span>{t.hero.motto}</span></span>
+            <span className="rf-tags"><span>{t.hero.motto}</span></span>
             <MotionControl labels={t.motion} />
           </div>
         </div>
