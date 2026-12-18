@@ -75,9 +75,6 @@ function Article({ locale, post, ui, next }) {
             </ol>}
           </section>
         )}
-        {post.sources.length > 0 && <aside className="journal-sources"><span className="mono">{ui.sources}</span>
-          {post.sources.map(([name, href]) => <a key={href} href={href} referrerPolicy="no-referrer">{name} <ArrowUpRight /></a>)}
-        </aside>}
         <section className="journal-offer">
           <h2>{post.topic}</h2>
           <p>{post.prompt}</p>
