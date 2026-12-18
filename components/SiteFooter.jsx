@@ -36,6 +36,13 @@ export default function SiteFooter({ locale, document }) {
             </svg>
             LinkedIn
           </a>
+          <a className="footer-social" href="https://wa.me/491602318360" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path fillRule="evenodd" d="M12 0a11.9 11.9 0 0 0-10.3 17.85L0 24l6.3-1.65A11.9 11.9 0 1 0 12 0Zm0 2a9.9 9.9 0 1 1-5.4 18.2l-3.75.99 1.02-3.66A9.9 9.9 0 0 1 12 2Z" />
+              <path d="M8.6 6.4c.3 0 .5.1.7.6l1.1 2.6c.1.3 0 .5-.2.8l-.9 1.1c-.2.2-.2.4 0 .7a10 10 0 0 0 4.5 3.8c.3.1.5.1.7-.2l1.3-1.6c.2-.3.5-.3.8-.2l2.5 1.2c.3.2.4.3.4.5 0 1.8-1.7 3.1-3.5 3-3.9-.3-9.9-5.3-10.1-9 0-1.3.5-2.2 1.3-3 .3-.3.6-.3 1.4-.3Z" />
+            </svg>
+            WhatsApp
+          </a>
         </div>
       </nav>
     </div>
