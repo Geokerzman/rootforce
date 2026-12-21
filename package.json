@@ -4,6 +4,9 @@
   "private": true,
   "scripts": {
     "assets:clouds": "node scripts/generate-cloud-texture.mjs",
+    "assets:social": "node scripts/generate-seo-assets.mjs",
+    "predev": "npm run assets:social",
+    "prebuild": "npm run assets:social",
     "dev": "next dev",
     "build": "next build",
     "start": "serve out"

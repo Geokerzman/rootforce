@@ -2,6 +2,8 @@ node_modules/
 .npm-cache/
 .next/
 out/
+/public/og/
+/lib/social-images.json
 .idea/
 .deployment-local/
 *.log
