@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+import * as fontkit from 'fontkit';
 import sharp from 'sharp';
 import { renderAscii } from '../lib/ascii3d.js';
 import { cards, sections } from './social-cards.mjs';
@@ -7,66 +8,136 @@ import { cards, sections } from './social-cards.mjs';
 const root = new URL('../', import.meta.url);
 const output = new URL('public/og/', root);
 await mkdir(output, { recursive: true });
-const symbol = await readFile(new URL('public/brand/rootforce-symbol.svg', root), 'utf8');
-const mark = symbol.replace(/<svg[^>]*>/, '').replace('</svg>', '').replace('#0c1015', '#e9eaec');
-const accent = '#ff5235';
-const svg = (width, height, body) => Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">${body}</svg>`);
+
+const W = 1200, H = 630, CX = W / 2;
+// Messengers that show a small thumbnail crop the middle square, so the logo,
+// headline and label all stay inside this width.
+const SAFE = 590;
+const accent = '#ff5235', ink = '#eceef2', muted = '#a9adb6';
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const round = value => Math.round(value * 100) / 100;
 
-function figure(shape) {
-  const knot = shape === 'knot';
-  const lines = renderAscii(shape, {
-    cols: 88, rows: 52, scale: knot ? 7 : 20, yaw: -.38, pitch: .26, spin: knot ? .4 : -.08,
-  }).split('\n');
-  return `<g font-family="monospace" font-size="10" font-weight="bold" fill="${knot ? '#727988' : accent}" xml:space="preserve">
-    ${lines.map((line, i) => `<text x="0" y="${10 + i * 10}">${escape(line)}</text>`).join('')}
-  </g>`;
+// Text is drawn as outlines of the site's own fonts. The build server has no
+// system fonts, and SVG <text> rendered there as empty boxes.
+const families = {};
+for (const [family, file] of [['sans', 'inter-tight'], ['mono', 'jetbrains-mono']]) {
+  families[family] = await Promise.all(['latin', 'cyrillic'].map(async subset =>
+    ({ base: fontkit.create(await readFile(new URL(`public/fonts/${file}-${subset}.woff2`, root))), weights: new Map() })));
+}
+function fontFor(family, char, weight) {
+  const code = char.codePointAt(0);
+  const entry = families[family].find(({ base }) => base.hasGlyphForCodePoint(code));
+  if (!entry) throw new Error(`No glyph for "${char}" in the ${family} font`);
+  if (!entry.weights.has(weight)) entry.weights.set(weight, entry.base.getVariation({ wght: weight }));
+  return entry.weights.get(weight);
 }
 
-// Measure the rendered ink before scaling so long words also fit on Linux and macOS.
-async function lettering(text, size, maxWidth, weight = 500) {
-  const lines = text.split('/');
-  const source = svg(4200, 270 * lines.length + 100, lines.map((line, i) =>
-    `<text x="16" y="${255 + 270 * i}" font-family="Arial, Liberation Sans, sans-serif"
-      font-weight="${weight}" font-size="240" letter-spacing="-10" fill="#eceef2">${escape(line)}</text>`
-  ).join(''));
-  const ink = await sharp(source).trim().png().toBuffer();
-  const { data, info } = await sharp(ink).resize(maxWidth, size, { fit: 'inside' }).png().toBuffer({ resolveWithObject: true });
-  return { input: data, width: info.width, height: info.height };
-}
-
-async function cover(path, shape, title, locale) {
-  const home = !path;
-  const section = path.split('/')[0];
-  const copy = sections[locale];
-  const label = home ? title : path === 'work' ? copy.studio : copy[section] || copy.studio;
-  const placement = home ? 'translate(327 10) scale(1.05)' : 'translate(655 80) scale(.9)';
-  const ticks = Array.from({ length: 19 }, (_, i) => `M${60 + i * 60} 28v8`).join('');
-  const frame = svg(1200, 630, `
-    <defs><radialGradient id="glow"><stop stop-color="#1d1f24"/><stop offset="1" stop-color="#0b0c0e"/></radialGradient></defs>
-    <rect width="1200" height="630" fill="url(#glow)"/>
-    <path d="M28 28H1172V602H28Z${ticks}" stroke="#393b40" fill="none"/>
-    <path d="M18 28h20M28 18v20M1162 28h20M1172 18v20M18 602h20M28 592v20M1162 602h20M1172 592v20" stroke="#ccc" stroke-width="2"/>
-    <g transform="${placement}">${figure(shape)}</g>
-    <g transform="translate(67 65) scale(.83)">${mark}</g>
-    <g font-family="monospace" font-size="21" fill="#bcbfc7">
-      <text x="1127" y="99" text-anchor="end">[ ${locale.toUpperCase()} ]</text>
-      <rect x="76" y="538" width="13" height="13" fill="${accent}"/>
-      <text x="104" y="552">${escape(label.toUpperCase())}</text>
-      <path d="M1080 554l34 -34m-29 0h29v29" fill="none" stroke="${accent}" stroke-width="5"/>
-    </g>`);
-  const layers = [];
-  if (home) {
-    const wordmark = await lettering('rootforce', 222, 1030, 300);
-    layers.push({ input: wordmark.input, left: Math.round((1200 - wordmark.width) / 2), top: Math.round(310 - wordmark.height / 2) });
-    layers.push({ input: svg(145, 24, `<path fill="${accent}" d="M0 12h14v10H0zM38 0h68v10H38zM118 12h27v10h-27z"/>`), left: 542, top: 334 });
-  } else {
-    const brand = await lettering('rootforce', 39, 220);
-    layers.push({ input: brand.input, left: 134, top: 72 });
-    const heading = await lettering(title, title.includes('/') ? 220 : 158, 550);
-    layers.push({ input: heading.input, left: 72, top: Math.round(315 - heading.height / 2) });
+// Returns outlines for one line with the baseline at y = 0 and the pen starting at x = 0.
+function line(text, { family = 'sans', size, weight = 400, tracking = 0 }) {
+  const runs = [];
+  for (const char of text) {
+    const font = fontFor(family, char, weight);
+    if (runs.at(-1)?.font === font) runs.at(-1).text += char;
+    else runs.push({ font, text: char });
   }
-  return sharp(frame).composite(layers).png({ compressionLevel: 9 }).toBuffer();
+  let x = 0, paths = '';
+  for (const { font, text: run } of runs) {
+    const scale = size / font.unitsPerEm;
+    const { glyphs, positions } = font.layout(run);
+    glyphs.forEach((glyph, i) => {
+      const d = glyph.path.toSVG();
+      if (d) paths += `<path transform="translate(${round(x)} 0) scale(${scale} ${-scale})" d="${d}"/>`;
+      x += positions[i].xAdvance * scale + tracking * size;
+    });
+  }
+  return { paths, width: x - tracking * size };
+}
+
+// anchor: start | middle | end, relative to x.
+function text(value, x, y, { fill = ink, anchor = 'start', ...style }) {
+  const { paths, width } = line(value, style);
+  const left = anchor === 'middle' ? x - width / 2 : anchor === 'end' ? x - width : x;
+  return { width, left, svg: `<g fill="${fill}" transform="translate(${round(left)} ${y})">${paths}</g>` };
+}
+
+function symbol(x, y, size, fill) {
+  const rays = Array.from({ length: 8 }, (_, i) => `<path d="M28 23h8V13l-8-8-6 6 6 6Z" transform="rotate(${i * 45} 32 32)"/>`).join('');
+  return `<g fill="${fill}" transform="translate(${x} ${y}) scale(${size / 64})">${rays}</g>`;
+}
+
+// The 3D shape as a grid of mono glyphs: 6 x 10 px cells before scaling.
+function figure(shape, scale, fill) {
+  const knot = shape === 'knot';
+  const cols = 88, rows = 52;
+  const grid = renderAscii(shape, { cols, rows, scale: knot ? 7 : 20, yaw: -.38, pitch: .26, spin: knot ? .4 : -.08 }).split('\n');
+  const font = fontFor('mono', '#', 700), unit = 10 / font.unitsPerEm;
+  const glyphs = new Map();
+  let uses = '';
+  grid.forEach((row, r) => [...row].forEach((char, c) => {
+    if (char === ' ') return;
+    if (!glyphs.has(char)) glyphs.set(char, fontFor('mono', char, 700).glyphForCodePoint(char.codePointAt(0)).path.toSVG());
+    uses += `<use xlink:href="#g${char.codePointAt(0)}" x="${c * 6 / unit}" y="${-(r * 10 + 8) / unit}"/>`;
+  }));
+  const defs = [...glyphs].map(([char, d]) => `<path id="g${char.codePointAt(0)}" d="${d}"/>`).join('');
+  const width = cols * 6 * scale, height = rows * 10 * scale;
+  return `<defs>${defs}</defs><g fill="${fill}" transform="translate(${round(CX - width / 2)} ${round(H / 2 - height / 2)}) scale(${scale * unit} ${-scale * unit})">${uses}</g>`;
+}
+
+function label(value, y) {
+  const style = { family: 'mono', size: 25, weight: 500, tracking: .08, fill: muted };
+  style.size = Math.min(25, 25 * (SAFE - 30) / line(value, style).width);
+  const { width } = line(value, style);
+  const left = CX - (width + 30) / 2;
+  return `<rect x="${round(left)}" y="${y - 17}" width="15" height="15" fill="${accent}"/>` + text(value, left + 30, y, style).svg;
+}
+
+function backdrop(shape, scale, fill) {
+  const ticks = Array.from({ length: 19 }, (_, i) => `M${60 + i * 60} 28v8`).join('');
+  return `<defs><radialGradient id="glow" cx="50%" cy="46%" r="62%"><stop stop-color="#202329"/><stop offset="1" stop-color="#0b0c0e"/></radialGradient></defs>
+    <rect width="${W}" height="${H}" fill="url(#glow)"/>
+    ${figure(shape, scale, fill)}
+    <path d="M28 28H1172V602H28Z${ticks}" stroke="#34363b" fill="none"/>
+    <path d="M18 28h20M28 18v20M1162 28h20M1172 18v20M18 602h20M28 592v20M1162 602h20M1172 592v20" stroke="#c9cbd0" stroke-width="2"/>`;
+}
+
+function homeCard(tagline) {
+  const size = 168;
+  const wordmark = text('rootforce', CX, 352, { size, weight: 300, tracking: -.055, anchor: 'middle' });
+  // The accent dashes cross "t", "f" and "o" at mid-height, as in the site hero.
+  const k = wordmark.width / 1030, mid = 352 - size * .3;
+  const dash = (x, y, width) => `M${round(wordmark.left + (457 + x) * k)} ${round(mid + y * k)}h${round(width * k)}v${round(11 * k)}h${round(-width * k)}z`;
+  return backdrop('knot', 1.16, '#30333b')
+    + symbol(CX - 44, 78, 88, ink)
+    + wordmark.svg
+    + `<path fill="${accent}" d="${dash(0, 12, 14)}${dash(38, 0, 68)}${dash(118, 12, 27)}"/>`
+    + text(tagline, CX, 446, { size: 47, weight: 400, tracking: -.03, fill: '#d7dae0', anchor: 'middle' }).svg
+    + label('rootforce.dev', 548);
+}
+
+function pageCard(shape, title, section) {
+  const lines = title.split('/');
+  const style = { weight: 500, tracking: -.03 };
+  const widest = Math.max(...lines.map(value => line(value, { ...style, size: 100 }).width));
+  const size = Math.min(lines.length > 1 ? 118 : 150, Math.floor(100 * SAFE / widest));
+  const leading = size * 1.04;
+  // Centre the block of cap-height lines on the card.
+  const first = 322 + size * .36 - leading * (lines.length - 1) / 2;
+  const brand = line('rootforce', { size: 42, weight: 550, tracking: -.06 });
+  const lockup = CX - (48 + 10 + brand.width) / 2;
+  return backdrop(shape, 1.08, '#5a261b')
+    + symbol(lockup, 70, 48, ink)
+    + text('rootforce', lockup + 58, 109, { size: 42, weight: 550, tracking: -.06 }).svg
+    + lines.map((value, i) => text(value, CX, round(first + i * leading), { ...style, size, anchor: 'middle' }).svg).join('')
+    + label(section.toUpperCase(), 548);
+}
+
+function cover(path, shape, title, locale) {
+  const copy = sections[locale];
+  const section = path === 'work' ? copy.studio : copy[path.split('/')[0]] || copy.studio;
+  const body = path ? pageCard(shape, title, section) : homeCard(title);
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}">${body}</svg>`;
+  if (svg.includes('<text')) throw new Error('Social cards must not depend on system fonts');
+  return sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toBuffer();
 }
 
 const manifest = {};
@@ -94,7 +165,8 @@ for (const slug of Object.keys(posts)) {
 }
 await writeFile(new URL('lib/social-images.json', root), JSON.stringify(manifest, null, 2) + '\n');
 if (process.argv.includes('--brand')) {
-  await sharp(Buffer.from(symbol)).resize(512, 512).png().toFile(new URL('public/brand/rootforce-logo.png', root).pathname);
+  const mark = await readFile(new URL('public/brand/rootforce-symbol.svg', root));
+  await sharp(mark).resize(512, 512).png().toFile(new URL('public/brand/rootforce-logo.png', root).pathname);
   await copyFile(new URL('public' + manifest['/'], root), new URL('public/brand/rootforce-social.png', root));
 }
 console.log(`Generated social metadata for ${Object.keys(manifest).length} URLs.`);
