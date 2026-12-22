@@ -110,3 +110,44 @@
   .budget-control { grid-template-columns: 1fr auto; }
   .budget-control label { grid-column: 1 / -1; }
 }
+
+.journal-copy ul:not(.tool-ticks) { padding-left: 24px; }
+.journal-copy ul:not(.tool-ticks) > li { border: 0; padding: 5px 0 5px 6px; }
+.journal-copy ul > li::marker { color: var(--accent); }
+.journal-links a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); }
+.journal-links svg { flex: none; }
+
+/* Interactive article tools: ticks, quizzes, calculators and text builders. */
+.tool { margin-top: 22px; font-size: 17px; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.tool :is(input[type=checkbox], input[type=radio]) { width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: var(--accent); cursor: pointer; }
+.tool-ticks { list-style: none; margin: 0; padding: 0; }
+.journal-copy .tool-ticks li { padding: 0; }
+.tool-ticks label, .tool-question label { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; cursor: pointer; }
+.tool-ticks label > span { flex: 1; }
+.tool small { flex: none; color: #595955; line-height: 24px; }
+.tool-base { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 12px 0; }
+.tool-question { border: 0; border-top: 1px solid var(--line); margin: 0; padding: 0 0 10px; min-width: 0; }
+.tool-question legend { float: left; width: 100%; font-weight: 550; padding: 16px 0 4px; }
+.tool-question label { clear: both; padding: 8px 0; }
+.tool-range { display: grid; grid-template-columns: 1fr auto; gap: 0 14px; margin-bottom: 10px; }
+.tool-range output { font-weight: 550; white-space: nowrap; }
+.tool-range input { grid-column: 1 / -1; width: 100%; height: 40px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.tool-result { margin-top: 16px; padding: 18px 20px; background: var(--ink); color: var(--paper); border-left: 4px solid var(--accent); }
+.tool-result > .mono { display: block; }
+.tool-result strong { display: block; font-size: clamp(26px, 2.4vw, 36px); line-height: 1.12; font-weight: 450; letter-spacing: -.03em; margin: 8px 0; }
+.tool-result p { margin: 8px 0 0; }
+.tool-result dl { margin: 0; }
+.tool-result dl div { display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; }
+.tool-result dl div + div { border-top: 1px solid #ffffff2b; }
+.tool-result dd { margin: 0; font-weight: 550; white-space: nowrap; }
+.tool-fields { display: grid; gap: 16px; }
+.tool-fields label { display: grid; gap: 4px; }
+.tool :is(input[type=text], textarea) { width: 100%; box-sizing: border-box; border: 1px solid #85857f; border-radius: 0; background: #fff; padding: 10px 12px; font-size: 16px; line-height: 1.5; }
+.tool ::placeholder { color: #6d6d69; opacity: 1; }
+.tool-preview { display: block; margin: 22px 0 8px; }
+.tool textarea { display: block; background: transparent; resize: vertical; }
+.tool-copy { margin: 14px 20px 0 0; min-height: 44px; padding: 10px 20px; border: 0; background: var(--ink); color: var(--paper); font-size: 15px; }
+.tool-copy:hover { background: var(--accent); color: var(--ink); }
+.tool-reset { margin-top: 14px; min-height: 44px; border: 0; background: transparent; padding: 0; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
+.tool-reset:disabled { color: #71716d; cursor: default; text-decoration: none; }
+.tool-note { font-size: 15px; color: #595955; margin: 10px 0 0; }

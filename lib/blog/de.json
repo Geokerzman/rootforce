@@ -1130,5 +1130,2290 @@
         "list": []
       }
     ]
+  },
+  "website-timeline": {
+    "title": "Wie lange dauert es, eine Website zu erstellen?",
+    "topic": "Zeitplan bis zum Start",
+    "description": "Warum fünf Seiten einen Monat brauchen, was den Start am häufigsten verzögert und wie du deinen Termin berechnest. Mit Rechner und Café-Beispiel.",
+    "answer": "Für eine kleine Website mit fünf Seiten und fertigen Texten solltest du etwa vier Wochen einplanen. Fehlen Texte, brauchst du eine Online-Buchung oder entscheiden drei Personen mit, rechne mit sechs bis neun.",
+    "prompt": "Schreib uns, wann die Website online sein soll und was schon fertig ist: Texte, Fotos, Logo. Wir sagen dir, ob der Termin realistisch ist und was zuerst starten kann.",
+    "sections": [
+      {
+        "heading": "Wo die vier Wochen bleiben",
+        "blocks": [
+          {
+            "text": "Nehmen wir ein Café mit fünf Seiten: Startseite, Speisekarte, Über uns, telefonische Reservierung und Kontakt. Die reine Arbeit beträgt etwa 32 Stunden. Das klingt nach einer Arbeitswoche. Zwischen den Schritten wartet das Studio aber auf deine Antworten, während du dein Café führst."
+          },
+          {
+            "text": "Arbeitsstunden und Kalenderzeit stimmen deshalb selten überein. Frag nach beiden Zahlen: Wie viele Stunden dauert die Arbeit, und an welchem Tag geht die Website online?"
+          },
+          {
+            "table": [
+              [
+                "Woche",
+                "Was das Studio macht",
+                "Was es von dir braucht"
+              ],
+              [
+                "Eins",
+                "Plant Aufbau und Seiten",
+                "Texte, Fotos, Antworten auf Fragen"
+              ],
+              [
+                "Zwei",
+                "Gestaltet das Design",
+                "Eine gesammelte Liste mit Anmerkungen"
+              ],
+              [
+                "Drei",
+                "Baut die fertige Website",
+                "Zugang zu Domain und E-Mail"
+              ],
+              [
+                "Vier",
+                "Prüft und veröffentlicht",
+                "Deinen Test am Handy und die Freigabe"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Berechne deinen Zeitplan",
+        "blocks": [
+          {
+            "text": "Hake alles an, was auf dein Projekt zutrifft. Die Wochen sind Beispielwerte für das erste Gespräch mit einem Studio und keine Zusage."
+          },
+          {
+            "diagram": {
+              "title": "Zeit bis zum Start",
+              "widget": "estimate",
+              "unit": "weeks",
+              "base": 4,
+              "baseLabel": "Bis zu fünf Seiten, Texte und Fotos liegen vor",
+              "note": "Beispiel für eine kleine Website. Manche Aufgaben laufen parallel, dann geht es schneller.",
+              "options": [
+                [
+                  "Die Texte sind noch nicht geschrieben",
+                  2
+                ],
+                [
+                  "Wir brauchen neue Fotos",
+                  1
+                ],
+                [
+                  "Online-Buchung oder Bezahlung",
+                  2
+                ],
+                [
+                  "Eine zweite Sprache",
+                  1
+                ],
+                [
+                  "Umzug von Seiten der alten Website",
+                  1
+                ],
+                [
+                  "Drei oder mehr Personen geben die Arbeit frei",
+                  1
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Was den Start häufiger verzögert als das Programmieren",
+        "blocks": [
+          {
+            "text": "An erster Stelle stehen die Texte. Der Inhaber verspricht die Beschreibungen bis Freitag, und am Freitag kommen eine Lieferung, eine Krankmeldung und eine Kasse, die nicht stimmt. Drei Wochen später ist das Design fertig, aber unter „Über uns“ steht noch immer Blindtext."
+          },
+          {
+            "text": "Danach kommen die Freigaben. Ein Partner möchte es heller, der andere dunkler, und der dritte sieht den Entwurf in der letzten Woche zum ersten Mal. Bestimme eine Person, die alle Meinungen sammelt und dem Studio eine einzige Liste schickt."
+          },
+          {
+            "text": "Der dritte Grund klingt langweilig: Niemand kennt mehr das Passwort für die Domain. Such es am ersten Tag. Läuft die Domain auf einen früheren Dienstleister, kann die Übertragung länger dauern als der Bau der Seiten."
+          }
+        ]
+      },
+      {
+        "heading": "Vom Eröffnungstag zurückrechnen",
+        "blocks": [
+          {
+            "text": "Das Café eröffnet am 1. Juni. Die Texte fehlen, das macht zwei Wochen mehr. Statt Anrufen soll es ein einfaches Reservierungsformular geben, dafür rechnen wir eine weitere Woche. Zusammen sind das sieben Wochen. Zurückgerechnet landest du beim 13. April. Das ist der letzte mögliche Starttermin, ganz ohne Puffer."
+          },
+          {
+            "text": "Plane noch eine Woche für Unvorhergesehenes ein. Dann suchst du im März nach einem Dienstleister und nicht erst im Mai. Denk dabei auch an Speisekarten und Ladenschild: Die Webadresse darauf muss endgültig sein."
+          }
+        ]
+      },
+      {
+        "heading": "Wenn du die Website in zwei Wochen brauchst",
+        "blocks": [
+          {
+            "text": "Spar am Umfang und nicht am Testen. In zwei Wochen lässt sich eine gute Seite veröffentlichen: was du machst, wo du bist, was es kostet und wie man dich erreicht. Weitere Seiten kommen später dazu, die Adresse bleibt gleich."
+          },
+          {
+            "list": [
+              "Beschränke dich auf eine Sprache und eine Hauptleistung.",
+              "Nimm fünf eigene Fotos, bei Tageslicht am Fenster aufgenommen.",
+              "Nenne Preise oder wenigstens einen Ab-Preis.",
+              "Reserviere zwei Tage, an denen du dem Studio innerhalb einer Stunde antwortest."
+            ]
+          },
+          {
+            "text": "Am letzten Tag solltest du dir Zeit nehmen. Schick eine Anfrage vom Handy, ruf die Nummer auf der Website an und öffne die Karte. Ein Zahlendreher in der Telefonnummer kostet mehr als eine fehlende Seite „Über uns“."
+          }
+        ]
+      },
+      {
+        "heading": "Schnell ist nicht immer schlecht, langsam nicht immer gut",
+        "blocks": [
+          {
+            "text": "„Website in drei Tagen“ kann ein ehrliches Angebot sein, wenn deine Texte in eine fertige Vorlage kommen. Frag, was enthalten ist. Lässt sich der Aufbau später ändern? Wem gehört die Website? Wer repariert das Formular, wenn es ausfällt?"
+          },
+          {
+            "text": "Vier Monate für fünf Seiten brauchen ebenfalls eine Erklärung. Vielleicht ist das Studio ausgebucht und fängt erst in zwei Monaten an. Lass dir den Starttermin und das Datum des ersten Entwurfs nennen. Ohne diese beiden Angaben sagt die gesamte Frist wenig aus."
+          }
+        ]
+      },
+      {
+        "heading": "Fragen vor der Unterschrift",
+        "blocks": [
+          {
+            "list": [
+              "An welchem Tag beginnt die Arbeit, und wann sehe ich den ersten Entwurf?",
+              "Wie viele Änderungsrunden sind enthalten?",
+              "Was passiert mit dem Termin, wenn meine Texte eine Woche später kommen?",
+              "Wer prüft die Website vor dem Start, und nach welcher Liste?",
+              "Was kann früher online gehen, falls nicht alles fertig wird?"
+            ]
+          },
+          {
+            "text": "An der letzten Antwort merkst du, ob der Dienstleister an deinen Eröffnungstag denkt oder nur an seinen eigenen Kalender."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "website-preparation",
+      "website-cost-germany"
+    ]
+  },
+  "website-preparation": {
+    "title": "Was solltest du vorbereiten, bevor du eine Website beauftragst?",
+    "topic": "Website vorbereiten",
+    "description": "Eine einfache Liste für Unternehmer. Was du vor dem ersten Gespräch brauchst, was warten kann und ein Formular, das die Anfrage für dich schreibt.",
+    "answer": "Für das erste Gespräch reichen fünf Angaben: was du machst, wer deine Kunden sind, was sie auf der Website tun sollen, wann sie online sein muss und was du ungefähr ausgeben kannst. Logo, Texte und Fotos entstehen nebenher.",
+    "prompt": "Schick uns das ausgefüllte Formular aus diesem Beitrag. Auch wenn bei der Hälfte „weiß ich nicht“ steht, reicht das für ein erstes Gespräch.",
+    "sections": [
+      {
+        "heading": "Beginne mit einer Handlung",
+        "blocks": [
+          {
+            "text": "Stell dir jemanden vor, der deine Website im Bus öffnet. Was soll diese Person innerhalb einer Minute schaffen? Anrufen, einen Termin buchen, den Preis sehen, den Weg finden? Wähle eine Haupthandlung. Sie entscheidet, was zuerst erscheint und welcher Button am stärksten auffällt."
+          },
+          {
+            "text": "Eine Fahrradwerkstatt könnte sagen: „Die Leute sehen den Preis der Reparatur, merken, dass wir bis sieben geöffnet haben, und kommen ohne Anruf vorbei.“ Aus diesem Satz kann ein Studio einen Aufbau ableiten. „Wir brauchen eine schöne moderne Website“ verrät fast nichts."
+          }
+        ]
+      },
+      {
+        "heading": "Schreib deine Anfrage in fünf Minuten",
+        "blocks": [
+          {
+            "text": "Fülle die Felder aus, der Text erscheint darunter. Du kannst ihn kopieren und an mehrere Dienstleister schicken. Alle bekommen dieselben Angaben, deshalb lassen sich ihre Preise vergleichen. Deine Eingaben bleiben im Browser."
+          },
+          {
+            "diagram": {
+              "title": "Anfrage an ein Studio",
+              "widget": "form",
+              "opening": "Hallo! Wir brauchen eine Website. Hier das Projekt in Kürze:",
+              "fields": [
+                [
+                  "Was das Unternehmen macht",
+                  "Fahrradreparaturen in Leipzig"
+                ],
+                [
+                  "Wer unsere Kunden sind",
+                  "Menschen, die mit dem Rad zur Arbeit fahren"
+                ],
+                [
+                  "Was Besucher tun sollen",
+                  "Preis ansehen und vorbeikommen oder buchen"
+                ],
+                [
+                  "Was schon da ist",
+                  "Logo, 20 Fotos, alte Website"
+                ],
+                [
+                  "Wann sie online sein soll",
+                  "Anfang April"
+                ],
+                [
+                  "Budget",
+                  "Bis 4.000 €"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Was du wirklich brauchst und was warten kann",
+        "blocks": [
+          {
+            "table": [
+              [
+                "Material",
+                "Wann nötig",
+                "Falls es fehlt"
+              ],
+              [
+                "Leistungen und Preise",
+                "Vor dem Angebot",
+                "Nenne eine Spanne oder einen Ab-Preis"
+              ],
+              [
+                "Zugang zur Domain",
+                "Vor Arbeitsbeginn",
+                "Kläre, auf wen sie läuft"
+              ],
+              [
+                "Fotos",
+                "Zum Design",
+                "Mach zehn Probefotos mit dem Handy"
+              ],
+              [
+                "Texte",
+                "Zum Design",
+                "Sprich Antworten auf Kundenfragen ein"
+              ],
+              [
+                "Logo",
+                "Zum Design",
+                "Starte mit dem Namen in einer guten Schrift"
+              ],
+              [
+                "Angaben für die Rechtstexte",
+                "Vor dem Start",
+                "Frag Steuerbüro oder Anwalt"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Texte schreiben, wenn dir Schreiben nicht liegt",
+        "blocks": [
+          {
+            "text": "Schreib nicht. Überleg dir fünf Fragen, die Kunden jede Woche am Telefon stellen, und nimm deine Antworten auf. Lass die Aufnahme abtippen und streiche Wiederholungen. Das klingt lebendiger als „Wir sind ein professionelles Team mit individuellem Ansatz“."
+          },
+          {
+            "text": "Zeig den Text jemandem aus einer anderen Branche. Die Person soll erklären, was du machst und was es kostet. Wo sie stockt, ergänzt du eine einfache Erklärung."
+          }
+        ]
+      },
+      {
+        "heading": "Welche Fotos dir helfen",
+        "blocks": [
+          {
+            "text": "Kunden möchten drei Dinge sehen: den Ort, die Menschen und das Ergebnis. Bei einer Werkstatt sind das der Eingang von der Straße, jemand bei der Arbeit und ein repariertes Rad. Fotografiere bei Tageslicht, im Querformat und mit etwas Rand. Auf gekaufte Bilder lächelnder Menschen im Anzug kannst du verzichten, denn sie sagen nichts über dich."
+          },
+          {
+            "text": "Sind Kunden oder Mitarbeiter auf einem Bild erkennbar, hol dir vor der Veröffentlichung ihre Erlaubnis und bewahre sie schriftlich auf."
+          }
+        ]
+      },
+      {
+        "heading": "Zeig Beispiele und erkläre sie",
+        "blocks": [
+          {
+            "text": "Such dir drei Websites, die dir gefallen, und eine, die dich ärgert. Schreib zu jeder einen Satz mit dem Grund. „Hier sehe ich sofort den Preis“ hilft mehr als „tolles Design“. Die Beispiele müssen nicht aus deiner Branche stammen."
+          }
+        ]
+      },
+      {
+        "heading": "Prüfe, ob du bereit bist",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Bereit für den Auftrag",
+              "widget": "checklist",
+              "items": [
+                "Ich kann in einem Satz sagen, was wir machen",
+                "Ich kenne die wichtigste Handlung der Besucher",
+                "Es gibt eine Liste der Leistungen mit ungefähren Preisen",
+                "Ich weiß, auf wen die Domain läuft oder dass wir noch keine haben",
+                "Es gibt einen Termin, zu dem die Website fertig sein soll",
+                "Eine Person gibt die Arbeit frei",
+                "Die Obergrenze für das Budget steht fest"
+              ],
+              "results": [
+                [
+                  0,
+                  "Fang mit den ersten zwei Punkten an. Dafür reicht ein Abend."
+                ],
+                [
+                  3,
+                  "Das genügt für ein erstes Gespräch. Beim Rest hilft dir das Studio."
+                ],
+                [
+                  6,
+                  "Du bist bereit. Schick die Anfrage ab und frag nach Termin und Preis."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Warum du dein Budget nennen solltest",
+        "blocks": [
+          {
+            "text": "Viele fürchten, das Studio werde die genannte Summe einfach ausschöpfen. Ohne Anhaltspunkt bekommst du aber vielleicht eine einzelne Seite angeboten und vom nächsten ein Portal mit Kundenkonten. Nenne deine Obergrenze und bitte um zwei Varianten: eine für den vollen Betrag und eine für zwei Drittel davon. So siehst du sofort, für welche Funktionen du den Aufpreis zahlst."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "website-timeline",
+      "freelancer-or-studio"
+    ]
+  },
+  "freelancer-or-studio": {
+    "title": "Freelancer oder Studio: Wer soll deine Website erstellen?",
+    "topic": "Dienstleister auswählen",
+    "description": "Worin sich Freelancer, Studio und Agentur unterscheiden, wer zu deinem Projekt passt und wie du ihn vor der Zahlung prüfst. Mit kurzem Test.",
+    "answer": "Für eine kleine, klare Aufgabe reicht ein erfahrener Freelancer. Brauchst du Design, Entwicklung und Betreuung zusammen, ist ein Studio einfacher. Wichtiger als die Bezeichnung ist, wer für das Ergebnis geradesteht und auf wen deine Konten laufen.",
+    "prompt": "Beschreib die Aufgabe und was dir am wichtigsten ist: Preis, Termin oder Betreuung. Wir sagen dir ehrlich, wenn ein Freelancer genügt.",
+    "sections": [
+      {
+        "heading": "Der Unterschied im Alltag",
+        "blocks": [
+          {
+            "text": "Ein Freelancer erledigt die Arbeit selbst. Du sprichst direkt mit der Person, die deine Website baut, und zahlst kein Projektmanagement. Es gibt eine Schwachstelle: Bei Krankheit oder Urlaub steht die Arbeit still."
+          },
+          {
+            "text": "Ein kleines Studio vereint mehrere Fachleute. Design, Code und Tests liegen bei verschiedenen Personen, und jemand behält den Zeitplan im Blick. Das kostet meistens mehr, dafür musst du Designer und Entwickler nicht selbst koordinieren."
+          },
+          {
+            "text": "Eine große Agentur übernimmt auch Werbung, Marktforschung und Fotoproduktion. Für die Website einer Werkstatt ist das in der Regel zu viel."
+          },
+          {
+            "table": [
+              [
+                "Was zählt",
+                "Freelancer",
+                "Studio"
+              ],
+              [
+                "Preis einer kleinen Aufgabe",
+                "Meist niedriger",
+                "Meist höher"
+              ],
+              [
+                "Mehrere Fähigkeiten zugleich",
+                "Du suchst mehrere Personen",
+                "Schon im Team"
+              ],
+              [
+                "Krankheit oder Urlaub",
+                "Arbeit steht still",
+                "Vertretung ist möglich"
+              ],
+              [
+                "Kommunikation",
+                "Direkt mit der ausführenden Person",
+                "Über einen festen Kontakt"
+              ],
+              [
+                "Betreuung nach einem Jahr",
+                "Hängt an einer Person",
+                "Leichter vertraglich zu regeln"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Wer passt zu dir?",
+        "blocks": [
+          {
+            "text": "Beantworte fünf Fragen. Der Test ersetzt kein Gespräch, zeigt dir aber, wo du mit der Suche beginnen kannst."
+          },
+          {
+            "diagram": {
+              "title": "Wen du zuerst suchen solltest",
+              "widget": "quiz",
+              "questions": [
+                {
+                  "question": "Was ist zu tun?",
+                  "options": [
+                    [
+                      "Eine Sache reparieren oder ergänzen",
+                      0
+                    ],
+                    [
+                      "Eine ganze Website mit Design, Texten und Start",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Gibt es schon ein fertiges Design?",
+                  "options": [
+                    [
+                      "Ja, oder wir brauchen keins",
+                      0
+                    ],
+                    [
+                      "Nein, es muss entstehen",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Was passiert, wenn die Arbeit zwei Wochen ruht?",
+                  "options": [
+                    [
+                      "Ärgerlich, aber machbar",
+                      0
+                    ],
+                    [
+                      "Wir verlieren Geld oder verpassen die Eröffnung",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Wer behält Aufgaben und Termine im Blick?",
+                  "options": [
+                    [
+                      "Ich selbst, die Zeit habe ich",
+                      0
+                    ],
+                    [
+                      "Ich möchte einen Kontakt, der alles steuert",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Brauchst du nach dem Start Betreuung?",
+                  "options": [
+                    [
+                      "Einzelne Änderungen auf Zuruf",
+                      0
+                    ],
+                    [
+                      "Ja, regelmäßig",
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "results": [
+                [
+                  "Beginne mit einem Freelancer",
+                  "Die Aufgabe ist klar, und du kannst sie selbst steuern. Lass dir ähnliche Arbeiten zeigen und kläre vorab, wer bei einem Ausfall übernimmt."
+                ],
+                [
+                  "Beginne mit einem Studio",
+                  "Du brauchst mehrere Fähigkeiten und einen Verantwortlichen. Frag, wer an deinem Projekt arbeitet und welche Bedingungen für die Betreuung nach dem Start gelten."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "So prüfst du einen Dienstleister an einem Abend",
+        "blocks": [
+          {
+            "text": "Öffne drei Websites aus dem Portfolio auf dem Handy. Sind sie noch online? Laden sie schnell? Schreib einem dieser Kunden und stell zwei Fragen: Wurde das Projekt pünktlich fertig, und was geschah nach dem Start? Die zweite Antwort ist oft die nützlichere."
+          },
+          {
+            "text": "Stell danach eine Frage zu deinem eigenen Geschäft. Zum Beispiel: „Bei mir kann man nur telefonisch buchen. Lohnt sich eine Online-Buchung?“ Gute Fachleute fragen zuerst, wie viele Anrufe du bekommst und wer sie annimmt. Schlechte nennen sofort den Preis für ein Modul."
+          }
+        ]
+      },
+      {
+        "heading": "Warnzeichen",
+        "blocks": [
+          {
+            "list": [
+              "Du sollst alles im Voraus bezahlen und bekommst keinen Vertrag.",
+              "Domain und Hosting sollen „der Einfachheit halber“ auf den Dienstleister laufen.",
+              "Auf die Frage nach dem Termin heißt es nur „schnell“.",
+              "Dir wird Platz eins bei Google versprochen. Das kann niemand garantieren.",
+              "Es geht nur um Farben und Seitenzahl und nie um deine Kunden."
+            ]
+          },
+          {
+            "text": "Ein einzelnes Zeichen beweist noch keine schlechte Absicht. Bitte um eine Erklärung und achte darauf, wie verständlich sie ausfällt."
+          }
+        ]
+      },
+      {
+        "heading": "Bezahlen ohne unnötiges Risiko",
+        "blocks": [
+          {
+            "text": "Teile die Zahlung auf und knüpfe jeden Teil an ein sichtbares Ergebnis. Bei einem Beispielprojekt für 3.200 € könnte das so aussehen."
+          },
+          {
+            "table": [
+              [
+                "Phase",
+                "Was du siehst",
+                "Zahlung"
+              ],
+              [
+                "Beginn",
+                "Vertrag, Plan und Termin des ersten Entwurfs",
+                "960 €"
+              ],
+              [
+                "Design",
+                "Startseite und eine Unterseite",
+                "960 €"
+              ],
+              [
+                "Start",
+                "Fertige Website und alle Zugänge bei dir",
+                "1.280 €"
+              ]
+            ]
+          },
+          {
+            "text": "Der letzte Teil sollte spürbar sein. Du zahlst ihn, sobald du das Formular am Handy getestet und dich in dein eigenes Domainkonto eingeloggt hast."
+          }
+        ]
+      },
+      {
+        "heading": "Beginne mit einer kleinen bezahlten Aufgabe",
+        "blocks": [
+          {
+            "text": "Du schwankst zwischen zwei Anbietern? Gib beiden einen kleinen Auftrag, etwa den Aufbau der Startseite oder eine Reparatur an der alten Website. Schon nach wenigen Arbeitsstunden siehst du, wie jemand nachfragt, Termine hält und Entscheidungen erklärt. Verlange das nicht kostenlos, denn gute Fachleute lehnen dann eher ab."
+          }
+        ]
+      },
+      {
+        "heading": "Was bei dir bleiben muss",
+        "blocks": [
+          {
+            "text": "Egal, wer den Vertrag unterschreibt: Nach dem Start braucht dein Unternehmen eigene Zugänge zu Domain, Hosting und Statistik sowie die Designdateien und den Code. Lass im Vertrag festhalten, welche Nutzungsrechte du bekommst. Damit kannst du den Dienstleister in einer Woche wechseln. Ohne diese Dinge fängst du womöglich von vorn an."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "developer-disappeared",
+      "website-preparation"
+    ]
+  },
+  "website-or-instagram": {
+    "title": "Brauchst du eine Website, wenn du Instagram hast?",
+    "topic": "Website oder Social Media",
+    "description": "Wann Instagram genügt, wann dir ohne Website Kunden entgehen und wie du beides günstig verbindest. Mit einem kurzen Check für dein Geschäft.",
+    "answer": "Kommen deine Kunden über Empfehlungen und buchen per Nachricht, kann Instagram genügen. Eine Website brauchst du, wenn man dich bei Google sucht, Preise vergleicht oder dir täglich dieselben Fragen stellt.",
+    "prompt": "Schick uns dein Profil und erzähl, woher deine Kunden kommen. Wir sagen dir, ob du jetzt eine Website brauchst oder das Geld anders besser einsetzt.",
+    "sections": [
+      {
+        "heading": "Zwei verschiedene Aufgaben",
+        "blocks": [
+          {
+            "text": "Instagram zeigt, dass bei dir etwas passiert: neue Arbeiten, Abläufe, Menschen. So stoßen auch Leute auf dich, die noch gar nichts suchen. Eine Website hilft jemand anderem. Der Wasserhahn tropft, die Suche ist ins Handy getippt, und drei Firmen stehen zur Wahl."
+          },
+          {
+            "text": "Diese Person interessiert sich nicht für deinen Feed. Sie braucht Antworten: Arbeitest du in ihrem Viertel, was kostet es, wann kannst du kommen? Im Profil muss sie dafür Storys und Bildunterschriften durchsuchen."
+          }
+        ]
+      },
+      {
+        "heading": "Prüfe deinen Fall",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Brauchst du eine Website?",
+              "widget": "checklist",
+              "items": [
+                "Kunden suchen meine Leistung bei Google",
+                "Ständig fragt jemand nach Preis, Adresse oder Öffnungszeiten",
+                "Die Leistung ist teuer und die Entscheidung dauert",
+                "Zu unseren Kunden gehören Firmen",
+                "Ein Teil unserer Kunden nutzt kein Instagram",
+                "Ich möchte in der Suche werben",
+                "Bei einer Sperrung des Profils verliere ich den Kontakt zu Kunden"
+              ],
+              "results": [
+                [
+                  0,
+                  "Im Moment kommst du ohne Website aus. Räum dein Profil auf und vervollständige dein Google-Unternehmensprofil."
+                ],
+                [
+                  2,
+                  "Eine Seite mit Leistungen, Preisen, Adresse und Kontaktbutton genügt."
+                ],
+                [
+                  4,
+                  "Du brauchst eine Website. Wahrscheinlich gehen Kunden zu Firmen, bei denen sie Antworten leichter finden."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Das Risiko, nur ein Profil zu haben",
+        "blocks": [
+          {
+            "text": "Dein Profil gehört dir nicht. Es kann gehackt oder irrtümlich gesperrt werden, und dann kommst du auch an deine Nachrichten nicht mehr heran. Die Regeln, wer deine Beiträge sieht, ändern sich ebenfalls ohne dich."
+          },
+          {
+            "text": "Eine Domain und deine Kundenliste bleiben bei dir. Design, Hosting und Dienstleister kannst du wechseln, die Adresse auf der Visitenkarte funktioniert weiter."
+          }
+        ]
+      },
+      {
+        "heading": "Beispiel: Nagelstudio und Küchenbauer",
+        "blocks": [
+          {
+            "text": "Die Nageldesignerin arbeitet allein. Sie ist zwei Wochen im Voraus ausgebucht, neue Kundinnen kommen über Freundinnen und sehen sich Fotos an. Eine komplette Website bringt ihr gerade wenig. Ein Buchungslink im Profil hilft mehr."
+          },
+          {
+            "text": "Der Küchenbauer verkauft Aufträge für mehrere tausend Euro. Ein Paar überlegt einen Monat, zeigt sich gegenseitig Varianten und will wissen, wie es um Garantie, Termine und Zahlung steht. Es braucht eine Seite, die beide abends am Laptop öffnen können. Ein Profil allein reicht hier nicht."
+          },
+          {
+            "table": [
+              [
+                "Frage",
+                "Nägel",
+                "Küchen"
+              ],
+              [
+                "Wie wird man gefunden?",
+                "Freundinnen, Fotos",
+                "Suche, Empfehlung, Vergleich"
+              ],
+              [
+                "Wie lange wird überlegt?",
+                "Einen Abend",
+                "Mehrere Wochen"
+              ],
+              [
+                "Was überzeugt?",
+                "Aktuelle Arbeiten",
+                "Beispiele, Preise, Garantie"
+              ],
+              [
+                "Was kommt zuerst?",
+                "Online-Buchung",
+                "Website mit Beispielen und Anfrage"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Die einfachste Website, die schon hilft",
+        "blocks": [
+          {
+            "text": "Eine einzige Seite kann die meisten Fragen beantworten. Für den Anfang gehören sechs Dinge darauf."
+          },
+          {
+            "list": [
+              "Was du machst und in welcher Stadt.",
+              "Drei Hauptleistungen mit Preis oder Ab-Preis.",
+              "Fünf Fotos echter Arbeiten.",
+              "Adresse, Öffnungszeiten und Karte.",
+              "Ein Button zum Anrufen, Schreiben oder Buchen.",
+              "Die vorgeschriebenen rechtlichen Angaben."
+            ]
+          },
+          {
+            "text": "Kopiere nicht den ganzen Feed. Wähle die besten Arbeiten aus und beschreibe jede kurz: Wie war es vorher, was hast du gemacht, wie lange hat es gedauert?"
+          }
+        ]
+      },
+      {
+        "heading": "So verbindest du beides",
+        "blocks": [
+          {
+            "text": "Verlinke im Profil die Seite mit Preisen und Buchung und nicht die Startseite. Auf der Website steht der Link zum Profil neben deinen Beispielen. Fragt wieder jemand per Nachricht nach dem Preis, schickst du den Link zur passenden Leistung. Kommt die Frage trotzdem immer wieder, ist die Seite nicht klar genug."
+          },
+          {
+            "text": "Frag nach einem Monat zehn neue Kunden, wo sie dich gefunden haben. Eine einfache Tabelle mit den Antworten zeigt dir ohne komplizierte Analyse, was funktioniert."
+          }
+        ]
+      },
+      {
+        "heading": "Denk an Impressum und Datenschutz",
+        "blocks": [
+          {
+            "text": "In Deutschland brauchen in der Regel sowohl die Website als auch ein geschäftliches Social-Media-Profil ein Impressum. Sammelst du Anfragen über ein Formular, kommt eine Datenschutzerklärung dazu. Lass den genauen Inhalt rechtlich prüfen. Diese Texte solltest du nicht vom Laden nebenan kopieren."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "diy-website-or-hire",
+      "website-timeline"
+    ]
+  },
+  "diy-website-or-hire": {
+    "title": "Website selbst erstellen oder erstellen lassen?",
+    "topic": "Selbst machen oder beauftragen",
+    "description": "Was deine eigene Zeit kostet, wann Baukasten oder KI genügen und wann es günstiger ist, gleich Fachleute zu beauftragen. Mit Rechner.",
+    "answer": "Ist die Website einfach, hast du Zeit und kostet ein Fehler nichts, dann mach sie selbst. Bringt sie Geld ein oder bist du von früh bis spät beschäftigt, vergleiche deine Stunden mit einem Angebot. Der Abstand ist oft kleiner als gedacht.",
+    "prompt": "Schick uns den Link zu dem, was du schon hast. Wir sagen dir, ob du es selbst fertigstellen kannst oder was du besser abgibst.",
+    "sections": [
+      {
+        "heading": "Wann du es gut selbst machen kannst",
+        "blocks": [
+          {
+            "text": "Du startest ein kleines Geschäft und willst die Nachfrage testen. Dafür brauchst du eine Seite mit Beschreibung, Foto und Telefonnummer. Ein Baukasten wie Wix oder ein KI-Werkzeug schafft das an einem Wochenende. Geht die Idee nicht auf, hast du zwei Tage verloren und nicht mehrere tausend Euro."
+          },
+          {
+            "text": "Der erste Versuch lohnt sich auch, weil du merkst, was dir fehlt. Mit dieser Erfahrung dauert das Gespräch mit einem Studio nur halb so lang."
+          }
+        ]
+      },
+      {
+        "heading": "Was deine Zeit kostet",
+        "blocks": [
+          {
+            "text": "Bewege die Regler. Zur eigenen Lösung zählen deine Stunden und das Abo für ein Jahr. Zum Auftrag zählen der Preis des Dienstleisters, 80 € Betreuung im Monat und 10 Stunden deiner Zeit für Material und Freigaben."
+          },
+          {
+            "diagram": {
+              "title": "Das erste Jahr der Website",
+              "widget": "sliders",
+              "kind": "diy",
+              "note": "Rechenbeispiel ohne Steuern. Preis und Stunden hängen vom Projekt ab.",
+              "sliders": [
+                [
+                  "Stunden, die du selbst brauchst",
+                  10,
+                  150,
+                  5,
+                  60,
+                  "h"
+                ],
+                [
+                  "Wert einer Stunde deiner Zeit",
+                  10,
+                  150,
+                  5,
+                  40,
+                  "€"
+                ],
+                [
+                  "Baukasten-Abo pro Monat",
+                  0,
+                  60,
+                  5,
+                  25,
+                  "€"
+                ],
+                [
+                  "Preis des Dienstleisters",
+                  1000,
+                  10000,
+                  200,
+                  3200,
+                  "€"
+                ]
+              ],
+              "labels": [
+                "Selbst machen",
+                "Beauftragen",
+                "Mit diesen Zahlen ist Selbermachen günstiger.",
+                "Mit diesen Zahlen ist Beauftragen günstiger."
+              ]
+            }
+          },
+          {
+            "text": "Mit den Startwerten kostet die eigene Lösung 2.700 € und der Auftrag 4.560 €. Ist deine Stunde mehr als 77 € wert, dreht sich das Ergebnis um. Das gilt nicht nur für Anwälte. Überleg, was du verdienst, wenn du in deinem eigentlichen Beruf arbeitest."
+          }
+        ]
+      },
+      {
+        "heading": "Was oft vergessen wird",
+        "blocks": [
+          {
+            "list": [
+              "Die Zeit für die Wahl zwischen zwei ähnlichen Vorlagen.",
+              "Die Texte. Du brauchst sie in jedem Fall.",
+              "Die Einrichtung von Domain und E-Mail.",
+              "Tests auf verschiedenen Handys.",
+              "Änderungen nach einem halben Jahr, wenn du nicht mehr weißt, wie alles funktioniert."
+            ]
+          },
+          {
+            "text": "Verdopple deine erste Schätzung. Gefällt dir der Plan dann immer noch, leg los."
+          }
+        ]
+      },
+      {
+        "heading": "Wo KI hilft und wo sie dich im Stich lässt",
+        "blocks": [
+          {
+            "text": "KI baut schnell eine hübsche erste Seite, schlägt Überschriften vor und korrigiert Tippfehler. Für einen Entwurf ist das hervorragend. Schwierig wird es dort, wo du das Ergebnis nicht mit bloßem Auge prüfen kannst."
+          },
+          {
+            "text": "Das Formular sagt „Danke“, aber es kommt keine E-Mail an. Die Telefonnummer auf der Seite ist erfunden. Der Text verspricht eine Garantie, die du nicht gibst. Lies jedes Wort und schick eine Testanfrage, bevor Kunden die Website sehen."
+          },
+          {
+            "table": [
+              [
+                "Aufgabe",
+                "Selbst",
+                "Besser abgeben"
+              ],
+              [
+                "Seite mit Kontaktdaten",
+                "Ja",
+                "Nicht nötig"
+              ],
+              [
+                "Texte und Fotos",
+                "Ja, du kennst dein Geschäft",
+                "Lektorat"
+              ],
+              [
+                "Online-Buchung",
+                "Mit fertigem Dienst",
+                "Bei eigenen Regeln"
+              ],
+              [
+                "Zahlungen annehmen",
+                "Mit Zahlungslink",
+                "Wenn sie eingebaut sind"
+              ],
+              [
+                "Kundenkonten",
+                "Riskant",
+                "Ja"
+              ],
+              [
+                "Umzug der alten Website",
+                "Nur bei wenigen Seiten",
+                "Ja, damit du bei Google sichtbar bleibst"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Der Weg dazwischen",
+        "blocks": [
+          {
+            "text": "Du musst dich nicht für eine Seite entscheiden. Bereite Aufbau und Texte selbst vor und beauftrage Fachleute mit dem, was schwer zu prüfen ist: Formular, Domain, Ladezeit und Darstellung am Handy. Das dauert Stunden und keine Wochen."
+          },
+          {
+            "text": "Umgekehrt geht es auch. Das Studio baut die Grundlage und eine Musterseite, den Rest füllst du nach einer kurzen Anleitung. Lass dir vor Beginn zeigen, wie du in diesem System einen Preis und ein Foto austauschst."
+          }
+        ]
+      },
+      {
+        "heading": "Wann du aufhören solltest",
+        "blocks": [
+          {
+            "text": "Setz dir eine Grenze, zum Beispiel vier Abende. Ist die Seite dann nicht vorzeigbar, gib sie mit allem, was du hast, in andere Hände. Texte, Fotos und Aufbau sind nicht verloren, sie verkürzen den Auftrag."
+          },
+          {
+            "text": "Es gibt noch ein Zeichen. Du reparierst seit drei Tagen das Menü auf dem Handy und rufst Kunden erst abends zurück. Spätestens jetzt kostet dich die kostenlose Website Geld."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "ai-website-fix",
+      "website-cost-germany"
+    ]
+  },
+  "when-to-redesign": {
+    "title": "Woran erkennst du, dass deine Website ein Redesign braucht?",
+    "topic": "Website erneuern",
+    "description": "Acht Zeichen einer veralteten Website, ein 15-Minuten-Test am Handy und die Antwort, ob ein paar Änderungen reichen oder ein Redesign nötig ist.",
+    "answer": "Das Alter allein ist kein Grund. Es wird Zeit, wenn Kunden nicht schnell erkennen, was du anbietest, was es kostet und wie sie dich erreichen, oder wenn du dich selbst nicht mehr traust, etwas zu ändern.",
+    "prompt": "Schick uns die Adresse deiner Website und nenne eine Sache, die dich daran stört. Wir sagen dir, ob ein paar Änderungen reichen.",
+    "sections": [
+      {
+        "heading": "Der 15-Minuten-Test",
+        "blocks": [
+          {
+            "text": "Nimm dein Handy, schalte das WLAN aus und öffne deine Website, als würdest du sie zum ersten Mal sehen. Such den Preis einer Leistung. Schick eine Anfrage. Ruf die Nummer an. Stopp die Zeit und notiere, wo du hängen bleibst."
+          },
+          {
+            "text": "Bitte danach jemanden, der deine Firma nicht kennt, um dasselbe. Hilf nicht. Wenn die Person blinzelt, zurückgeht oder fragt „Wo muss ich drücken?“, bekommst du die nützlichsten Hinweise für ein Redesign."
+          }
+        ]
+      },
+      {
+        "heading": "Hake an, was dir bekannt vorkommt",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Zeichen, dass es Zeit ist",
+              "widget": "checklist",
+              "items": [
+                "Am Handy muss man den Text vergrößern",
+                "Die Website zeigt alte Preise, Leistungen oder Mitarbeiter",
+                "Für neue Öffnungszeiten brauchst du einen Programmierer",
+                "Eine Seite lädt länger, als du warten möchtest",
+                "Kunden fragen nach Dingen, die auf der Website stehen",
+                "Dir ist es unangenehm, neuen Kunden den Link zu schicken",
+                "Die Firma verdient ihr Geld heute mit etwas anderem",
+                "Es kommen weniger Anfragen, obwohl Besucher da sind"
+              ],
+              "results": [
+                [
+                  0,
+                  "Ein Redesign brauchst du wohl nicht. Aktualisiere die Texte und teste das Formular einmal im Monat."
+                ],
+                [
+                  2,
+                  "Beginne mit einzelnen Änderungen: Handyansicht, Preise, Kontaktdaten."
+                ],
+                [
+                  5,
+                  "Kleine Änderungen reichen nicht mehr. Plane ein Redesign und beginne mit dem Aufbau statt mit den Farben."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Kleine Änderungen oder ein komplettes Redesign?",
+        "blocks": [
+          {
+            "text": "Denk an eine Wohnung. Manchmal genügt neue Farbe, manchmal müssen die Leitungen raus. Bei Websites ist es genauso. Ein altes Foto ist in einer Stunde ersetzt, aber ein verworrenes Menü mit vierzig Punkten rettet keine Kosmetik."
+          },
+          {
+            "table": [
+              [
+                "Problem",
+                "Änderungen reichen",
+                "Redesign nötig"
+              ],
+              [
+                "Alte Fotos und Texte",
+                "Ja",
+                "Nein"
+              ],
+              [
+                "Ein umständliches Formular",
+                "Ja",
+                "Nein"
+              ],
+              [
+                "Schlecht am Handy bedienbar",
+                "Wenn es wenige Seiten betrifft",
+                "Wenn es alle betrifft"
+              ],
+              [
+                "Unklar, was du anbietest",
+                "Manchmal genügt der erste Bildschirm",
+                "Wenn sich deine Leistungen geändert haben"
+              ],
+              [
+                "Du kannst nichts selbst ändern",
+                "Nein",
+                "Ja"
+              ],
+              [
+                "Das System erhält keine Updates mehr",
+                "Nein",
+                "Ja"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Beispiel: Zahnarztpraxis mit einer Website von 2016",
+        "blocks": [
+          {
+            "text": "Eine erfundene Praxis wünscht sich ein „modernes Design“. Eine Prüfung zeigt, dass Patienten vor allem drei Seiten öffnen: Preise, Team und Termine. Die Preise stecken in einem PDF, das man am Handy hin und her schieben muss. Zwei der Zahnärzte arbeiten nicht mehr dort."
+          },
+          {
+            "text": "Zuerst bringt die Praxis die Preise aus der Datei auf die Seite, aktualisiert das Team und setzt den Terminbutton nach oben. Das sind wenige Arbeitstage. Einen Monat später prüft sie, ob weniger Anrufe zu Preisen kommen. Erst dann entscheidet sie über den Rest. Womöglich wird das große Projekt nur halb so groß."
+          }
+        ]
+      },
+      {
+        "heading": "Warum du nicht mit der Farbe beginnen solltest",
+        "blocks": [
+          {
+            "text": "Die Debatte „blau oder grün“ beginnt leicht und endet schwer. Stell zuerst drei Fragen: Wer kommt auf die Website, was möchte die Person wissen, und was soll sie tun? Daraus ergibt sich die Reihenfolge der Inhalte. Farbe und Schrift unterstützen sie, ersetzen können sie sie nicht."
+          },
+          {
+            "text": "Sammle die Kundenfragen des letzten Monats aus E-Mails und Anrufen. Haben fünf Leute nach Parkplätzen gefragt, ist das für die neue Website wichtiger als eine Animation auf der Startseite."
+          }
+        ]
+      },
+      {
+        "heading": "Was du behalten musst",
+        "blocks": [
+          {
+            "list": [
+              "Die Adressen von Seiten, über die Besucher von Google kommen.",
+              "Texte, auf die Kunden und Partner verlinken.",
+              "Telefonnummer und E-Mail-Adresse von alten Visitenkarten.",
+              "Die Statistik des letzten Jahres, damit du vergleichen kannst."
+            ]
+          },
+          {
+            "text": "Lass vor Beginn eine vollständige Kopie der alten Website anlegen. Du wirst sie brauchen, wenn einen Monat später jemand fragt, wo die Seite mit der Garantie geblieben ist."
+          }
+        ]
+      },
+      {
+        "heading": "Woran du den Erfolg erkennst",
+        "blocks": [
+          {
+            "text": "Wähle vorab eine Zahl: Anfragen, Buchungen oder Anrufe zu Preisen. Notiere sie für drei normale Monate. Vergleiche nach dem Start mit derselben Jahreszeit. Ein Gartenbaubetrieb bekommt im Mai auch mit der alten Website mehr Anfragen."
+          },
+          {
+            "text": "Bleibt die Zahl gleich, ist das Redesign nicht unbedingt gescheitert. Vielleicht lässt sich die Website jetzt leichter pflegen und spart dir zwei Stunden pro Woche. Auch dieses Ziel solltest du aber vorher benennen."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "redesign-without-losing-google",
+      "traffic-without-enquiries"
+    ]
+  },
+  "redesign-without-losing-google": {
+    "title": "Website erneuern, ohne bei Google zu verschwinden",
+    "topic": "Redesign und Google",
+    "description": "Warum nach einem Redesign Besucher fehlen, was eine Weiterleitung ist und welche Liste dein Dienstleister braucht. Ohne Fachbegriffe erklärt.",
+    "answer": "Behalte die Adressen wichtiger Seiten. Muss sich eine ändern, leite die alte auf die neue weiter. Lösche keine Texte, über die man dich findet. Kleine Schwankungen nach dem Start sind normal, ein starker Einbruch hat fast immer eine konkrete Ursache.",
+    "prompt": "Schick uns deine aktuelle Website und den geplanten Termin. Wir erstellen eine Liste der Seiten, die du nicht verlieren darfst.",
+    "sections": [
+      {
+        "heading": "Warum eine Website aus der Suche verschwindet",
+        "blocks": [
+          {
+            "text": "Stell dir einen Laden vor, der umgezogen ist und keinen Zettel an der alten Tür hinterlassen hat. Stammkunden kommen, finden sie verschlossen und gehen wieder. Bei Websites passiert dasselbe. Google kennt die Adresse deiner Seite „Dachreparatur“, und nach dem Redesign ist dort nichts mehr."
+          },
+          {
+            "text": "Der Zettel an der Tür heißt Weiterleitung. Ein Mensch oder eine Suchmaschine öffnet die alte Adresse und landet sofort auf der neuen. Das einzurichten ist nicht schwer. Es wird nur gern vergessen."
+          },
+          {
+            "diagram": {
+              "title": "So behältst du deine Besucher",
+              "steps": [
+                {
+                  "label": "Liste",
+                  "text": "Schreib alle alten Adressen auf."
+                },
+                {
+                  "label": "Paar",
+                  "text": "Ordne jeder eine neue Seite zu."
+                },
+                {
+                  "label": "Test",
+                  "text": "Öffne die alten Links nach dem Start."
+                }
+              ],
+              "footer": "Nach einer Woche erneut prüfen"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Welche Seiten du nicht verlieren darfst",
+        "blocks": [
+          {
+            "text": "Bitte deinen Dienstleister, die Google Search Console zu öffnen. Dieser kostenlose Dienst von Google zeigt, über welche Suchen man dich gefunden und welche Seiten man geöffnet hat. Sichere die Daten eines Jahres, bevor die Arbeit beginnt. Oft bringen wenige Seiten den Großteil der Besucher."
+          },
+          {
+            "text": "Für einen erfundenen Dachdeckerbetrieb könnte die Liste so aussehen."
+          },
+          {
+            "table": [
+              [
+                "Alte Seite",
+                "Wer kommt",
+                "Was wir tun"
+              ],
+              [
+                "Dachreparatur",
+                "Die meisten Besucher aus der Suche",
+                "Adresse und Text behalten"
+              ],
+              [
+                "Dachrinnenreinigung",
+                "Weniger Leute, viele Anfragen",
+                "Behalten, neue Fotos"
+              ],
+              [
+                "Neuigkeiten von 2017",
+                "Fast niemand",
+                "Entfernen"
+              ],
+              [
+                "Unsere Arbeiten, Teil 2",
+                "Einzelne über alte Links",
+                "Zusammenlegen und weiterleiten"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Wirf keine Texte weg, nur weil es schöner aussieht",
+        "blocks": [
+          {
+            "text": "Ein neues Design bringt oft kurze Sätze und große Bilder mit. Die alte Seite erklärte genau, was eine Reparatur kostet und was bei einem Leck zu tun ist. Auf der neuen steht „Zuverlässige Dächer für Sie“. Google findet keine Antwort mehr auf die Frage des Kunden und der Kunde auch nicht."
+          },
+          {
+            "text": "Übernimm zuerst die nützlichen Inhalte und verbessere sie danach. Teile lange Texte auf, ergänze Zwischenüberschriften und Fotos. Lösche nur, was veraltet ist oder sich wiederholt."
+          }
+        ]
+      },
+      {
+        "heading": "Eine Änderung nach der anderen",
+        "blocks": [
+          {
+            "text": "Neues Design, neue Domain, neue Texte und neue Adressen am selben Tag machen aus jedem Problem ein Rätsel. Wenn du wählen kannst, erneuere zuerst das Design auf derselben Domain. Den Umzug auf eine andere planst du separat."
+          },
+          {
+            "text": "Und starte nicht am Freitagabend. Nimm den Vormittag eines ruhigen Tages, an dem dein Dienstleister erreichbar ist und bei dir keine Aktion läuft."
+          }
+        ]
+      },
+      {
+        "heading": "Check für den Starttag",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Starttag",
+              "widget": "checklist",
+              "items": [
+                "Es gibt eine vollständige Kopie der alten Website",
+                "Jede wichtige alte Adresse öffnet die richtige neue Seite",
+                "Die alten Adressen führen nicht alle auf die Startseite",
+                "Die neue Website ist für Suchmaschinen nicht gesperrt",
+                "Jede Seite hat einen eigenen Titel",
+                "Das Formular wurde am Handy getestet und die E-Mail kam an",
+                "Die Statistik zählt Besuche",
+                "Die Sitemap ist in der Search Console eingereicht"
+              ],
+              "results": [
+                [
+                  0,
+                  "Für den Start ist es zu früh. Beginne mit einer Kopie der alten Website und der Adressliste."
+                ],
+                [
+                  4,
+                  "Die Grundlage steht. Erledige die offenen Punkte vor der Veröffentlichung."
+                ],
+                [
+                  8,
+                  "Du kannst starten. Teste die alten Links in einer Woche noch einmal."
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Der vierte Punkt wirkt unwichtig, ist aber ein klassischer Fehler. Während der Arbeit wird eine Website absichtlich vor Google versteckt. Beim Start muss diese Sperre weg, und manchmal denkt niemand daran."
+          }
+        ]
+      },
+      {
+        "heading": "Was nach dem Start normal ist und was nicht",
+        "blocks": [
+          {
+            "text": "In den ersten Wochen können Positionen schwanken, weil die Suchmaschine die Seiten neu besuchen muss. Wie lange das dauert, kann dir niemand genau sagen. Vergleiche eine Woche mit derselben Woche im Vorjahr und nicht gestern mit heute."
+          },
+          {
+            "list": [
+              "Kleine Schwankungen bei verschiedenen Suchen. Beobachte sie weiter.",
+              "Eine Seite bringt keine Besucher mehr. Prüfe Adresse und Text.",
+              "Die Besuche brechen auf der ganzen Website ein. Ruf am selben Tag deinen Dienstleister an und lass Sperre und Weiterleitungen prüfen."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Was in den Vertrag gehört",
+        "blocks": [
+          {
+            "text": "Ein verständlicher Satz genügt: „Der Auftragnehmer erstellt eine Tabelle alter und neuer Adressen, richtet Weiterleitungen ein und testet sie nach dem Start.“ Vereinbart eine Prüfung nach einer Woche und nach einem Monat. Lass die Weiterleitungen mindestens ein Jahr bestehen, am besten dauerhaft. Alte Links leben in E-Mails, Lesezeichen und auf fremden Websites weiter."
+          },
+          {
+            "text": "Deine bisherigen Positionen kann niemand garantieren. Dass die alten Links funktionieren, kann jeder sorgfältige Dienstleister zusagen."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "when-to-redesign",
+      "website-after-launch"
+    ]
+  },
+  "app-development-cost": {
+    "title": "Was kostet es, eine App entwickeln zu lassen?",
+    "topic": "App-Kosten",
+    "description": "Woraus sich der Preis einer App ergibt, was in der ersten Version fehlen darf und was du im ersten Jahr einplanen solltest. Mit einfachem Rechner.",
+    "answer": "In unserem Beispiel dauert eine einfache erste Version 120 Stunden und kostet bei 100 € pro Stunde 12.000 €. Mit Konten, Bezahlung und Bereich für Mitarbeiter sind es 21.600 €. Das ist ein Rechenbeispiel und keine Preisliste. Die Funktionen bestimmen den Preis, nicht das Wort „App“.",
+    "prompt": "Beschreib, wer die App nutzt und welche eine Sache diese Person darin erledigt. Wir schlagen eine erste Version vor und berechnen die Kosten.",
+    "sections": [
+      {
+        "heading": "Warum niemand einfach einen Preis nennen kann",
+        "blocks": [
+          {
+            "text": "„Was kostet eine App?“ ist wie „Was kostet eine Renovierung?“. In derselben Wohnung kannst du ein Zimmer streichen oder die Küche verlegen. Der Preis hängt davon ab, was die App kann, wie viele Arten von Nutzern es gibt und mit welchen Systemen sie verbunden ist."
+          },
+          {
+            "text": "Die gute Nachricht: Für eine grobe Zahl musst du nichts von Technik verstehen. Es genügt zu beschreiben, wer was tut."
+          }
+        ]
+      },
+      {
+        "heading": "Beispiel: eine Reinigung buchen",
+        "blocks": [
+          {
+            "text": "Eine erfundene Reinigungsfirma nimmt Aufträge telefonisch an. Kunden sollen Termin und Wohnungsgröße künftig selbst wählen und die Anfrage abschicken. Mehr kann die erste Version nicht. Bestätigt wird noch von Hand, bezahlt wird per Rechnung."
+          },
+          {
+            "text": "Hake an, was du zusätzlich brauchst, und wähle einen Stundensatz. Diese App öffnet sich im Browser des Handys und kommt ohne App-Stores aus."
+          },
+          {
+            "diagram": {
+              "title": "Kosten der ersten Version",
+              "widget": "estimate",
+              "unit": "hours",
+              "base": 120,
+              "baseLabel": "Eine Haupthandlung, Design und Start",
+              "note": "Beispielstunden für ein kleines Projekt, ohne Steuern. Für eine genaue Schätzung braucht es eine Beschreibung der Aufgabe.",
+              "options": [
+                [
+                  "Kundenkonten",
+                  24
+                ],
+                [
+                  "Bezahlung in der App",
+                  32
+                ],
+                [
+                  "Bereich für Mitarbeiter",
+                  40
+                ],
+                [
+                  "Benachrichtigungen und Erinnerungen",
+                  16
+                ],
+                [
+                  "Eine zweite Sprache",
+                  16
+                ],
+                [
+                  "Verbindung zu deiner Buchhaltung",
+                  40
+                ],
+                [
+                  "Versionen für App Store und Google Play",
+                  80
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Was am meisten kostet und warum",
+        "blocks": [
+          {
+            "text": "Der Bereich für Mitarbeiter überrascht die meisten. Kunden sehen ihn nie, aber jemand muss Preise ändern, Aufträge verschieben und Fehler klären. Im Grunde ist das eine zweite kleine App."
+          },
+          {
+            "text": "Auch die Bezahlung ist mehr als ein Button. Was passiert bei einer Stornierung, einer teilweisen Erstattung oder wenn das Geld abgebucht ist und die Verbindung abbricht? Jedes „Was wäre, wenn“ kostet bei der Entwicklung Zeit und spart sie dir später."
+          }
+        ]
+      },
+      {
+        "heading": "Brauchst du App Store und Google Play?",
+        "blocks": [
+          {
+            "text": "Für viele Dienste reicht eine App, die sich über einen Link im Browser öffnet. Niemand muss sie herunterladen, und Updates sehen alle sofort. Die Stores lohnen sich, wenn die App täglich genutzt wird, offline funktionieren soll oder besondere Funktionen des Handys braucht."
+          },
+          {
+            "table": [
+              [
+                "Frage",
+                "Im Browser",
+                "In den Stores"
+              ],
+              [
+                "Muss der Kunde sie herunterladen?",
+                "Nein",
+                "Ja"
+              ],
+              [
+                "Updates",
+                "Sofort für alle",
+                "Oft nach einer Prüfung durch den Store"
+              ],
+              [
+                "Geeignet für",
+                "Buchungen, Bestellungen, Konten",
+                "Tägliche Nutzung"
+              ],
+              [
+                "Entwicklerkonto",
+                "Nicht nötig",
+                "Für jeden Store nötig"
+              ]
+            ]
+          },
+          {
+            "text": "Meist kannst du im Browser beginnen und die Stores später ergänzen. Sag das gleich zu Beginn, damit es beim Aufbau des Projekts berücksichtigt wird."
+          }
+        ]
+      },
+      {
+        "heading": "Budget senken und den Nutzen behalten",
+        "blocks": [
+          {
+            "list": [
+              "Beschränke dich auf eine Nutzergruppe und eine Handlung.",
+              "Erledige von Hand, was fünfmal pro Woche vorkommt.",
+              "Nutze fertige Dienste für Bezahlung und Buchung.",
+              "Warte mit der zweiten Sprache bis zu den ersten Verkäufen.",
+              "Verschiebe den Chat. Telefon und E-Mail hast du schon."
+            ]
+          },
+          {
+            "text": "Stell bei jeder Funktion die Frage: „Könnten wir die ersten zwanzig Kunden auch ohne sie bedienen?“ Wenn ja, gehört sie in die zweite Version."
+          }
+        ]
+      },
+      {
+        "heading": "Was das erste Jahr kostet",
+        "blocks": [
+          {
+            "text": "Eine App baut man nicht einmal und vergisst sie dann. Angenommen, Hosting und Dienste kosten 150 € im Monat, und kleine Änderungen brauchen vier Stunden. Bei 100 € pro Stunde sind das 550 € im Monat oder 6.600 € im Jahr."
+          },
+          {
+            "table": [
+              [
+                "Ausgabe",
+                "Betrag"
+              ],
+              [
+                "Erste Version mit Konten, Bezahlung und Mitarbeiterbereich",
+                "21.600 €"
+              ],
+              [
+                "Dienste und Änderungen für ein Jahr",
+                "6.600 €"
+              ],
+              [
+                "Erstes Jahr insgesamt",
+                "28.200 €"
+              ]
+            ]
+          },
+          {
+            "text": "Ist das zu viel, verkleinere die erste Version und lass den Posten für die Betreuung stehen. Eine App, um die sich niemand kümmert, nimmt irgendwann keine Aufträge mehr an, und du erfährst es von einem Kunden."
+          }
+        ]
+      },
+      {
+        "heading": "Warum Angebote um das Dreifache auseinanderliegen",
+        "blocks": [
+          {
+            "text": "Du hast „mit Bezahlung“ gesagt, und ein Anbieter dachte an einen Zahlungslink. Der andere hat Erstattungen, Belege und Abos eingerechnet. Schick allen dieselbe Beschreibung auf einer Seite und lass auflisten, was nicht enthalten ist. Diese zweite Liste erklärt den Unterschied meist besser als die erste."
+          },
+          {
+            "text": "Ein sehr niedriger Preis kann ehrlich sein, wenn eine fertige Grundlage genutzt wird. Frag, was geschieht, wenn du sie an deine Abläufe anpassen musst."
+          }
+        ]
+      },
+      {
+        "heading": "Wann du keine App brauchst",
+        "blocks": [
+          {
+            "text": "Bei zehn Aufträgen pro Woche probierst du es zuerst mit einem Formular auf der Website und einer gemeinsamen Tabelle. Das ist günstiger, und nach einem Monat siehst du, wo die Zeit bleibt. Eine App, die nach so einem Test entsteht, wird kleiner und passt besser."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "app-idea-first-steps",
+      "custom-vs-off-the-shelf"
+    ]
+  },
+  "app-idea-first-steps": {
+    "title": "Du hast eine App-Idee. Womit fängst du an?",
+    "topic": "Von der Idee zum Produkt",
+    "description": "Schritte von der Idee zur ersten Version, ganz ohne technisches Vorwissen. Wie du die Nachfrage testest, die Aufgabe beschreibst und Geld sparst.",
+    "answer": "Beginne mit fünf Gesprächen mit künftigen Nutzern und noch nicht mit einem Programmierer. Beschreib dann die eine Handlung, die ihr Problem löst, probiere sie von Hand aus und gib erst danach eine erste Version in Auftrag.",
+    "prompt": "Erzähl uns deine Idee in drei Sätzen. Wir sagen dir, was du kostenlos testen kannst und was in die erste Version gehört.",
+    "sections": [
+      {
+        "heading": "Schritt eins: ein Problem finden, keine Funktion",
+        "blocks": [
+          {
+            "text": "„Eine App für Hundebesitzer mit Karte, Chat und Bewertungen“ beschreibt Funktionen. „Der Besitzer ist krank und findet niemanden, der heute Abend mit dem Hund geht“ beschreibt ein Problem. Am zweiten Satz erkennst du viel leichter, was zuerst kommt und was überflüssig ist."
+          },
+          {
+            "text": "Schreib deine Idee nach diesem Muster auf. Aus den Feldern entsteht eine kurze Beschreibung, die Bekannte ebenso verstehen wie Entwickler. Der Text bleibt in deinem Browser."
+          },
+          {
+            "diagram": {
+              "title": "Deine Idee auf einer Seite",
+              "widget": "form",
+              "opening": "App-Idee:",
+              "fields": [
+                [
+                  "Wer sie nutzt",
+                  "Ein Hundebesitzer, der allein lebt"
+                ],
+                [
+                  "Wann das Problem auftritt",
+                  "Bei Krankheit oder Überstunden"
+                ],
+                [
+                  "Wie er es heute löst",
+                  "Fragt Freunde und die Hausgruppe"
+                ],
+                [
+                  "Was er in der App tut",
+                  "Findet eine geprüfte Person für heute"
+                ],
+                [
+                  "Wofür er zahlen würde",
+                  "Für einen einzelnen Spaziergang"
+                ],
+                [
+                  "Woran wir den Erfolg erkennen",
+                  "Zehn Aufträge im Monat ohne Werbung"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Schritt zwei: mit fünf Menschen sprechen",
+        "blocks": [
+          {
+            "text": "Wähle Leute, die dieses Problem im letzten Monat hatten. Frag nicht „Würde dir so eine App gefallen?“, denn aus Höflichkeit sagen alle Ja. Frag, was beim letzten Mal passiert ist, was sie getan und ausgegeben haben und was sie geärgert hat."
+          },
+          {
+            "text": "Fällt dreien von fünf kein einziger Fall ein, ist das Problem vielleicht zu selten. Das nach fünf Gesprächen zu erfahren ist deutlich angenehmer als nach fünf Monaten Entwicklung."
+          }
+        ]
+      },
+      {
+        "heading": "Schritt drei: ohne App ausprobieren",
+        "blocks": [
+          {
+            "text": "Erstelle eine einfache Seite mit Beschreibung und Telefonnummer. Nimm Anfragen per Nachricht an, such die Person zum Ausführen selbst und lass dir das Geld überweisen. Das ist umständlich, und genau darum geht es: Du siehst, was wirklich automatisiert werden muss."
+          },
+          {
+            "diagram": {
+              "title": "Test ohne Programmierung",
+              "steps": [
+                {
+                  "label": "Seite",
+                  "text": "Beschreib Leistung und Preis."
+                },
+                {
+                  "label": "Von Hand",
+                  "text": "Erledige zehn Aufträge selbst."
+                },
+                {
+                  "label": "Fazit",
+                  "text": "Notiere, wo Zeit verloren ging."
+                }
+              ],
+              "footer": "Mit den neuen Erkenntnissen wiederholen"
+            }
+          },
+          {
+            "text": "Beim Hundebeispiel zeigt sich vielleicht, dass sich leicht jemand zum Ausführen findet. Schwierig sind die Schlüsselübergabe und die Gewissheit, dass alles in Ordnung ist. Dann braucht die erste Version ein Foto vom Spaziergang und einen Vermerk zum Schlüssel statt einer Karte mit Bewertungen."
+          }
+        ]
+      },
+      {
+        "heading": "Schritt vier: die erste Version auswählen",
+        "blocks": [
+          {
+            "text": "Die erste Version muss eine Person vom Problem bis zum Ergebnis bringen. Alles andere geht eine Zeit lang von Hand."
+          },
+          {
+            "table": [
+              [
+                "Funktion",
+                "In der ersten Version",
+                "Warum"
+              ],
+              [
+                "Spaziergang anfragen",
+                "Ja",
+                "Ohne sie gibt es kein Angebot"
+              ],
+              [
+                "Bestätigung und Foto",
+                "Ja",
+                "Nimmt die größte Sorge"
+              ],
+              [
+                "Zahlung per Link",
+                "Ja",
+                "Fertiger Dienst, wenig Arbeit"
+              ],
+              [
+                "Bewertungen",
+                "Später",
+                "Brauchen Dutzende Aufträge"
+              ],
+              [
+                "Chat",
+                "Später",
+                "Es gibt Telefone"
+              ],
+              [
+                "Karte",
+                "Später",
+                "In einem Viertel unnötig"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Bist du bereit für das Gespräch mit einem Entwickler?",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Vor dem ersten Anruf",
+              "widget": "checklist",
+              "items": [
+                "Ich kann das Problem ohne das Wort „App“ beschreiben",
+                "Ich habe mit mindestens fünf Menschen gesprochen",
+                "Jemand hat bezahlt oder es fest zugesagt",
+                "Ich kenne die eine Haupthandlung",
+                "Es gibt eine Liste mit Dingen, die warten können",
+                "Ich weiß, wie viel ich für den Test der Idee ausgeben kann"
+              ],
+              "results": [
+                [
+                  0,
+                  "Beginne mit Gesprächen. Sie sind kostenlos und verändern deine Idee am stärksten."
+                ],
+                [
+                  3,
+                  "Du kannst dich beraten lassen. Bitte um Hilfe dabei, die erste Version zu verkleinern."
+                ],
+                [
+                  5,
+                  "Du kannst Angebote einholen. Schick die Beschreibung und eine Liste, was nicht dazugehört."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Fragen an den Entwickler",
+        "blocks": [
+          {
+            "list": [
+              "Was würdest du aus der ersten Version streichen?",
+              "Welche fertigen Dienste ersparen uns die eigene Entwicklung?",
+              "Wann kann ich zum ersten Mal selbst etwas anklicken?",
+              "Auf wen laufen die Konten, und wem gehört der Code?",
+              "Was kostet die Betreuung pro Monat nach dem Start?"
+            ]
+          },
+          {
+            "text": "Die erste Frage ist die nützlichste. Schlägt jemand nur Ergänzungen vor und streicht nie etwas, hol dir eine zweite Meinung."
+          }
+        ]
+      },
+      {
+        "heading": "Klaut jemand deine Idee?",
+        "blocks": [
+          {
+            "text": "Die Sorge ist verständlich, aber die Idee selbst ist selten einzigartig. Wert entsteht, wenn du deine Kunden kennst und dranbleibst. Wirklich geheime Details besprichst du nach einer Vertraulichkeitsvereinbarung. Für das erste Gespräch reichen das Problem und die Nutzer."
+          },
+          {
+            "text": "Wichtiger ist eine andere Absprache: Wem gehören Code, Design und Name? Das sollte vor der ersten Zahlung schriftlich feststehen."
+          }
+        ]
+      },
+      {
+        "heading": "Wie viel Geld du zurücklegen solltest",
+        "blocks": [
+          {
+            "text": "Teile das Budget in drei Teile: die erste Version, Korrekturen nach dem Kontakt mit echten Nutzern und die Betreuung. Gibst du alles für den Start aus, fehlt es beim wertvollsten Teil, nämlich bei den Änderungen, sobald Menschen die App tatsächlich verwenden."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "app-development-cost",
+      "freelancer-or-studio"
+    ]
+  },
+  "developer-disappeared": {
+    "title": "Dein Webentwickler meldet sich nicht mehr. Was nun?",
+    "topic": "Projekt retten",
+    "description": "Ein Plan für die ersten Tage, wenn dein Entwickler nicht mehr antwortet. Wie du Domain und Zugänge zurückholst, was du sicherst und wie es weitergeht.",
+    "answer": "Lösche nichts und beginne mit der Domain: Auf wen läuft sie, und bis wann ist sie bezahlt? Sichere dann eine Kopie der Website und sammle die Zugänge. In vielen Fällen lässt sich das Projekt fortsetzen, ohne von vorn anzufangen.",
+    "prompt": "Schick uns die Adresse der Website und schreib, welche Zugänge du hast. Bitte keine Passwörter. Wir sagen dir, was sich retten lässt und womit du beginnst.",
+    "sections": [
+      {
+        "heading": "Prüfe zuerst, ob die Person wirklich verschwunden ist",
+        "blocks": [
+          {
+            "text": "Zwei Tage ohne Antwort können Krankheit oder Urlaub bedeuten. Schreib eine E-Mail, ruf an und hinterlasse eine kurze Nachricht mit konkreter Bitte und Frist. Ein ruhiger Ton hilft, denn vielleicht brauchst du diese Person noch für die Übergabe."
+          },
+          {
+            "diagram": {
+              "title": "Nachricht an den Entwickler",
+              "widget": "form",
+              "opening": "Hallo! Wir müssen die Arbeit an der Website fortsetzen. Bitte übergib uns Folgendes:",
+              "fields": [
+                [
+                  "Adresse der Website",
+                  "example.de"
+                ],
+                [
+                  "Benötigte Zugänge",
+                  "Domain, Hosting, Adminbereich, Code"
+                ],
+                [
+                  "Bis wann",
+                  "Bis Freitag, 14. März"
+                ],
+                [
+                  "Unfertige Arbeit",
+                  "Nachgewiesene Arbeit bezahlen wir"
+                ],
+                [
+                  "Ansprechperson",
+                  "Anna, Telefon und E-Mail"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Bewahre die Nachricht und jede Antwort auf. Falls es zum Streit kommt, brauchst du den Schriftverkehr."
+          }
+        ]
+      },
+      {
+        "heading": "Der Plan für die ersten Tage",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Die richtige Reihenfolge",
+              "steps": [
+                {
+                  "label": "Domain",
+                  "text": "Kläre Inhaber und Laufzeit."
+                },
+                {
+                  "label": "Kopie",
+                  "text": "Sichere alles, was du öffnen kannst."
+                },
+                {
+                  "label": "Zugänge",
+                  "text": "Sammle Logins auf einer Firmenadresse."
+                }
+              ],
+              "footer": "Erst danach die Website ändern"
+            }
+          },
+          {
+            "text": "Die Reihenfolge ist wichtig. Ohne Domain öffnet sich die Website nicht, auch wenn du den ganzen Code hast. Und eine neue Website unter anderer Adresse verliert deine bisherigen Besucher und E-Mails."
+          }
+        ]
+      },
+      {
+        "heading": "Was du schon hast",
+        "blocks": [
+          {
+            "text": "Hake die Zugänge an, die dein Unternehmen besitzt. Prüfe jeden, indem du dich jetzt einloggst, und verlass dich nicht auf dein Gedächtnis."
+          },
+          {
+            "diagram": {
+              "title": "Deine Zugänge",
+              "widget": "checklist",
+              "items": [
+                "Das Konto, über das die Domain gekauft wurde",
+                "Das Hosting-Konto",
+                "Login für den Adminbereich der Website",
+                "Code oder Dateien der Website",
+                "Sicherung der Datenbank",
+                "E-Mail auf der Firmendomain",
+                "Statistik und Search Console",
+                "Vertrag oder Rechnungen des Entwicklers"
+              ],
+              "results": [
+                [
+                  0,
+                  "Die Lage ist schwierig, aber nicht hoffnungslos. Beginne mit Domain, Rechnungen und alten E-Mails."
+                ],
+                [
+                  3,
+                  "Damit lässt sich arbeiten. Fachleute können dir sagen, was noch fehlt."
+                ],
+                [
+                  6,
+                  "Du bist in einer guten Lage. Ein neuer Entwickler kann wahrscheinlich hier weitermachen."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Wo du Spuren findest",
+        "blocks": [
+          {
+            "text": "Durchsuche deine E-Mails nach „Domain“, „Hosting“, „Rechnung“, „Passwort“ und dem Namen der Website. Sieh dir die Kartenabrechnung an: Eine monatliche Abbuchung verrät, bei welcher Firma die Website liegt. Frag auch im Steuerbüro, dort weiß man oft am meisten."
+          },
+          {
+            "text": "Hast du die Hosting-Firma gefunden, schreib ihr. Erklär die Lage und frag, welche Unterlagen sie für die Wiederherstellung des Zugangs braucht. Probiere keine fremden Passwörter aus, auch wenn du die Arbeit bezahlt hast."
+          }
+        ]
+      },
+      {
+        "heading": "Wenn die Domain auf den Entwickler läuft",
+        "blocks": [
+          {
+            "text": "Das ist der unangenehmste Fall. Fordere zuerst schriftlich die Übertragung der Domain. Sammle alles, was deine Verbindung zur Adresse zeigt: Vertrag, Rechnungen, Schriftverkehr, Visitenkarten."
+          },
+          {
+            "text": "Besser stehst du da, wenn eine .de-Domain auf deine Firma läuft und der Entwickler sie nur verwaltet. Der Inhaber kann sie zu einem anderen Anbieter umziehen. Der neue Anbieter erklärt dir den Ablauf und wie du den Code für den Umzug anforderst. Ist der Entwickler selbst als Inhaber eingetragen und weigert er sich, sprich mit einem Anwalt."
+          }
+        ]
+      },
+      {
+        "heading": "Sobald du wieder Zugang hast",
+        "blocks": [
+          {
+            "list": [
+              "Erstelle eine vollständige Kopie von Website und Datenbank.",
+              "Ändere die Passwörter und aktiviere die Anmeldung in zwei Schritten.",
+              "Entferne alte Benutzerkonten, aber kläre vorher, was davon abhängt.",
+              "Prüfe, über welche Karte Domain und Hosting bezahlt werden.",
+              "Schick eine Testanfrage."
+            ]
+          },
+          {
+            "text": "Ändere nicht alles an einem Abend. Ein altes Passwort kann in der Website gespeichert sein, und nach der Änderung verschickt das Formular keine E-Mails mehr. Geh einzeln vor und teste jedes Mal."
+          }
+        ]
+      },
+      {
+        "heading": "Weitermachen oder neu beginnen?",
+        "blocks": [
+          {
+            "text": "Bitte die neue Fachkraft zuerst um eine kurze bezahlte Prüfung. Sie sollte drei Fragen beantworten: Läuft das Projekt auf einem anderen Computer, was fehlt, und was kostet die Fertigstellung?"
+          },
+          {
+            "table": [
+              [
+                "Was gefunden wurde",
+                "Was meist sinnvoll ist"
+              ],
+              [
+                "Website läuft, Code ist da",
+                "Weitermachen"
+              ],
+              [
+                "Website läuft, kein Code, wenige Seiten",
+                "Mit denselben Adressen neu bauen"
+              ],
+              [
+                "Code ist da, läuft aber nicht",
+                "Mit festem Budget untersuchen"
+              ],
+              [
+                "Es gibt nur Entwürfe",
+                "Nutzen und mit der Entwicklung beginnen"
+              ]
+            ]
+          },
+          {
+            "text": "Hörst du „Das ist alles furchtbar und muss neu geschrieben werden“, lass dir Beispiele zeigen. Manchmal stimmt es. Manchmal arbeitet jemand einfach lieber mit eigenem Code."
+          }
+        ]
+      },
+      {
+        "heading": "So passiert es dir nicht noch einmal",
+        "blocks": [
+          {
+            "text": "Domain, Hosting und Statistik gehören auf die Firma und eine gemeinsame E-Mail-Adresse, nicht auf die private Adresse eines Mitarbeiters. Dienstleister bekommen einen eigenen Login, den du abschalten kannst. Lass dir alle drei Monate eine Kopie des Codes geben und prüfe, ob auch jemand anders sie öffnen kann."
+          },
+          {
+            "text": "Das dauert eine Stunde. Es ist deutlich günstiger, als die eine Person zu suchen, die das Passwort noch kennt."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "ai-project-handover",
+      "freelancer-or-studio"
+    ]
+  },
+  "ai-website-fix": {
+    "title": "Deine KI-Website hat Fehler. Wie geht es weiter?",
+    "topic": "KI-Website reparieren",
+    "description": "Eine einfache Anleitung, wenn du mit deiner KI-Website feststeckst. Was du selbst prüfst, wie du den Fehler beschreibst und wann du Hilfe holst.",
+    "answer": "Hör auf, im Chat weiter zu ändern, sichere die funktionierende Version und beschreib einen Fehler Schritt für Schritt. Geht es ums Aussehen, kannst du ihn selbst beheben. Geht es um Anfragen, Geld oder fremde Daten, lass zuerst Fachleute darauf schauen.",
+    "prompt": "Schick uns den Link und beschreib einen Fehler: was du angeklickt hast, was du erwartet hast und was passiert ist. Damit fangen wir an.",
+    "sections": [
+      {
+        "heading": "Warum es mit jeder Korrektur schlimmer wird",
+        "blocks": [
+          {
+            "text": "Die Geschichte kommt vielen bekannt vor. Du bittest die KI, einen Button zu reparieren. Das gelingt, aber das Menü verschwindet. Du holst das Menü zurück, und das Formular geht nicht mehr. Zwei Stunden später hast du eine neue Version, und niemand weiß, was sich geändert hat."
+          },
+          {
+            "text": "Die KI reagiert auf deine letzte Bitte und kann dabei benachbarte Teile beschädigen. Dass gestern alles lief, weiß sie nur, wenn du es ihr zeigst. Der erste Schritt klingt deshalb langweilig: anhalten."
+          },
+          {
+            "diagram": {
+              "title": "Bevor du etwas reparierst",
+              "steps": [
+                {
+                  "label": "Stopp",
+                  "text": "Verlange keine neuen Änderungen."
+                },
+                {
+                  "label": "Kopie",
+                  "text": "Sichere die Version, die lief."
+                },
+                {
+                  "label": "Notiz",
+                  "text": "Beschreib einen Fehler genau."
+                }
+              ],
+              "footer": "Immer nur ein Fehler auf einmal"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Selbst reparieren oder Hilfe holen?",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Was du mit deinem Fehler tun solltest",
+              "widget": "quiz",
+              "questions": [
+                {
+                  "question": "Was ist kaputt?",
+                  "options": [
+                    [
+                      "Text, Farbe oder Anordnung",
+                      0
+                    ],
+                    [
+                      "Formular, Login oder Bezahlung",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Was passiert, wenn du eine Woche wartest?",
+                  "options": [
+                    [
+                      "Es sieht unordentlich aus",
+                      0
+                    ],
+                    [
+                      "Wir verlieren Anfragen oder Geld",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Speichert die Website Kundendaten?",
+                  "options": [
+                    [
+                      "Nein",
+                      0
+                    ],
+                    [
+                      "Ja, oder ich weiß es nicht",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Wie oft hast du die Reparatur schon versucht?",
+                  "options": [
+                    [
+                      "Ein- oder zweimal",
+                      0
+                    ],
+                    [
+                      "Dreimal oder öfter",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Kannst du zu einer funktionierenden Version zurück?",
+                  "options": [
+                    [
+                      "Ja",
+                      0
+                    ],
+                    [
+                      "Nein",
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "results": [
+                [
+                  "Versuch es selbst",
+                  "Das Risiko ist gering. Lass nur eine Stelle ändern, prüfe das Ergebnis am Handy und sichere jede Version, die funktioniert."
+                ],
+                [
+                  "Hol dir Hilfe",
+                  "Weitere Versuche können teurer werden als eine Prüfung. Sichere den aktuellen Stand und gib eine Fehlerbeschreibung weiter."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Fünf Prüfungen ohne Programmierkenntnisse",
+        "blocks": [
+          {
+            "list": [
+              "Schick das Formular vom Handy ab und prüfe, ob die E-Mail ankommt und nicht im Spam landet.",
+              "Öffne die Website in einem privaten Fenster, in dem du nicht eingeloggt bist.",
+              "Tippe jeden Menüpunkt an.",
+              "Gib im Formular einen sehr langen Namen und eine falsche E-Mail-Adresse ein.",
+              "Lies alle Preise, Adressen und Versprechen laut vor. Die KI kann sie erfunden haben."
+            ]
+          },
+          {
+            "text": "Gibt es Kundenkonten, lege zwei Testkonten an. Melde dich im ersten an und prüfe, ob du Daten des zweiten siehst. Falls ja, nimm die Website bis zur Reparatur offline und hol dir noch am selben Tag Hilfe."
+          }
+        ]
+      },
+      {
+        "heading": "So beschreibst du einen Fehler, damit er schnell gefunden wird",
+        "blocks": [
+          {
+            "text": "Bei „Nichts funktioniert“ muss ein Entwickler raten, und du bezahlst das Raten. Eine gute Beschreibung dauert eine Minute."
+          },
+          {
+            "diagram": {
+              "title": "Fehlerbeschreibung",
+              "widget": "form",
+              "opening": "Auf der Website gibt es einen Fehler. So lässt er sich wiederholen:",
+              "fields": [
+                [
+                  "Seite",
+                  "example.de/kontakt"
+                ],
+                [
+                  "Gerät",
+                  "iPhone, Safari"
+                ],
+                [
+                  "Was ich getan habe",
+                  "Formular ausgefüllt und „Senden“ getippt"
+                ],
+                [
+                  "Was ich erwartet habe",
+                  "Eine E-Mail an die Firmenadresse"
+                ],
+                [
+                  "Was passiert ist",
+                  "„Danke“ erschien, aber keine E-Mail kam"
+                ],
+                [
+                  "Wann es mir auffiel",
+                  "Gestern, nach der Änderung am Menü"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Füge einen Screenshot hinzu. Mach persönliche Daten von Kunden darauf unkenntlich."
+          }
+        ]
+      },
+      {
+        "heading": "Was Hilfe kosten kann",
+        "blocks": [
+          {
+            "text": "Beginne mit einer kurzen Prüfung und einer festen Obergrenze. In unserem Rechenbeispiel kosten sechs Stunden zu je 100 € zusammen 600 €. Danach solltest du eine verständliche Liste haben: was kaputt ist, was gefährlich ist, was bleiben kann und was die Reparatur kostet."
+          },
+          {
+            "table": [
+              [
+                "Befund",
+                "Wie dringend"
+              ],
+              [
+                "Fremde können Kundendaten sehen",
+                "Heute"
+              ],
+              [
+                "Anfragen kommen nicht an",
+                "Heute oder morgen"
+              ],
+              [
+                "Zahlung klappt, Bestellung fehlt",
+                "Heute"
+              ],
+              [
+                "Menü ist am Handy umständlich",
+                "Diese Woche"
+              ],
+              [
+                "Ungleiche Abstände und Farben",
+                "Wenn Zeit ist"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Musst du alles neu machen?",
+        "blocks": [
+          {
+            "text": "Meistens nicht. Texte, Aufbau, Bilder und deine Erfahrung sind schon nützlich, denn du weißt, was du willst. Eine Reparatur lohnt sich, wenn es wenige und klar erkennbare Fehler gibt. Ein Neuanfang ist sinnvoll, wenn jede Änderung etwas anderes zerstört und die Website klein und einfach ist."
+          },
+          {
+            "text": "Lass zuerst einen Fehler beheben. Die dafür nötige Zeit sagt mehr über den Rest der Website aus als ein langer Bericht."
+          }
+        ]
+      },
+      {
+        "heading": "Kannst du weiter KI benutzen?",
+        "blocks": [
+          {
+            "text": "Ja, mit ein paar Regeln. Ändere eine Sache nach der anderen, sichere jede funktionierende Version und teste nach jeder Änderung das Formular. Texte und Bilder kannst du unbesorgt bearbeiten. Login, Bezahlung und Kundendaten überlässt du jemandem, der das Ergebnis prüfen kann."
+          },
+          {
+            "text": "Wenn du tiefer einsteigen möchtest, findest du bei uns ausführliche Beiträge zu Ursachen, Kosten und der Wahl zwischen Reparatur und Neubau."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "vibe-coding-repair-cost",
+      "refactor-or-rebuild",
+      "ai-app-production-failures"
+    ]
+  },
+  "before-advertising": {
+    "title": "Was solltest du auf deiner Website prüfen, bevor du wirbst?",
+    "topic": "Bereit für Werbung",
+    "description": "Der Website-Check vor Google Ads in einfachen Worten. Was eine Anfrage kosten kann, was du zuerst reparierst und wie du kein Budget verschwendest.",
+    "answer": "Prüfe drei Dinge: Besucher sehen, was die Anzeige versprochen hat, sie erreichen dich vom Handy aus, und du erfährst, woher sie kamen. Solange eines davon nicht klappt, bezahlt deine Werbung Besuche und keine Kunden.",
+    "prompt": "Schick uns die Seite, auf die deine Anzeige führt, und dein geplantes Monatsbudget. Wir prüfen sie, bevor du den ersten Klick bezahlst.",
+    "sections": [
+      {
+        "heading": "Werbung repariert nichts",
+        "blocks": [
+          {
+            "text": "Werbung bringt Menschen zur Tür. Ist sie verschlossen, bezahlst du für die Schlange davor. Ein kaputtes Formular, ein versteckter Preis oder eine langsame Seite verschwinden durch Anzeigen nicht. Es sehen sie nur mehr Leute."
+          },
+          {
+            "text": "Prüfe also zuerst und gib danach Geld aus. Ein Tag genügt meistens."
+          }
+        ]
+      },
+      {
+        "heading": "Was eine Anfrage kostet",
+        "blocks": [
+          {
+            "text": "Bewege die Regler. Budget geteilt durch Klickpreis ergibt die Besucher. Ein Teil davon schickt eine Anfrage. Die letzte Zeile zeigt, was dich jede davon kostet."
+          },
+          {
+            "diagram": {
+              "title": "Budget und Anfragen",
+              "widget": "sliders",
+              "kind": "ads",
+              "note": "Rechenbeispiel. Den echten Klickpreis und Anteil der Anfragen zeigt nur deine eigene Kampagne.",
+              "sliders": [
+                [
+                  "Budget pro Monat",
+                  100,
+                  5000,
+                  100,
+                  600,
+                  "€"
+                ],
+                [
+                  "Preis pro Klick",
+                  0.5,
+                  10,
+                  0.5,
+                  1.5,
+                  "€"
+                ],
+                [
+                  "Anfragen je 100 Besucher",
+                  1,
+                  15,
+                  1,
+                  2,
+                  "n"
+                ]
+              ],
+              "labels": [
+                "Besucher",
+                "Anfragen",
+                "Kosten pro Anfrage"
+              ]
+            }
+          },
+          {
+            "text": "Mit den Startwerten bringen 600 € 400 Besucher und 8 Anfragen zu je 75 €. Melden sich drei von hundert statt zwei, sind es 12 Anfragen zu je 50 €. Das Budget ist gleich, nur die Website hat sich geändert."
+          },
+          {
+            "text": "Vergleiche das mit deinem Verdienst. Bringt ein Auftrag 40 € Gewinn, lohnt sich eine Anfrage für 75 € nicht. Bringt er 900 €, kannst du weitermachen, selbst wenn nur jeder Vierte kauft."
+          }
+        ]
+      },
+      {
+        "heading": "Wohin die Anzeige führen sollte",
+        "blocks": [
+          {
+            "text": "Fast nie auf die Startseite. Jemand hat „Waschmaschine reparieren heute“ gesucht und deine Anzeige angeklickt. Zu sehen sein sollten Waschmaschinenreparaturen, dein Einsatzgebiet, der Preis für die Anfahrt und eine Telefonnummer. Steht dort „Herzlich willkommen“, geht die Person zurück, und der Klick ist schon bezahlt."
+          },
+          {
+            "table": [
+              [
+                "In der Anzeige",
+                "Das gehört auf die Seite"
+              ],
+              [
+                "„Reparatur heute“",
+                "Bis wann du Aufträge für heute annimmst"
+              ],
+              [
+                "„Ab 60 €“",
+                "Was in den 60 € enthalten ist"
+              ],
+              [
+                "„In Leipzig“",
+                "Die Stadtteile, in die du fährst"
+              ],
+              [
+                "„Kostenlose Einschätzung“",
+                "Wie man sie bekommt und wie lange es dauert"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Check vor dem Start",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Kannst du die Werbung einschalten?",
+              "widget": "checklist",
+              "items": [
+                "Die Seite handelt vom selben Thema wie die Anzeige",
+                "Der Preis oder Ab-Preis ist sofort zu sehen",
+                "Ein Fingertipp genügt zum Anrufen",
+                "Das Formular wurde am Handy getestet und die E-Mail kam an",
+                "Es steht fest, wer Anfragen beantwortet und wie schnell",
+                "Die Seite öffnet sich im Mobilfunknetz schnell",
+                "Anfragen aus der Werbung sind von anderen zu unterscheiden",
+                "Einwilligungsbanner und Statistik sind eingerichtet",
+                "Ein Tageslimit für die Ausgaben ist gesetzt"
+              ],
+              "results": [
+                [
+                  0,
+                  "Schalte noch nichts ein. Beginne mit Formular, Telefonnummer und Preis auf der Seite."
+                ],
+                [
+                  5,
+                  "Fast geschafft. Erledige die offenen Punkte, vor allem die Erfassung der Anfragen."
+                ],
+                [
+                  9,
+                  "Du kannst mit einem kleinen Budget starten."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Wer die Anfrage beantwortet",
+        "blocks": [
+          {
+            "text": "Jemand schickt dir um 11 Uhr eine Anfrage und schreibt gleichzeitig zwei anderen Firmen. Antwortest du erst am Abend, ist das Gespräch wahrscheinlich gelaufen. Leg vorher fest, wer antwortet, zu welchen Zeiten und mit welchem ersten Satz."
+          },
+          {
+            "text": "Zeig keine Anzeigen für Anrufe, wenn niemand ans Telefon geht. Die Uhrzeiten kannst du in den Einstellungen wählen. Einfacher lässt sich kaum Geld sparen."
+          }
+        ]
+      },
+      {
+        "heading": "Woran du erkennst, dass Werbung funktioniert",
+        "blocks": [
+          {
+            "text": "Für den Anfang reichen drei Zahlen pro Woche: Ausgaben, Anfragen und gewonnene Kunden. Die ersten beiden zeigt das Werbekonto, wenn die Erfassung eingerichtet ist. Die dritte kennst nur du. Führ eine Tabelle und trag jede Anfrage ein."
+          },
+          {
+            "text": "Ohne die dritte Zahl täuschst du dich leicht. Eine Anzeige bringt zwanzig Anfragen von Leuten, die kostenlosen Rat suchen. Eine andere bringt vier, und drei davon bezahlen."
+          }
+        ]
+      },
+      {
+        "heading": "Beginne mit einem kleinen Test",
+        "blocks": [
+          {
+            "text": "Wähle eine Leistung, ein Gebiet und eine Anzeige. Bestimme einen Betrag, den du zum Lernen ausgeben kannst, und setz ein Tageslimit. Ändere nicht jeden Tag alles, denn eine Handvoll Klicks beweist nichts."
+          },
+          {
+            "list": [
+              "Sieh dir einmal pro Woche an, bei welchen Suchen deine Anzeige erschien.",
+              "Schließ unpassende aus: „selber machen“, „Jobs“, „kostenlos“.",
+              "Ändere nur eine Sache auf einmal, entweder Anzeige oder Seite.",
+              "Notiere das Datum jeder Änderung."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Wann du mit Werbung warten solltest",
+        "blocks": [
+          {
+            "text": "Bist du ohnehin einen Monat ausgebucht, enttäuschst du neue Anfragen nur. Steht dein Angebot noch nicht fest, sprich zuerst mit ein paar Kunden. Und wenn niemand antworten kann, such dir jemanden dafür, bevor du Klicks kaufst."
+          },
+          {
+            "text": "Das Werbekonto sollte auf deine Firma laufen, Fachleute bekommen einen Zugang. So bleiben Verlauf und Einstellungen bei dir, auch wenn du den Dienstleister wechselst."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "traffic-without-enquiries",
+      "website-or-instagram"
+    ]
   }
 }

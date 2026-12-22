@@ -16,6 +16,18 @@ const shapes = [
   (x,y,z) => Math.abs(x)<=3 && z<=y,
   (x,y,z) => Math.abs(x)<2 && (Math.abs(Math.hypot(y+1,z-1)-3)<.7 || (y>=1 && z===-y)),
   (x,y,z) => Math.abs(y)<=1 && (Math.abs(z)<=1 || (x>=0 && Math.abs(z)<=4-x)),
+  (x,y,z) => Math.abs(Math.hypot(y,z)-3.6)<.6 && Math.abs(x)<2 || x===1 && (y===0 && z>=0 && z<3 || z===0 && y>=0 && y<3),
+  (x,y,z) => Math.abs(x)<=3 && Math.abs(y)<=3 && z%2===0 && z<=2,
+  (x,y,z) => Math.abs(x)<2 && (y<=-2 && z<=0 || y>=1 && z<=3),
+  (x,y,z) => Math.abs(x)<=1 && Math.max(Math.abs(y),Math.abs(z))<=3 && (Math.max(Math.abs(y),Math.abs(z))===3 || Math.abs(Math.hypot(y,z)-1.4)<.5),
+  (x,y,z) => z===-4 || Math.abs(x)+Math.abs(y) <= 2-z && z>=-1 || Math.abs(x)<=1 && Math.abs(y)<=1,
+  (x,y,z) => Math.max(Math.abs(x),Math.abs(y))<=3 && (z<=-1 || (z<=2 && x+y>=1)),
+  (x,y,z) => Math.abs(x)<=1 && (Math.abs(z)<=1 && y<=1 || y>=1 && Math.abs(z)<=5-y),
+  (x,y,z) => Math.abs(x)<=1 && Math.abs(y)<=2 && (Math.abs(y)===2 || Math.abs(z)===4 || z===-2),
+  (x,y,z) => z>=0 ? x*x+y*y+(z-1)*(z-1)<=9 : Math.abs(x)<=1 && Math.abs(y)<=1,
+  (x,y,z) => Math.max(Math.abs(x),Math.abs(y))===3 && (z<=0 || (x+y)%2===0 && z<=3-Math.abs(x-y)/2),
+  (x,y,z) => Math.abs(x)<2 && (Math.abs(y-z)<=1 || Math.abs(y+z)<=1),
+  (x,y,z) => Math.abs(x)<=Math.max(0,y) && Math.abs(z)<=Math.max(0,y) || Math.abs(x)<=1 && Math.abs(z)<=1 && y<0,
 ];
 for (const [i,name] of names.entries()) {
   const bg = ['#e8442a','#191b20','#d8d8cf'][i%3];

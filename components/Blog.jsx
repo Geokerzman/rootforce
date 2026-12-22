@@ -1,17 +1,18 @@
 import ArticleBudget from './ArticleBudget';
+import ArticleTool from './ArticleTool';
 import Brief, { BriefTrigger } from './Brief';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
 import ArrowUpRight from './ArrowUpRight';
 import StructuredData from './StructuredData';
-import { blogPath, posts, journal, published } from '@/lib/blog';
+import { blogPath, posts, journal } from '@/lib/blog';
 import { messages, localePath } from '@/lib/i18n';
 import { servicePath } from '@/lib/services';
 import { blogStructuredData } from '@/lib/structured-data';
 import './Blog.css';
 
-function Plate({ post }) {
-  return <img className="plate" width="1200" height="630" src={post.image} alt="" loading={post.number === '01' ? 'eager' : 'lazy'} />;
+function Plate({ post, eager }) {
+  return <img className="plate" width="1200" height="630" src={post.image} alt="" loading={eager ? 'eager' : 'lazy'} />;
 }
 
 function Index({ locale, entries, ui }) {
@@ -20,9 +21,9 @@ function Index({ locale, entries, ui }) {
       <h1>{ui.title}<sup className="mono">[ {entries.length} ]</sup></h1>
       <p>{ui.intro}</p>
     </div>
-    <div className="journal-grid">{entries.map(item =>
+    <div className="journal-grid">{entries.map((item, i) =>
       <a className="journal-card" key={item.slug} href={blogPath(locale, item.slug)}>
-        <Plate post={item} />
+        <Plate post={item} eager={i === 0} />
         <div>
           <span className="mono">{item.number} / {item.topic} <ArrowUpRight /></span>
           <h2>{item.title}</h2>
@@ -34,10 +35,10 @@ function Index({ locale, entries, ui }) {
 }
 
 function ArticleFigure({ diagram, locale, number }) {
-  const { title, steps, footer, calculator, labels } = diagram;
+  const { title, steps, footer, calculator, labels, widget } = diagram;
   return <figure className="article-figure">
-    <figcaption className="mono"><span>Fig. {number} — {title}</span><span aria-hidden="true">{calculator ? '[ € ]' : '01 → 02 → 03'}</span></figcaption>
-    {calculator
+    <figcaption className="mono"><span>Fig. {number} — {title}</span><span aria-hidden="true">{widget ? '[ + ]' : calculator ? '[ € ]' : '01 → 02 → 03'}</span></figcaption>
+    {widget ? <ArticleTool tool={diagram} locale={locale} /> : calculator
       ? <ArticleBudget locale={locale} calculator={calculator} labels={labels} />
       : <div className="article-flow">
         <div className="flow-steps">
@@ -65,17 +66,26 @@ function Comparison({ rows, heading }) {
   </table>;
 }
 
-function Article({ locale, post, ui, next }) {
+// Newer articles store their content as ordered blocks.
+function Block({ block: { text, list, table, diagram }, locale, heading, number }) {
+  if (text) return <p>{text}</p>;
+  if (list) return <ul>{list.map(item => <li key={item}>{item}</li>)}</ul>;
+  if (table) return <Comparison rows={table} heading={heading} />;
+  return <ArticleFigure diagram={diagram} locale={locale} number={number} />;
+}
+
+function Article({ locale, post, ui, next, links }) {
   const service = messages[locale].studio.services.find(item => item.slug === post.service);
   const toc = post.sections.map(({ heading }, i) => <a key={heading} href={'#s'+i}>{heading}</a>);
+  const figures = post.sections.flatMap(({ blocks = [] }) => blocks.filter(block => block.diagram));
   return <article>
     <header className="journal-intro">
       <div>
         <span className="mono">[ {post.number} ] / {post.topic}</span>
         <h1>{post.title}</h1>
-        <div className="mono">rootforce · <time dateTime={published}>{new Date(published).toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC' })}</time></div>
+        <div className="mono">rootforce · <time dateTime={post.date}>{new Date(post.date).toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC' })}</time></div>
       </div>
-      <Plate post={post} />
+      <Plate post={post} eager />
     </header>
     <div className="journal-layout">
       <nav className="journal-toc">
@@ -85,17 +95,22 @@ function Article({ locale, post, ui, next }) {
       <div className="journal-copy">
         <p className="journal-lead">{post.answer}</p>
         <details className="journal-mobile-toc"><summary className="mono">{ui.contents}</summary>{toc}</details>
-        {post.sections.map(({ heading, paragraphs, list, table, diagram }, i) =>
+        {post.sections.map(({ heading, blocks, paragraphs = [], list, table, diagram }, i) =>
           <section key={heading} id={'s'+i}>
             <h2>{heading}</h2>
+            {blocks?.map((block, n) => <Block key={n} {...{ block, locale, heading }} number={`${post.number}.${figures.indexOf(block) + 1}`} />)}
             {paragraphs.map(text => <p key={text}>{text}</p>)}
             {table && <Comparison rows={table} heading={heading} />}
-            {list?.length > 0 && <ol start={1 + post.sections.slice(0,i).reduce((n,s) => n+s.list.length,0)}>
+            {list?.length > 0 && <ol start={1 + post.sections.slice(0,i).reduce((n,s) => n+(s.list?.length ?? 0),0)}>
               {list.map(text => <li key={text}>{text}</li>)}
             </ol>}
             {diagram && <ArticleFigure diagram={diagram} locale={locale} number={post.number} />}
           </section>
         )}
+        {links.length > 0 && <section className="journal-links">
+          <h2>{ui.more}</h2>
+          {links.map(item => <a key={item.slug} href={blogPath(locale, item.slug)}>{item.title} <ArrowUpRight /></a>)}
+        </section>}
         <section className="journal-offer">
           <h2>{post.topic}</h2>
           <p>{post.prompt}</p>
@@ -115,11 +130,12 @@ export default function Blog({ locale, slug }) {
   const ui = journal[locale];
   const index = blogPath(locale);
   return <Brief locale={locale} labels={t.brief} topic={post?.topic}>
-    <StructuredData data={blogStructuredData(locale, index, entries, post && { ...post, date: published })} />
+    <StructuredData data={blogStructuredData(locale, index, entries, post)} />
     <SiteHeader locale={locale} page={slug ? 'blog/'+slug : 'blog'} contactAction={<BriefTrigger className="nav-cta">{t.nav.contact} <ArrowUpRight /></BriefTrigger>} />
     <main className="journal">
       <a className="journal-back mono" href={slug ? index : localePath(locale)}>← {slug ? ui.all : t.nav.home}</a>
-      {post ? <Article {...{ locale, post, ui }} next={entries.find(item => item.slug === post.next)} /> : <Index {...{ locale, entries, ui }} />}
+      {post ? <Article {...{ locale, post, ui }} next={entries.find(item => item.slug === post.next)}
+        links={(post.links ?? []).map(link => entries.find(item => item.slug === link))} /> : <Index {...{ locale, entries, ui }} />}
     </main>
     <SiteFooter locale={locale} document="blog" />
   </Brief>;

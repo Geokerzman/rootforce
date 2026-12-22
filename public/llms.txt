@@ -46,6 +46,18 @@ rootforce is an independent digital studio. Collaboration is available in Englis
 - [Business website costs in Germany](https://rootforce.dev/blog/website-cost-germany/) compares two illustrative budgets.
 - [AI app repair costs](https://rootforce.dev/blog/vibe-coding-repair-cost/) separates diagnosis from implementation.
 - [SaaS security checklist](https://rootforce.dev/blog/saas-security-checklist/) includes 15 checks before launch.
+- [Website timeline](https://rootforce.dev/blog/website-timeline/) explains what delays a launch and includes a calculator.
+- [Preparing for a website](https://rootforce.dev/blog/website-preparation/) includes a brief builder for business owners.
+- [Freelancer or studio](https://rootforce.dev/blog/freelancer-or-studio/) compares contractors and explains staged payments.
+- [Website or Instagram](https://rootforce.dev/blog/website-or-instagram/) helps small businesses decide whether they need a website.
+- [DIY website or hire](https://rootforce.dev/blog/diy-website-or-hire/) compares first-year costs, including the owner's time.
+- [When to redesign](https://rootforce.dev/blog/when-to-redesign/) lists eight signs of an outdated website.
+- [Redesign without losing Google traffic](https://rootforce.dev/blog/redesign-without-losing-google/) covers redirects and launch-day checks.
+- [App development cost](https://rootforce.dev/blog/app-development-cost/) breaks down an illustrative first version and first-year budget.
+- [First steps with an app idea](https://rootforce.dev/blog/app-idea-first-steps/) covers interviews, manual tests and scope.
+- [Developer disappeared](https://rootforce.dev/blog/developer-disappeared/) explains how to recover a domain, access and code.
+- [Fixing an AI-built website](https://rootforce.dev/blog/ai-website-fix/) helps owners describe errors and judge urgency.
+- [Before advertising](https://rootforce.dev/blog/before-advertising/) checks a landing page and estimates the cost per enquiry.
 
 ## Optional
 

@@ -1130,5 +1130,2290 @@
         "list": []
       }
     ]
+  },
+  "website-timeline": {
+    "title": "How long does it take to build a website?",
+    "topic": "Launch timeline",
+    "description": "Why a five-page website takes a month, what usually delays the launch and how to work out your own date. With a calculator and a café example.",
+    "answer": "Plan about four weeks for a small five-page website when the texts are ready. If you still need texts or online booking, or if three people have to approve everything, allow six to nine.",
+    "prompt": "Tell us when you need the website and what you already have: texts, photos, a logo. We will say whether the date is realistic and what could go live first.",
+    "sections": [
+      {
+        "heading": "Where the four weeks go",
+        "blocks": [
+          {
+            "text": "Take a café with five pages: home, menu, about, booking by phone and contact. The work itself is about 32 hours, which sounds like a single working week. But between the stages the studio waits for your answers, and you are busy running a café."
+          },
+          {
+            "text": "That is why working hours and calendar time rarely match. Ask for both numbers: how many hours the job takes, and on which date the website opens."
+          },
+          {
+            "table": [
+              [
+                "Week",
+                "What the studio does",
+                "What it needs from you"
+              ],
+              [
+                "One",
+                "Plans the structure and pages",
+                "Texts, photos, answers to questions"
+              ],
+              [
+                "Two",
+                "Creates the design",
+                "One list of comments"
+              ],
+              [
+                "Three",
+                "Builds the working website",
+                "Access to the domain and email"
+              ],
+              [
+                "Four",
+                "Tests and launches",
+                "A check on your phone and a go-ahead"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Work out your own timeline",
+        "blocks": [
+          {
+            "text": "Tick everything that applies to your project. The weeks are illustrative. Use them for a first conversation with a studio, not as a promise."
+          },
+          {
+            "diagram": {
+              "title": "Time to launch",
+              "widget": "estimate",
+              "unit": "weeks",
+              "base": 4,
+              "baseLabel": "Up to five pages, texts and photos ready",
+              "note": "An example for a small website. Some tasks can overlap, which shortens the total.",
+              "options": [
+                [
+                  "The texts are not written yet",
+                  2
+                ],
+                [
+                  "We need a photo shoot",
+                  1
+                ],
+                [
+                  "Online booking or payment",
+                  2
+                ],
+                [
+                  "A second language",
+                  1
+                ],
+                [
+                  "Moving pages from an old website",
+                  1
+                ],
+                [
+                  "Three or more people approve the work",
+                  1
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "What delays a launch more often than programming",
+        "blocks": [
+          {
+            "text": "Texts come first. The owner promises the service descriptions by Friday, and on Friday there is a delivery, a sick colleague and a till that does not balance. Three weeks later the design is finished and the \"About us\" section still holds placeholder text."
+          },
+          {
+            "text": "Approvals come second. One partner wants it lighter, another darker, and the third sees the design for the first time in the final week. Choose one person to collect opinions and send the studio a single list."
+          },
+          {
+            "text": "The third reason sounds dull: nobody remembers the password for the domain. Look for it on day one. If the domain is registered to a former contractor, getting it back can take longer than building the pages."
+          }
+        ]
+      },
+      {
+        "heading": "Count back from opening day",
+        "blocks": [
+          {
+            "text": "The café opens on 1 June. The texts are not ready, so add two weeks. It also wants a simple booking form instead of phone calls, and we will allow one more week for that. The total is seven weeks. Counting back takes you to 13 April, the last possible start date with no margin at all."
+          },
+          {
+            "text": "Now add a week for surprises. That means looking for someone in March, not in May. Tie the menus and the shop sign to the same plan, because the web address printed on them has to be final."
+          }
+        ]
+      },
+      {
+        "heading": "If you need a website in two weeks",
+        "blocks": [
+          {
+            "text": "Cut the scope, not the testing. Two weeks is enough for one good page: what you do, where you are, what it costs and how to get in touch. Other pages can follow later without changing the web address."
+          },
+          {
+            "list": [
+              "Keep one language and one main service.",
+              "Use five photos of your own, taken by a window in daylight.",
+              "State your prices, or at least a \"from\" price.",
+              "Pick two days when you can answer the studio within an hour."
+            ]
+          },
+          {
+            "text": "Do not save time on the last day. Send an enquiry from your phone, call the number on the website and open the map. A wrong digit in the phone number costs more than a missing \"About us\" page."
+          }
+        ]
+      },
+      {
+        "heading": "Fast is not always bad, slow is not always good",
+        "blocks": [
+          {
+            "text": "\"A website in three days\" can be an honest offer if it means placing your texts in a ready-made template. Ask what is included. Can the layout be changed later? Who owns the website? Who repairs the form if it stops working?"
+          },
+          {
+            "text": "Four months for five pages needs an explanation too. The studio may be fully booked and only able to start in two. Ask for the start date and the date of the first design. Without those, the overall deadline means very little."
+          }
+        ]
+      },
+      {
+        "heading": "Questions to ask before you sign",
+        "blocks": [
+          {
+            "list": [
+              "On what date does the work start, and when will I see the first design?",
+              "How many rounds of changes are included?",
+              "What happens to the deadline if my texts are a week late?",
+              "Who checks the website before launch, and against which list?",
+              "What can go live earlier if not everything is ready?"
+            ]
+          },
+          {
+            "text": "A good answer to the last question shows that the contractor is thinking about your opening day as well as their own schedule."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "website-preparation",
+      "website-cost-germany"
+    ]
+  },
+  "website-preparation": {
+    "title": "What should you prepare before ordering a website?",
+    "topic": "Website preparation",
+    "description": "A simple list for business owners. What you need before the first call with a studio, what can wait, and a form that writes the email for you.",
+    "answer": "Five things are enough for a first conversation: what you do, who your customer is, what they should do on the website, when it has to be live and roughly what you can spend. The logo, texts and photos can be prepared along the way.",
+    "prompt": "Send us the completed form from this article. Even if half the answers are \"I don't know\", it is enough for a first conversation.",
+    "sections": [
+      {
+        "heading": "Start with one customer action",
+        "blocks": [
+          {
+            "text": "Picture someone opening your website on the bus. What should they manage to do within a minute? Call, book, check a price, find the address? Choose one main action. It decides what appears first and which button stands out most."
+          },
+          {
+            "text": "A bicycle repairer might say: \"People see the price of a repair, notice that we are open until seven and come in without calling.\" A studio can suggest a structure from that sentence alone. \"We need a modern, beautiful website\" tells it almost nothing."
+          }
+        ]
+      },
+      {
+        "heading": "Write the email in five minutes",
+        "blocks": [
+          {
+            "text": "Fill in the fields and the text appears below. Copy it and send it to several contractors. They all receive the same information, so you can compare their prices. What you type stays in your browser."
+          },
+          {
+            "diagram": {
+              "title": "Email to a studio",
+              "widget": "form",
+              "opening": "Hello! We need a website. Here is a short summary of the project:",
+              "fields": [
+                [
+                  "What the company does",
+                  "Bicycle repairs in Leipzig"
+                ],
+                [
+                  "Who our customers are",
+                  "People who cycle to work"
+                ],
+                [
+                  "What visitors should do",
+                  "Check the price and come in or book"
+                ],
+                [
+                  "What we already have",
+                  "A logo, 20 photos, an old website"
+                ],
+                [
+                  "When we need it",
+                  "By early April"
+                ],
+                [
+                  "Budget",
+                  "Up to €4,000"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "What you really need, and what can wait",
+        "blocks": [
+          {
+            "table": [
+              [
+                "Material",
+                "When it is needed",
+                "If you don't have it"
+              ],
+              [
+                "Services and prices",
+                "Before the quote",
+                "Give a range or a \"from\" price"
+              ],
+              [
+                "Access to the domain",
+                "Before work starts",
+                "Find out who it is registered to"
+              ],
+              [
+                "Photos",
+                "For the design stage",
+                "Take ten test shots with your phone"
+              ],
+              [
+                "Texts",
+                "For the design stage",
+                "Record your answers to customer questions"
+              ],
+              [
+                "Logo",
+                "For the design stage",
+                "Start with the name in a good typeface"
+              ],
+              [
+                "Details for the legal pages",
+                "Before launch",
+                "Ask your accountant or lawyer"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to write texts if you can't write",
+        "blocks": [
+          {
+            "text": "Don't write. Think of five questions customers ask on the phone every week and record yourself answering them. Turn the recording into text and remove the repetitions. The result will sound more alive than \"we are a team of professionals with an individual approach\"."
+          },
+          {
+            "text": "Show it to someone outside your trade. Ask them to explain what you do and what it costs. Wherever they hesitate, add a plain explanation."
+          }
+        ]
+      },
+      {
+        "heading": "Which photos are useful",
+        "blocks": [
+          {
+            "text": "Customers want to see three things: the place, the people and the result. For a workshop, that means the entrance from the street, a mechanic at work and a repaired bicycle. Shoot in daylight, horizontally, with some space around the edges. Skip stock photos of smiling people in suits, because they say nothing about you."
+          },
+          {
+            "text": "If a customer or employee can be recognised in a picture, ask for permission to publish it and keep that permission in writing."
+          }
+        ]
+      },
+      {
+        "heading": "Show examples, and explain them",
+        "blocks": [
+          {
+            "text": "Find three websites you like and one that annoys you. Add a sentence to each saying why. \"I can see the price straight away\" helps more than \"great design\". The examples do not have to come from your industry."
+          }
+        ]
+      },
+      {
+        "heading": "Check whether you are ready",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Ready to order",
+              "widget": "checklist",
+              "items": [
+                "I can say what we do in one sentence",
+                "I know the main action for a visitor",
+                "I have a list of services with at least rough prices",
+                "I know who the domain is registered to, or that we don't have one yet",
+                "There is a date when we need the website",
+                "One person has been chosen to approve the work",
+                "We have set an upper limit for the budget"
+              ],
+              "results": [
+                [
+                  0,
+                  "Start with the first two points. One evening is enough for them."
+                ],
+                [
+                  3,
+                  "This is enough for a first conversation. A studio can help you with the rest."
+                ],
+                [
+                  6,
+                  "You are ready. Send the email and ask for a date and a price."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Why it helps to mention your budget",
+        "blocks": [
+          {
+            "text": "Many people worry that the studio will simply use up whatever figure they name. Without any figure, though, you could be offered anything from a single page to a portal with customer accounts. State your upper limit and ask for two options: what you get for that amount, and what you get for two thirds of it. You will see straight away which features cost you the difference."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "website-timeline",
+      "freelancer-or-studio"
+    ]
+  },
+  "freelancer-or-studio": {
+    "title": "Should you hire a freelancer or a studio for your website?",
+    "topic": "Choosing a contractor",
+    "description": "How freelancers, studios and agencies differ, which one suits your project and how to check them before you pay. Includes a short quiz.",
+    "answer": "One experienced freelancer is enough for a small, clear task. If you need design, development and support together, a studio is easier to work with. More important than the label is who answers for the result and whose name is on your accounts.",
+    "prompt": "Describe the task and what matters most to you: price, time or support. We will tell you honestly if a freelancer is all you need.",
+    "sections": [
+      {
+        "heading": "What the difference looks like in practice",
+        "blocks": [
+          {
+            "text": "A freelancer does the work personally. You talk directly to the person building your website and pay no project manager. There is one weak point: if they fall ill or go away, the work stops."
+          },
+          {
+            "text": "A small studio brings several specialists together. Different people handle design, code and testing, and somebody watches the schedule. It usually costs more, but you don't have to coordinate a designer and a programmer yourself."
+          },
+          {
+            "text": "A large agency also takes on advertising, research and photo shoots. For a workshop website that is usually more than you need."
+          },
+          {
+            "table": [
+              [
+                "What matters",
+                "Freelancer",
+                "Studio"
+              ],
+              [
+                "Price of a small task",
+                "Usually lower",
+                "Usually higher"
+              ],
+              [
+                "Several skills at once",
+                "You look for several people",
+                "Already in the team"
+              ],
+              [
+                "Illness or holiday",
+                "Work stops",
+                "A colleague may step in"
+              ],
+              [
+                "Communication",
+                "Directly with the maker",
+                "Through one contact"
+              ],
+              [
+                "Support a year later",
+                "Depends on one person",
+                "Easier to fix in a contract"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which one suits you",
+        "blocks": [
+          {
+            "text": "Answer five questions. The quiz does not replace a conversation, but it shows where to start looking."
+          },
+          {
+            "diagram": {
+              "title": "Who to look for first",
+              "widget": "quiz",
+              "questions": [
+                {
+                  "question": "What needs to be done?",
+                  "options": [
+                    [
+                      "Fix or add one thing",
+                      0
+                    ],
+                    [
+                      "A whole website: design, texts, launch",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Do you have a finished design?",
+                  "options": [
+                    [
+                      "Yes, or we don't need one",
+                      0
+                    ],
+                    [
+                      "No, it has to be created",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "What happens if work stops for two weeks?",
+                  "options": [
+                    [
+                      "Annoying, but we would manage",
+                      0
+                    ],
+                    [
+                      "We lose money or miss the opening",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Who will keep track of tasks and dates?",
+                  "options": [
+                    [
+                      "I will, I have the time",
+                      0
+                    ],
+                    [
+                      "I want one contact who runs it all",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Do you need support after launch?",
+                  "options": [
+                    [
+                      "Occasional changes on request",
+                      0
+                    ],
+                    [
+                      "Yes, on a regular basis",
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "results": [
+                [
+                  "Start with a freelancer",
+                  "The task is clear and you are willing to manage it. Ask to see similar work, and agree in advance who can take over if the freelancer is unavailable."
+                ],
+                [
+                  "Start with a studio",
+                  "You need several skills and one person in charge. Ask for the names of the people on your project and the terms for support after launch."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "How to check a contractor in one evening",
+        "blocks": [
+          {
+            "text": "Open three websites from the portfolio on your phone. Are they still online? Do they load quickly? Write to one of those clients and ask two things: was the project on time, and what happened after launch? The second answer is usually the more useful one."
+          },
+          {
+            "text": "Then ask the contractor about your own business. For example: \"I only take bookings by phone. Should I offer online booking?\" A good specialist first asks how many calls you get and who answers them. A weak one goes straight to the price of a module."
+          }
+        ]
+      },
+      {
+        "heading": "Warning signs",
+        "blocks": [
+          {
+            "list": [
+              "They want the full amount in advance and send no contract.",
+              "They offer to register the domain and hosting in their own name \"to make it easier\".",
+              "Asked about the deadline, they say \"quickly\".",
+              "They promise first place on Google. Nobody can guarantee that.",
+              "They ask about colours and page count, but never about your customers."
+            ]
+          },
+          {
+            "text": "One sign does not prove bad intent. Ask for an explanation and see how clear it is."
+          }
+        ]
+      },
+      {
+        "heading": "How to pay without taking unnecessary risks",
+        "blocks": [
+          {
+            "text": "Split the payment and tie each part to something you can see. For an example project at €3,200, it could look like this."
+          },
+          {
+            "table": [
+              [
+                "Stage",
+                "What you see",
+                "Payment"
+              ],
+              [
+                "Start",
+                "Contract, plan and date of the first design",
+                "€960"
+              ],
+              [
+                "Design",
+                "Home page and one inner page",
+                "€960"
+              ],
+              [
+                "Launch",
+                "A working website and all access in your hands",
+                "€1,280"
+              ]
+            ]
+          },
+          {
+            "text": "Keep the last part substantial. You pay it once you have tested the form on your phone and logged in to your own domain account."
+          }
+        ]
+      },
+      {
+        "heading": "Start with a small paid task",
+        "blocks": [
+          {
+            "text": "If you can't decide between two contractors, give each a small job: the structure of the home page, or one repair on your old website. Within a few hours of work you will see how they ask questions, keep to a date and explain decisions. Don't ask for this free of charge. Good specialists are more likely to decline."
+          }
+        ]
+      },
+      {
+        "heading": "What has to stay with you",
+        "blocks": [
+          {
+            "text": "Whoever signs the contract, after launch your company needs its own login for the domain, hosting and statistics, plus the design files and the code. Have the contract state which rights you receive. With these in hand you can change contractors in a week. Without them, you may have to start again."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "developer-disappeared",
+      "website-preparation"
+    ]
+  },
+  "website-or-instagram": {
+    "title": "Do you need a website if your business is on Instagram?",
+    "topic": "Website or social media",
+    "description": "When Instagram is enough, when you lose customers without a website, and how to connect the two on a small budget. Includes a quick check.",
+    "answer": "If customers come through recommendations and book by message, Instagram may be enough. You need a website when people search for you on Google, compare prices or ask you the same questions every day.",
+    "prompt": "Send us your profile and tell us where customers come from. We will say whether you need a website now or should spend the money elsewhere.",
+    "sections": [
+      {
+        "heading": "Instagram and a website do different jobs",
+        "blocks": [
+          {
+            "text": "Instagram shows that you are active: recent work, the process, the people. It helps those who are not looking for anything yet to come across you. A website serves someone else. Their tap is leaking, they have typed a search into their phone and they are choosing between three companies."
+          },
+          {
+            "text": "That person does not care about your feed. They need answers: do you work in their area, what does it cost and when can you come? On a profile they have to dig through pinned stories and captions to find out."
+          }
+        ]
+      },
+      {
+        "heading": "Check your own situation",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Do you need a website?",
+              "widget": "checklist",
+              "items": [
+                "Customers search for my service on Google",
+                "People keep messaging to ask about prices, the address or opening hours",
+                "The service is expensive and people take time to decide",
+                "Some of our customers are companies",
+                "Some of our customers don't use Instagram",
+                "I want to advertise in search results",
+                "If the profile were blocked, I would lose touch with customers"
+              ],
+              "results": [
+                [
+                  0,
+                  "You can manage without a website for now. Tidy up your profile and complete your Google Business Profile."
+                ],
+                [
+                  2,
+                  "One page with services, prices, the address and a contact button is enough."
+                ],
+                [
+                  4,
+                  "You need a website. Some customers are probably choosing companies whose answers are easier to find."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "The risk of relying on a profile",
+        "blocks": [
+          {
+            "text": "You don't own your profile. It can be hacked or blocked by mistake, and your conversations with customers go with it. The rules that decide who sees your posts also change without asking you."
+          },
+          {
+            "text": "A domain and a customer list stay yours. You can change the design, the hosting and the contractor, and the address on your business card still works."
+          }
+        ]
+      },
+      {
+        "heading": "Example: a nail artist and a kitchen fitter",
+        "blocks": [
+          {
+            "text": "The nail artist works alone. She is booked two weeks ahead, and new clients come through friends and look at photos of her work. A full website would add very little right now. A booking link in the profile helps more."
+          },
+          {
+            "text": "The kitchen fitter sells orders worth several thousand euros. A couple spends a month choosing, shows each other options and wants to know about the warranty, timing and payment terms. They need a page they can open together on a laptop in the evening. A profile alone will not do."
+          },
+          {
+            "table": [
+              [
+                "Question",
+                "Nails",
+                "Kitchens"
+              ],
+              [
+                "How people find them",
+                "Friends, photos",
+                "Search, referrals, comparison"
+              ],
+              [
+                "Time to decide",
+                "One evening",
+                "Several weeks"
+              ],
+              [
+                "What convinces them",
+                "Recent work",
+                "Examples, prices, warranty"
+              ],
+              [
+                "What to do first",
+                "Online booking",
+                "A website with examples and enquiries"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The simplest website that already helps",
+        "blocks": [
+          {
+            "text": "A single page can answer most questions. To begin with, it needs six things."
+          },
+          {
+            "list": [
+              "What you do and in which town.",
+              "Three main services with prices, or \"from\" prices.",
+              "Five photos of real work.",
+              "Address, opening hours and a map.",
+              "A button to call, write or book.",
+              "The legal information you are required to show."
+            ]
+          },
+          {
+            "text": "Don't copy the whole feed. Choose the best work and caption each piece: what it was like before, what you did and how long it took."
+          }
+        ]
+      },
+      {
+        "heading": "How to connect the website and Instagram",
+        "blocks": [
+          {
+            "text": "Link your profile to the page with prices and booking, not to the home page. On the website, place a link to the profile next to your examples. The next time somebody messages to ask the price, send the link to that service. If the question keeps coming back, the page is not clear enough."
+          },
+          {
+            "text": "After a month, ask ten new customers where they found you. A simple table of their answers shows what works, with no complicated analytics."
+          }
+        ]
+      },
+      {
+        "heading": "Don't forget the legal pages",
+        "blocks": [
+          {
+            "text": "In Germany, both a website and a business profile on social media usually need details of the owner, known as an Impressum. If you collect enquiries through a form, you also need a privacy policy. Check the exact content with a lawyer. This is not a page to copy from the shop next door."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "diy-website-or-hire",
+      "website-timeline"
+    ]
+  },
+  "diy-website-or-hire": {
+    "title": "Should you build your website yourself or hire someone?",
+    "topic": "DIY or hire",
+    "description": "What your own time costs, when a website builder or AI is enough and when it is cheaper to hire a specialist from the start. With a calculator.",
+    "answer": "If the website is simple, you have time and a mistake costs nothing, build it yourself. If it brings in money or you are busy from morning to night, compare your hours with a specialist's price. The gap is often smaller than it looks.",
+    "prompt": "Send us a link to what you have so far. We will tell you whether you can finish it yourself or what is worth handing over.",
+    "sections": [
+      {
+        "heading": "When it is fine to do it yourself",
+        "blocks": [
+          {
+            "text": "You are starting a small business and want to test demand. You need one page with a description, a photo and a phone number. A website builder such as Wix or an AI tool can manage that in a weekend. If the idea fails, you have lost two days and not several thousand euros."
+          },
+          {
+            "text": "It is also a good first step because you find out what you are missing. With that experience, your conversation with a studio takes half the time."
+          }
+        ]
+      },
+      {
+        "heading": "What your time costs",
+        "blocks": [
+          {
+            "text": "Move the sliders. Doing it yourself includes your hours and a year's subscription. Hiring includes the contractor's price, €80 of upkeep a month and 10 hours of your time for materials and approvals."
+          },
+          {
+            "diagram": {
+              "title": "First year of a website",
+              "widget": "sliders",
+              "kind": "diy",
+              "note": "Illustrative amounts before tax. The price and hours depend on the project.",
+              "sliders": [
+                [
+                  "Hours you would spend",
+                  10,
+                  150,
+                  5,
+                  60,
+                  "h"
+                ],
+                [
+                  "What an hour of your time is worth",
+                  10,
+                  150,
+                  5,
+                  40,
+                  "€"
+                ],
+                [
+                  "Website builder subscription per month",
+                  0,
+                  60,
+                  5,
+                  25,
+                  "€"
+                ],
+                [
+                  "Contractor's price",
+                  1000,
+                  10000,
+                  200,
+                  3200,
+                  "€"
+                ]
+              ],
+              "labels": [
+                "Do it yourself",
+                "Hire someone",
+                "On these figures, doing it yourself is cheaper.",
+                "On these figures, hiring someone is cheaper."
+              ]
+            }
+          },
+          {
+            "text": "With the starting values, doing it yourself costs €2,700 and hiring costs €4,560. Once your hour is worth more than €77, the result flips. That is not only true for lawyers. Think of what you earn when you do your actual job."
+          }
+        ]
+      },
+      {
+        "heading": "What people forget to count",
+        "blocks": [
+          {
+            "list": [
+              "Time spent choosing between two similar templates.",
+              "The texts. You need them either way.",
+              "Setting up the domain and email.",
+              "Checking the website on different phones.",
+              "Changes six months later, when you have forgotten how it all works."
+            ]
+          },
+          {
+            "text": "Double your first estimate. If you still like the idea, go ahead."
+          }
+        ]
+      },
+      {
+        "heading": "Where AI helps and where it lets you down",
+        "blocks": [
+          {
+            "text": "AI quickly produces an attractive first page, suggests headlines and corrects your spelling. That is excellent for a draft. The trouble starts where you can't judge the result by looking at it."
+          },
+          {
+            "text": "The form says \"Thank you\", but no email arrives. The phone number on the page is invented. The text promises a warranty you don't offer. Before you show such a website to customers, read every word and send a test enquiry."
+          },
+          {
+            "table": [
+              [
+                "Task",
+                "Yourself",
+                "Better to hand over"
+              ],
+              [
+                "A page with contact details",
+                "Yes",
+                "Not necessary"
+              ],
+              [
+                "Texts and photos",
+                "Yes, you know the business best",
+                "Editing"
+              ],
+              [
+                "Online booking",
+                "With a ready-made service",
+                "If you need your own rules"
+              ],
+              [
+                "Taking payments",
+                "With a payment link",
+                "If payment is built in"
+              ],
+              [
+                "Customer accounts",
+                "Risky",
+                "Yes"
+              ],
+              [
+                "Moving an old website",
+                "Only if it has few pages",
+                "Yes, to protect your search traffic"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The middle way",
+        "blocks": [
+          {
+            "text": "You don't have to choose one or the other. Prepare the structure and texts yourself and hire a specialist for the parts that are hard to check: the form, the domain, the speed and the view on a phone. A list like that takes hours, not weeks."
+          },
+          {
+            "text": "It works the other way round too. The studio builds the base and one sample page, and you fill in the rest from a short guide. Before work begins, ask to be shown how you would change a price and a photo in that system."
+          }
+        ]
+      },
+      {
+        "heading": "When to stop",
+        "blocks": [
+          {
+            "text": "Set yourself a limit, say four evenings. If the page is not ready for a customer by then, give it to a specialist along with everything you have made. The texts, photos and structure are not wasted. They shorten the job."
+          },
+          {
+            "text": "There is a second sign. You have spent three days repairing the menu on a phone and you return calls in the evening. At that point the free website is already costing you money."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "ai-website-fix",
+      "website-cost-germany"
+    ]
+  },
+  "when-to-redesign": {
+    "title": "How do you know when your website needs a redesign?",
+    "topic": "Website refresh",
+    "description": "Eight signs of an outdated website, a 15-minute check on your phone, and how to tell whether you need a full redesign or just a few changes.",
+    "answer": "Age alone is no reason to replace a website. It is time when customers can't quickly see what you offer, what it costs and how to reach you, or when you are afraid to touch it yourself.",
+    "prompt": "Send us the address of your website and one thing that annoys you about it. We will tell you whether a few changes are enough.",
+    "sections": [
+      {
+        "heading": "A 15-minute check",
+        "blocks": [
+          {
+            "text": "Take your phone, switch off Wi-Fi and open your website as if you had never seen it. Find the price of one service. Send an enquiry. Call the number. Time yourself and note where you got stuck."
+          },
+          {
+            "text": "Then ask someone who doesn't know your company to do the same. Don't help. The moments when they squint, go back or ask \"where do I tap?\" are the most useful information you can collect for a redesign."
+          }
+        ]
+      },
+      {
+        "heading": "Tick what sounds familiar",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Signs that it is time",
+              "widget": "checklist",
+              "items": [
+                "You have to zoom in to read the text on a phone",
+                "The website shows old prices, services or employees",
+                "Changing the phone number or opening hours takes a programmer",
+                "A page takes longer to open than you are willing to wait",
+                "Customers ask about things the website already explains",
+                "You feel awkward sending the link to a new customer",
+                "The company now earns its money from something else",
+                "Enquiries have dropped although people still visit"
+              ],
+              "results": [
+                [
+                  0,
+                  "You probably don't need a redesign. Refresh the texts and test the form once a month."
+                ],
+                [
+                  2,
+                  "Start with individual changes: the phone version, prices and contact details."
+                ],
+                [
+                  5,
+                  "Small changes will no longer do. Plan a redesign, and begin with the structure, not the colours."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Small changes or a full redesign",
+        "blocks": [
+          {
+            "text": "Think of a flat. Sometimes a coat of paint is enough, and sometimes the wiring has to go. Websites are the same. An outdated photo takes an hour to replace, but no cosmetic change will fix a tangled menu with forty items."
+          },
+          {
+            "table": [
+              [
+                "Problem",
+                "Changes are enough",
+                "Needs a redesign"
+              ],
+              [
+                "Old photos and texts",
+                "Yes",
+                "No"
+              ],
+              [
+                "One awkward form",
+                "Yes",
+                "No"
+              ],
+              [
+                "Hard to use on a phone",
+                "If it affects a couple of pages",
+                "If it affects them all"
+              ],
+              [
+                "Unclear what you do",
+                "Sometimes the first screen is enough",
+                "If your services have changed"
+              ],
+              [
+                "You can't update it yourself",
+                "No",
+                "Yes"
+              ],
+              [
+                "The system no longer gets updates",
+                "No",
+                "Yes"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Example: a dental practice with a website from 2016",
+        "blocks": [
+          {
+            "text": "A fictional practice wants a \"modern design\". A check shows that patients mostly open three pages: prices, dentists and appointments. The price page is a PDF that has to be dragged around on a phone. Two of the dentists have left."
+          },
+          {
+            "text": "First, the practice moves the prices from the file onto the page, updates the list of dentists and puts the appointment button at the top. That is a few days of work. A month later it checks whether fewer people call to ask about prices. Only then does it decide about the rest. The big project may turn out to be half the size."
+          }
+        ]
+      },
+      {
+        "heading": "Why you shouldn't start with the colour",
+        "blocks": [
+          {
+            "text": "A \"blue or green\" debate is easy to start and hard to finish. Begin with three questions: who visits, what do they want to know and what should they do? The answers decide the order of the page. Colour and type then support that order. They can't replace it."
+          },
+          {
+            "text": "Collect last month's customer questions from emails and calls. If five people asked about parking, that matters more to the new website than an animation on the home page."
+          }
+        ]
+      },
+      {
+        "heading": "What you must keep",
+        "blocks": [
+          {
+            "list": [
+              "The addresses of pages that bring people from Google.",
+              "Texts that customers and partners link to.",
+              "The phone number and email address printed on old business cards.",
+              "Last year's statistics, so you have something to compare with."
+            ]
+          },
+          {
+            "text": "Ask for a complete copy of the old website before work begins. You will be glad of it a month later, when someone asks what happened to the warranty page."
+          }
+        ]
+      },
+      {
+        "heading": "How to tell whether the redesign worked",
+        "blocks": [
+          {
+            "text": "Choose one figure before you start: enquiries, bookings or calls asking about prices. Record it for three ordinary months. After launch, compare it with the same season. A garden company gets more enquiries in May even with its old website."
+          },
+          {
+            "text": "If the figure stays the same, the redesign has not necessarily failed. Perhaps the website is now easier to manage and saves you two hours a week. But name that goal in advance too."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "redesign-without-losing-google",
+      "traffic-without-enquiries"
+    ]
+  },
+  "redesign-without-losing-google": {
+    "title": "How to redesign your website without losing your place on Google",
+    "topic": "Redesign and search",
+    "description": "Why visits drop after a redesign, what a redirect is and which list to give your contractor. Explained without technical jargon.",
+    "answer": "Keep the addresses of your important pages, and where an address has to change, redirect the old one to the new one. Don't delete the texts people find you by. Small movements after launch are normal. A sharp drop almost always has a specific cause.",
+    "prompt": "Send us your current website and the planned date of the update. We will list the pages you can't afford to lose.",
+    "sections": [
+      {
+        "heading": "Why a website disappears from search",
+        "blocks": [
+          {
+            "text": "Imagine a shop that has moved without leaving a note on the old door. Regular customers arrive, find it locked and leave. The same happens to a website. Google remembers the address of your \"Roof repairs\" page, and after the redesign there is nothing at that address."
+          },
+          {
+            "text": "The note on the door is called a redirect. A person or a search engine opens the old address and lands on the new one straight away. It isn't difficult to set up. People simply forget."
+          },
+          {
+            "diagram": {
+              "title": "How to keep your visitors",
+              "steps": [
+                {
+                  "label": "List",
+                  "text": "Write down every old address."
+                },
+                {
+                  "label": "Match",
+                  "text": "Choose a new page for each one."
+                },
+                {
+                  "label": "Test",
+                  "text": "Open the old links after launch."
+                }
+              ],
+              "footer": "Check again a week later"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Which pages you can't afford to lose",
+        "blocks": [
+          {
+            "text": "Ask your contractor to open Google Search Console. This free Google service shows which searches led to you and which pages people opened. Export a year of data before work begins. Often just a few pages bring most of the visitors."
+          },
+          {
+            "text": "For a fictional roofing company, the list might look like this."
+          },
+          {
+            "table": [
+              [
+                "Old page",
+                "Who visits",
+                "What we do"
+              ],
+              [
+                "Roof repairs",
+                "Most visitors from search",
+                "Keep the address and text"
+              ],
+              [
+                "Gutter cleaning",
+                "Fewer people, many enquiries",
+                "Keep, update the photos"
+              ],
+              [
+                "News from 2017",
+                "Almost nobody",
+                "Remove"
+              ],
+              [
+                "Our work, part 2",
+                "A few people through old links",
+                "Merge and redirect"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Don't throw texts away for the sake of looks",
+        "blocks": [
+          {
+            "text": "A new design often arrives with short phrases and large pictures. The old page explained in detail what a repair costs and what to do about a leak. The new one says \"Reliable roofs for you\". Google can no longer find an answer to the customer's question, and neither can the customer."
+          },
+          {
+            "text": "Move the useful content first, then improve it. Break long text into parts and add headings and photos. Delete only what is outdated or repeated."
+          }
+        ]
+      },
+      {
+        "heading": "One change at a time",
+        "blocks": [
+          {
+            "text": "A new design, a new domain, new texts and new addresses on the same day turn any problem into a puzzle. If you have the choice, refresh the design on the same domain first. Plan a move to another domain separately."
+          },
+          {
+            "text": "And don't launch on a Friday evening. Pick the morning of a quiet day, when your contractor is available and you have no sale running."
+          }
+        ]
+      },
+      {
+        "heading": "Launch-day check",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Launch day",
+              "widget": "checklist",
+              "items": [
+                "There is a complete copy of the old website",
+                "Every important old address opens the right new page",
+                "The old addresses don't all lead to the home page",
+                "The new website isn't hidden from search engines",
+                "Every page has its own title",
+                "The form was sent from a phone and the email arrived",
+                "The statistics are counting visits",
+                "The sitemap was submitted in Search Console"
+              ],
+              "results": [
+                [
+                  0,
+                  "It is too early to launch. Start with a copy of the old website and a list of addresses."
+                ],
+                [
+                  4,
+                  "The basics are there. Complete the remaining points before you open."
+                ],
+                [
+                  8,
+                  "You can launch. Test the old links again in a week."
+                ]
+              ]
+            }
+          },
+          {
+            "text": "The fourth point looks minor, but it is a classic mistake. While a website is being built, it is deliberately hidden from Google. That block has to be removed at launch, and sometimes nobody remembers."
+          }
+        ]
+      },
+      {
+        "heading": "What is normal after launch, and what isn't",
+        "blocks": [
+          {
+            "text": "Positions can move in the first weeks, because the search engine has to visit the pages again. Nobody can tell you exactly how long it takes. Compare a week with the same week last year, not yesterday with today."
+          },
+          {
+            "list": [
+              "Small movements across different searches. Keep watching.",
+              "One page has stopped bringing visitors. Check its address and text.",
+              "Visits have dropped sharply across the whole website. Call your contractor the same day and check the search engine block and the redirects."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to put in the contract",
+        "blocks": [
+          {
+            "text": "Add one plain sentence: \"The contractor prepares a table of old and new addresses, sets up the redirects and tests them after launch.\" Agree on a check after a week and another after a month. Keep the redirects for at least a year, and ideally for good. Old links live on in emails, bookmarks and other people's websites."
+          },
+          {
+            "text": "Nobody can guarantee your previous positions. Any careful contractor can guarantee that the old links work."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "when-to-redesign",
+      "website-after-launch"
+    ]
+  },
+  "app-development-cost": {
+    "title": "How much does it cost to build an app?",
+    "topic": "App costs",
+    "description": "What makes up the price of an app, what you can leave out of the first version and what to set aside for the first year. With a simple calculator.",
+    "answer": "In our example, a simple first version takes 120 hours and costs €12,000 at €100 an hour. With accounts, payments and a staff panel it comes to €21,600. This is an illustration, not a price list. The features set the price, not the word \"app\".",
+    "prompt": "Tell us who uses the app and the one thing they do in it. We will suggest a first version and work out what it costs.",
+    "sections": [
+      {
+        "heading": "Why nobody can just name a price",
+        "blocks": [
+          {
+            "text": "\"How much is an app?\" is like asking \"How much is a renovation?\" You can paint a room or move the kitchen in the very same flat. The price depends on what the app does, how many kinds of user it has and which systems it connects to."
+          },
+          {
+            "text": "The good news is that you don't need to know any technology to get a rough figure. Describing who does what is enough."
+          }
+        ]
+      },
+      {
+        "heading": "Example: booking a cleaner",
+        "blocks": [
+          {
+            "text": "A fictional cleaning company takes orders by phone. It wants customers to choose a date and the size of their flat and send the request themselves. The first version does only that. A member of staff still confirms the order, and payment is by invoice."
+          },
+          {
+            "text": "Tick what else you would need and choose a rate. This app opens in the phone's browser, with no app stores involved."
+          },
+          {
+            "diagram": {
+              "title": "Cost of the first version",
+              "widget": "estimate",
+              "unit": "hours",
+              "base": 120,
+              "baseLabel": "One main action, design and launch",
+              "note": "Illustrative hours for a small project, before tax. An accurate estimate needs a description of the task.",
+              "options": [
+                [
+                  "Customer accounts",
+                  24
+                ],
+                [
+                  "Payment inside the app",
+                  32
+                ],
+                [
+                  "Staff panel",
+                  40
+                ],
+                [
+                  "Notifications and reminders",
+                  16
+                ],
+                [
+                  "A second language",
+                  16
+                ],
+                [
+                  "A link to your accounting software",
+                  40
+                ],
+                [
+                  "Versions for the App Store and Google Play",
+                  80
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "What costs the most, and why",
+        "blocks": [
+          {
+            "text": "The staff panel usually comes as a surprise. Customers never see it, but somebody has to change prices, move orders and deal with mistakes. In effect it is a second small app."
+          },
+          {
+            "text": "Payment is also more than a button. You have to decide what happens after a cancellation, a partial refund, or when the money has gone and the connection drops. Every \"what if\" takes time to build, and later saves you that time."
+          }
+        ]
+      },
+      {
+        "heading": "Do you need the App Store and Google Play?",
+        "blocks": [
+          {
+            "text": "For many services, an app that opens from a link in the browser is enough. Nobody has to download it, and everyone sees an update at once. The stores make sense if people use the app daily, if it has to work offline or if it relies on special features of the phone."
+          },
+          {
+            "table": [
+              [
+                "Question",
+                "In the browser",
+                "In the stores"
+              ],
+              [
+                "Customer has to download it",
+                "No",
+                "Yes"
+              ],
+              [
+                "Updates",
+                "Immediately for everyone",
+                "Often after a store review"
+              ],
+              [
+                "Good for",
+                "Bookings, orders, accounts",
+                "Daily use"
+              ],
+              [
+                "Developer account",
+                "Not needed",
+                "Needed for each store"
+              ]
+            ]
+          },
+          {
+            "text": "You can usually start in the browser and add the stores later. Mention that plan to the developer at the outset so the project is built with it in mind."
+          }
+        ]
+      },
+      {
+        "heading": "How to spend less and keep the point",
+        "blocks": [
+          {
+            "list": [
+              "Keep one kind of user and one action.",
+              "Do by hand whatever happens five times a week.",
+              "Use a ready-made service for payments and bookings.",
+              "Leave the second language until you have sales.",
+              "Postpone the chat. You already have a phone and email."
+            ]
+          },
+          {
+            "text": "Test each feature with one question: \"Could we serve our first twenty customers without it?\" If so, it belongs in version two."
+          }
+        ]
+      },
+      {
+        "heading": "What the first year costs",
+        "blocks": [
+          {
+            "text": "You can't build an app and forget it. Suppose hosting and services cost €150 a month and small changes take four hours. At €100 an hour that makes €550 a month, or €6,600 a year."
+          },
+          {
+            "table": [
+              [
+                "Expense",
+                "Amount"
+              ],
+              [
+                "First version with accounts, payment and staff panel",
+                "€21,600"
+              ],
+              [
+                "Services and changes for a year",
+                "€6,600"
+              ],
+              [
+                "First year in total",
+                "€28,200"
+              ]
+            ]
+          },
+          {
+            "text": "If that is too much, shrink the first version and leave the support line alone. An app nobody looks after will one day stop taking orders, and you will hear about it from a customer."
+          }
+        ]
+      },
+      {
+        "heading": "Why quotes can differ by a factor of three",
+        "blocks": [
+          {
+            "text": "You told one contractor \"with payment\" and they understood a payment link. Another allowed for refunds, receipts and subscriptions. Send everyone the same one-page description and ask them to list what is not included. That second list usually explains the gap better than the first."
+          },
+          {
+            "text": "A very low price can be honest if it builds on a ready-made base. Ask what happens when you need to change that base to suit you."
+          }
+        ]
+      },
+      {
+        "heading": "When you don't need an app",
+        "blocks": [
+          {
+            "text": "If you have ten orders a week, try a form on your website and a shared spreadsheet. It is cheaper, and within a month you will see where the time goes. An app built after that kind of test ends up smaller and closer to what you need."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "app-idea-first-steps",
+      "custom-vs-off-the-shelf"
+    ]
+  },
+  "app-idea-first-steps": {
+    "title": "You have an app idea. Where do you start?",
+    "topic": "From idea to product",
+    "description": "The steps from an idea to a first version, for people with no technical background. How to test demand, describe the task and avoid overspending.",
+    "answer": "Don't start with a programmer. Start with five conversations with future users. Then describe the one action that solves their problem, test it by hand, and only then order a first version.",
+    "prompt": "Tell us your idea in three sentences. We will suggest what to test for free and what belongs in the first version.",
+    "sections": [
+      {
+        "heading": "Step one: find a problem, not a feature",
+        "blocks": [
+          {
+            "text": "\"An app for dog owners with a map, chat and ratings\" describes features. \"The owner is ill and can't find anyone to walk the dog tonight\" describes a problem. The second sentence makes it far easier to see what comes first and what is unnecessary."
+          },
+          {
+            "text": "Try writing your idea this way. The fields below put together a short description that both a friend and a developer can understand. The text stays in your browser."
+          },
+          {
+            "diagram": {
+              "title": "Your idea on one page",
+              "widget": "form",
+              "opening": "App idea:",
+              "fields": [
+                [
+                  "Who uses it",
+                  "A dog owner who lives alone"
+                ],
+                [
+                  "When the problem appears",
+                  "They are ill or stuck at work"
+                ],
+                [
+                  "How they solve it now",
+                  "They text friends and the neighbours' group"
+                ],
+                [
+                  "What they do in the app",
+                  "Find a trusted person for today"
+                ],
+                [
+                  "What they would pay for",
+                  "A single walk"
+                ],
+                [
+                  "How we know it works",
+                  "Ten orders in a month without advertising"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Step two: talk to five people",
+        "blocks": [
+          {
+            "text": "Choose people who had this problem within the last month. Don't ask \"Would you like an app like this?\" Everyone says yes to be polite. Ask what happened last time, what they did, what they spent and what annoyed them."
+          },
+          {
+            "text": "If three of the five can't remember a single case, the problem may be too rare. Finding that out after five conversations is much more pleasant than after five months of development."
+          }
+        ]
+      },
+      {
+        "heading": "Step three: try it without an app",
+        "blocks": [
+          {
+            "text": "Make a simple page with a description and a phone number. Take requests by message, find the walker yourself and accept payment by transfer. It is inconvenient, and that is the whole point: you see what really needs automating."
+          },
+          {
+            "diagram": {
+              "title": "Testing without programming",
+              "steps": [
+                {
+                  "label": "Page",
+                  "text": "Describe the service and price."
+                },
+                {
+                  "label": "By hand",
+                  "text": "Complete ten orders yourself."
+                },
+                {
+                  "label": "Lesson",
+                  "text": "Note where you lost time."
+                }
+              ],
+              "footer": "Repeat with what you learned"
+            }
+          },
+          {
+            "text": "With the dogs, you may find that finding a walker is easy. Handing over the keys and knowing that everything is fine is the hard part. The first version then needs a photo from the walk and a note about the keys, not a map with ratings."
+          }
+        ]
+      },
+      {
+        "heading": "Step four: choose the first version",
+        "blocks": [
+          {
+            "text": "The first version has to take one person from the problem to the result. Everything else can be done by hand for a while."
+          },
+          {
+            "table": [
+              [
+                "Feature",
+                "In the first version",
+                "Why"
+              ],
+              [
+                "Request a walk",
+                "Yes",
+                "There is no service without it"
+              ],
+              [
+                "Confirmation and photo",
+                "Yes",
+                "Removes the main worry"
+              ],
+              [
+                "Payment by link",
+                "Yes",
+                "A ready-made service, little work"
+              ],
+              [
+                "Ratings",
+                "Later",
+                "They need dozens of orders"
+              ],
+              [
+                "Chat",
+                "Later",
+                "People have phones"
+              ],
+              [
+                "Map",
+                "Later",
+                "Not needed in one neighbourhood"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Are you ready to talk to a developer?",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Before the first call",
+              "widget": "checklist",
+              "items": [
+                "I can describe the problem without the word \"app\"",
+                "I have talked to at least five people",
+                "Someone has paid or firmly promised to pay",
+                "I know the one main action",
+                "I have a list of what can wait",
+                "I have decided how much I can spend on testing the idea"
+              ],
+              "results": [
+                [
+                  0,
+                  "Start with conversations. They are free and will change your idea more than anything else."
+                ],
+                [
+                  3,
+                  "It is worth asking a specialist for advice. Get help making the first version smaller."
+                ],
+                [
+                  5,
+                  "You can ask for a quote. Send the description and a list of what is not included."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "What to ask the developer",
+        "blocks": [
+          {
+            "list": [
+              "What would you leave out of the first version?",
+              "Which ready-made services would save us from building everything?",
+              "When can I first tap something myself?",
+              "Who will own the accounts and the code?",
+              "What does support cost per month after launch?"
+            ]
+          },
+          {
+            "text": "The first question is the most useful. If someone only suggests additions and never cuts, talk to another specialist."
+          }
+        ]
+      },
+      {
+        "heading": "Will somebody steal the idea?",
+        "blocks": [
+          {
+            "text": "The worry is understandable, but the idea itself is rarely unique. Knowing the customers and persevering is what creates value. Details that really are secret can wait until you have signed a confidentiality agreement. For a first conversation, the problem and the user are enough."
+          },
+          {
+            "text": "Another agreement matters more: who owns the code, the design and the name. Have it in writing before the first payment."
+          }
+        ]
+      },
+      {
+        "heading": "How much money to set aside",
+        "blocks": [
+          {
+            "text": "Divide the budget into three parts: the first version, corrections after real users have tried it, and support. If you spend it all on the launch, nothing is left for the most valuable part, which is the changes you make once people start using it."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "app-development-cost",
+      "freelancer-or-studio"
+    ]
+  },
+  "developer-disappeared": {
+    "title": "Your web developer has disappeared. What now?",
+    "topic": "Project rescue",
+    "description": "A plan for the first days when your developer stops replying. How to recover the domain and access, what to save and how to hand the website to someone new.",
+    "answer": "Don't delete anything, and start with the domain: find out who it is registered to and when it expires. Then save a copy of the website and gather your logins. In many cases the project can continue without starting again.",
+    "prompt": "Send us the website address and tell us which logins you have. Don't send passwords. We will say what can be saved and where to begin.",
+    "sections": [
+      {
+        "heading": "First, make sure they have really gone",
+        "blocks": [
+          {
+            "text": "Two days of silence can mean illness or a holiday. Send an email, call, and leave a short message with a specific request and a date. A calm tone works better, because you may still need this person to hand over access."
+          },
+          {
+            "diagram": {
+              "title": "Message to the developer",
+              "widget": "form",
+              "opening": "Hello! We need to continue work on the website. Please hand over the following:",
+              "fields": [
+                [
+                  "Website address",
+                  "example.de"
+                ],
+                [
+                  "Access we need",
+                  "Domain, hosting, admin area, code"
+                ],
+                [
+                  "By what date",
+                  "By Friday, 14 March"
+                ],
+                [
+                  "Unfinished work",
+                  "We will pay for documented work done so far"
+                ],
+                [
+                  "Who to contact",
+                  "Anna, phone and email"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Keep the message and any reply. If it comes to a dispute, you will need the correspondence."
+          }
+        ]
+      },
+      {
+        "heading": "A plan for the first days",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "What to do, in order",
+              "steps": [
+                {
+                  "label": "Domain",
+                  "text": "Find the owner and expiry date."
+                },
+                {
+                  "label": "Copy",
+                  "text": "Save everything you can open."
+                },
+                {
+                  "label": "Access",
+                  "text": "Move logins to a company email."
+                }
+              ],
+              "footer": "Only then change the website"
+            }
+          },
+          {
+            "text": "The order matters. Without its domain the website won't open, even if you have all the code. And a new website at another address loses your existing visitors and email."
+          }
+        ]
+      },
+      {
+        "heading": "What you already have",
+        "blocks": [
+          {
+            "text": "Tick the access your company has. Check each one by logging in now, not from memory."
+          },
+          {
+            "diagram": {
+              "title": "Your access",
+              "widget": "checklist",
+              "items": [
+                "The account where the domain was bought",
+                "The hosting account",
+                "A login to the website's admin area",
+                "The code or files of the website",
+                "A backup of the database",
+                "Email on the company's domain",
+                "Statistics and Search Console",
+                "The developer's contract or invoices"
+              ],
+              "results": [
+                [
+                  0,
+                  "This is difficult but not hopeless. Start with the domain, invoices and old emails."
+                ],
+                [
+                  3,
+                  "There is something to work with. A specialist can tell you what is missing."
+                ],
+                [
+                  6,
+                  "You are in a good position. A new developer can probably carry on from here."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Where to look for clues",
+        "blocks": [
+          {
+            "text": "Search your email for \"domain\", \"hosting\", \"invoice\", \"password\" and the name of the website. Go through your card statement: a monthly charge shows which company hosts it. Ask your accountant, who often knows more than anyone."
+          },
+          {
+            "text": "Once you find the company hosting the website, write to it. Explain the situation and ask which documents it needs to restore your access. Don't try somebody else's passwords, even if you paid for the work."
+          }
+        ]
+      },
+      {
+        "heading": "If the domain is registered to the developer",
+        "blocks": [
+          {
+            "text": "This is the most unpleasant case. First, ask in writing for the domain to be transferred. Gather everything that shows your connection to the address: the contract, invoices, correspondence and business cards."
+          },
+          {
+            "text": "You are better placed if a .de domain is registered to your company and the missing developer only manages it. The owner can move the domain to another provider, and the new provider will explain the process and how to request a transfer code. If the developer is listed as the owner and refuses to give it up, talk to a lawyer."
+          }
+        ]
+      },
+      {
+        "heading": "Once you have access again",
+        "blocks": [
+          {
+            "list": [
+              "Make a complete copy of the website and database.",
+              "Change the passwords and turn on two-step login.",
+              "Remove old user accounts, but first find out what depends on them.",
+              "Check which card pays for the domain and hosting.",
+              "Send a test enquiry."
+            ]
+          },
+          {
+            "text": "Don't change everything in one evening. An old password may be stored inside the website, and changing it can stop the form from sending email. Change one at a time and test."
+          }
+        ]
+      },
+      {
+        "heading": "Continue or start again",
+        "blocks": [
+          {
+            "text": "Ask the new specialist for a short paid review first. It should answer three questions: does the project run on another computer, what is missing and what would it cost to finish?"
+          },
+          {
+            "table": [
+              [
+                "What you found",
+                "What usually makes sense"
+              ],
+              [
+                "The website works and you have the code",
+                "Continue"
+              ],
+              [
+                "It works, there is no code and only a few pages",
+                "Rebuild with the same addresses"
+              ],
+              [
+                "There is code, but it doesn't run",
+                "Investigate within a fixed budget"
+              ],
+              [
+                "There are only designs",
+                "Use them and start development"
+              ]
+            ]
+          },
+          {
+            "text": "If you hear \"it's all terrible and needs rewriting\", ask for examples. Sometimes it is true. Sometimes a person simply prefers their own code."
+          }
+        ]
+      },
+      {
+        "heading": "How to avoid this next time",
+        "blocks": [
+          {
+            "text": "Register the domain, hosting and statistics to the company and a shared email address, not to an employee's personal one. Give the contractor a separate login that you can switch off. Every three months, ask for a copy of the code and check that somebody else can open it."
+          },
+          {
+            "text": "It takes an hour. That is far cheaper than searching for the one person who remembers the password."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "ai-project-handover",
+      "freelancer-or-studio"
+    ]
+  },
+  "ai-website-fix": {
+    "title": "You built a website with AI and it has errors. What next?",
+    "topic": "AI website repair",
+    "description": "A plain guide for anyone who built a website with AI and got stuck. What to check yourself, how to describe the problem and when to call a specialist.",
+    "answer": "Stop making changes in the chat, save the version that works and describe one error step by step. If it is about appearance, you can fix it yourself. If it involves enquiries, money or other people's data, show the website to a specialist first.",
+    "prompt": "Send us the link and describe one error: what you tapped, what you expected and what happened. We will start there.",
+    "sections": [
+      {
+        "heading": "Why every fix makes it worse",
+        "blocks": [
+          {
+            "text": "It is a familiar story. You ask the AI to correct a button. It does, but the menu disappears. You ask for the menu back, and the form stops working. Two hours later you have a new version and nobody remembers what changed."
+          },
+          {
+            "text": "The AI responds to your latest request and can disturb the parts around it. It doesn't know that everything worked yesterday unless you show it. So the first step is a dull one: stop."
+          },
+          {
+            "diagram": {
+              "title": "Before you repair anything",
+              "steps": [
+                {
+                  "label": "Stop",
+                  "text": "Don't ask for new changes."
+                },
+                {
+                  "label": "Copy",
+                  "text": "Save the version that worked."
+                },
+                {
+                  "label": "Note",
+                  "text": "Describe one error step by step."
+                }
+              ],
+              "footer": "One error at a time"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Fix it yourself or call a specialist?",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "What to do about your error",
+              "widget": "quiz",
+              "questions": [
+                {
+                  "question": "What is broken?",
+                  "options": [
+                    [
+                      "Text, colour or layout",
+                      0
+                    ],
+                    [
+                      "A form, login or payment",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "What if you leave it for a week?",
+                  "options": [
+                    [
+                      "It looks untidy",
+                      0
+                    ],
+                    [
+                      "We lose enquiries or money",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Does the website store customer data?",
+                  "options": [
+                    [
+                      "No",
+                      0
+                    ],
+                    [
+                      "Yes, or I'm not sure",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "How many times have you tried to fix it?",
+                  "options": [
+                    [
+                      "Once or twice",
+                      0
+                    ],
+                    [
+                      "Three times or more",
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "question": "Can you go back to a working version?",
+                  "options": [
+                    [
+                      "Yes",
+                      0
+                    ],
+                    [
+                      "No",
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "results": [
+                [
+                  "Try it yourself",
+                  "The risk is low. Ask for a change in one place only, check the result on your phone and save every version that works."
+                ],
+                [
+                  "Call a specialist",
+                  "More attempts could cost more than a review. Save the current state and pass on a description of the error."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Five checks without reading code",
+        "blocks": [
+          {
+            "list": [
+              "Send the form from your phone and make sure the email arrives, and not in the spam folder.",
+              "Open the website in a private window where you are not logged in.",
+              "Tap every item in the menu.",
+              "Enter a very long name and an invalid email address in the form.",
+              "Read all prices, addresses and promises aloud. The AI may have made them up."
+            ]
+          },
+          {
+            "text": "If the website has customer accounts, create two test accounts. Log in to the first and check whether you can see the second one's data. If you can, take the website offline until it is repaired and contact a specialist the same day."
+          }
+        ]
+      },
+      {
+        "heading": "How to describe an error so it is found quickly",
+        "blocks": [
+          {
+            "text": "\"Nothing works\" forces a developer to guess, and you pay for the guessing. A good description takes a minute."
+          },
+          {
+            "diagram": {
+              "title": "Error description",
+              "widget": "form",
+              "opening": "There is an error on the website. Here is how to repeat it:",
+              "fields": [
+                [
+                  "Page",
+                  "example.de/contact"
+                ],
+                [
+                  "Device",
+                  "iPhone, Safari"
+                ],
+                [
+                  "What I did",
+                  "Filled in the form and tapped \"Send\""
+                ],
+                [
+                  "What I expected",
+                  "An email to the company address"
+                ],
+                [
+                  "What happened",
+                  "\"Thank you\" appeared, no email came"
+                ],
+                [
+                  "When I noticed",
+                  "Yesterday, after changing the menu"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Attach a screenshot. Cover any personal data belonging to customers."
+          }
+        ]
+      },
+      {
+        "heading": "What help can cost",
+        "blocks": [
+          {
+            "text": "Start with a short review and a fixed limit. In our example, six hours at €100 cost €600. Afterwards you should have a clear list: what is broken, what is dangerous, what can stay as it is and what the repair costs."
+          },
+          {
+            "table": [
+              [
+                "Finding",
+                "How urgent"
+              ],
+              [
+                "Strangers can see customer data",
+                "Today"
+              ],
+              [
+                "Enquiries don't arrive",
+                "Today or tomorrow"
+              ],
+              [
+                "Payment goes through, no order is created",
+                "Today"
+              ],
+              [
+                "The menu is awkward on a phone",
+                "This week"
+              ],
+              [
+                "Uneven spacing and colours",
+                "When there is time"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Do you have to start again?",
+        "blocks": [
+          {
+            "text": "Usually not. The texts, the structure, the pictures and the experience itself are already useful, because you know what you want. A repair pays off when the errors are few and understood. Starting again makes sense if every change breaks something else and the website is small and simple."
+          },
+          {
+            "text": "Ask the specialist to fix one error first. The time it takes tells you more about the rest of the website than a long report."
+          }
+        ]
+      },
+      {
+        "heading": "Can you keep using AI?",
+        "blocks": [
+          {
+            "text": "Yes, with a few rules. Change one thing at a time, save every working version and test the form after each change. Feel free to edit texts and pictures. Leave logins, payments and customer data to someone who can verify the result."
+          },
+          {
+            "text": "If you want more detail, we have longer guides to the causes, the costs and the choice between repairing and rebuilding."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "vibe-coding-repair-cost",
+      "refactor-or-rebuild",
+      "ai-app-production-failures"
+    ]
+  },
+  "before-advertising": {
+    "title": "What should you check on your website before you advertise?",
+    "topic": "Ready for advertising",
+    "description": "A plain-language website check before Google Ads. What one enquiry can cost, what to fix first and how to avoid wasting your budget.",
+    "answer": "Check three things: visitors see what the ad promised, they can contact you from a phone, and you can tell where they came from. Until all three work, your advertising pays for visits and not for customers.",
+    "prompt": "Send us the page your ad will lead to and your planned monthly budget. We will check it before you pay for the first click.",
+    "sections": [
+      {
+        "heading": "Advertising repairs nothing",
+        "blocks": [
+          {
+            "text": "Advertising brings people to the door. If the door is locked, you are paying for the queue outside. A broken form, a hidden price or a slow page won't go away once the ads are running. More people will simply see them."
+          },
+          {
+            "text": "So check first and spend later. One day is usually enough."
+          }
+        ]
+      },
+      {
+        "heading": "What one enquiry costs",
+        "blocks": [
+          {
+            "text": "Move the sliders. The budget divided by the price of a click gives you visitors. Some of them send an enquiry. The last line shows what each of those costs you."
+          },
+          {
+            "diagram": {
+              "title": "Budget and enquiries",
+              "widget": "sliders",
+              "kind": "ads",
+              "note": "A worked example. Only your own campaign will show the real click price and share of enquiries.",
+              "sliders": [
+                [
+                  "Monthly budget",
+                  100,
+                  5000,
+                  100,
+                  600,
+                  "€"
+                ],
+                [
+                  "Price of one click",
+                  0.5,
+                  10,
+                  0.5,
+                  1.5,
+                  "€"
+                ],
+                [
+                  "Enquiries per 100 visitors",
+                  1,
+                  15,
+                  1,
+                  2,
+                  "n"
+                ]
+              ],
+              "labels": [
+                "Visitors",
+                "Enquiries",
+                "Cost per enquiry"
+              ]
+            }
+          },
+          {
+            "text": "With the starting values, €600 brings 400 visitors and 8 enquiries at €75 each. If three visitors in a hundred send an enquiry instead of two, you get 12 at €50. The budget is the same. Only the website has changed."
+          },
+          {
+            "text": "Now compare that with what you earn. If an order brings €40 of profit, an enquiry at €75 makes no sense. If it brings €900, you can carry on even when only one in four people buys."
+          }
+        ]
+      },
+      {
+        "heading": "Where the ad should lead",
+        "blocks": [
+          {
+            "text": "Almost never to the home page. Someone searched for \"washing machine repair today\" and clicked your ad. They should see washing machine repairs, the area you cover, the call-out price and a phone number. If they get \"Welcome to our website\", they go back, and you have already paid for the click."
+          },
+          {
+            "table": [
+              [
+                "The ad says",
+                "The page should show"
+              ],
+              [
+                "\"Repairs today\"",
+                "How late you take same-day requests"
+              ],
+              [
+                "\"From €60\"",
+                "What the €60 includes"
+              ],
+              [
+                "\"In Leipzig\"",
+                "The districts you visit"
+              ],
+              [
+                "\"Free estimate\"",
+                "How to get it and how long it takes"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Check before you start",
+        "blocks": [
+          {
+            "diagram": {
+              "title": "Can you switch the ads on?",
+              "widget": "checklist",
+              "items": [
+                "The page is about the same thing as the ad",
+                "The price or a \"from\" price is easy to see",
+                "One tap is enough to call",
+                "The form was tested on a phone and the email arrived",
+                "We know who answers enquiries, and how quickly",
+                "The page opens quickly on a mobile connection",
+                "We can tell enquiries from ads apart from the rest",
+                "The consent banner and statistics are set up",
+                "A daily spending limit is set"
+              ],
+              "results": [
+                [
+                  0,
+                  "Don't switch them on yet. Start with the form, the phone number and the price on the page."
+                ],
+                [
+                  5,
+                  "Nearly there. Finish the remaining points, above all the tracking of enquiries."
+                ],
+                [
+                  9,
+                  "You can start with a small budget."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Who answers the enquiry",
+        "blocks": [
+          {
+            "text": "Someone sends you an enquiry at 11 a.m. and writes to two other companies as well. If you reply in the evening, the conversation is probably over. Decide in advance who answers, at what hours and what they say first."
+          },
+          {
+            "text": "Don't run call ads when nobody picks up. You can choose the hours in the settings, and it is the easiest way to save money."
+          }
+        ]
+      },
+      {
+        "heading": "How to know the advertising works",
+        "blocks": [
+          {
+            "text": "Three figures a week are enough to begin with: what you spent, how many enquiries came in and how many became customers. The advertising account shows the first two if tracking is set up. Only you know the third. Keep a table and record every enquiry."
+          },
+          {
+            "text": "Without the third figure it is easy to fool yourself. One ad brings twenty enquiries from people looking for free advice. Another brings four, and three of them pay."
+          }
+        ]
+      },
+      {
+        "heading": "Start with a small test",
+        "blocks": [
+          {
+            "text": "Choose one service, one area and one ad. Decide on an amount you can afford to spend on learning, and set a daily limit. Don't change everything every day, because a handful of clicks proves nothing."
+          },
+          {
+            "list": [
+              "Once a week, look at the searches that triggered your ad.",
+              "Exclude the wrong ones: \"DIY\", \"jobs\", \"free\".",
+              "Change one thing at a time, either the ad or the page.",
+              "Write down the date of every change."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "When to postpone advertising",
+        "blocks": [
+          {
+            "text": "If you are already booked for a month, new enquiries will only disappoint people. If the service is still taking shape, talk to a few customers first. And if nobody is free to reply, find that person before you buy clicks."
+          },
+          {
+            "text": "Open the advertising account in your company's name and give the specialist access. The history and settings then stay with you, even if you change contractors."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "traffic-without-enquiries",
+      "website-or-instagram"
+    ]
   }
 }
