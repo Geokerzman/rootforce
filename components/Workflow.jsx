@@ -1,7 +1,4 @@
-import { BriefTrigger } from '@/components/Brief';
-import ArrowUpRight from '@/components/ArrowUpRight';
 import { messages } from '@/lib/i18n';
-import { legalPath, legalUi, provider } from '@/lib/legal';
 import './Workflow.css';
 
 const symbols = [
@@ -24,7 +21,7 @@ const symbols = [
 ];
 
 export default function Workflow({ locale }) {
-  const { studio, nav } = messages[locale];
+  const { studio } = messages[locale];
   return <section id="process" className="rf-process" aria-labelledby="process-title">
     <div className="rf-head">
       <div>
@@ -49,12 +46,5 @@ export default function Workflow({ locale }) {
         </li>)}
       </ol>
     </div>
-    <section className="rf-team" aria-labelledby="team-title">
-      <h3 className="mono" id="team-title">{studio.team}</h3>
-      <div><strong>Heorhii Tarbieiev</strong><p>Founder · Product and Solution Engineer</p></div>
-      <div><strong>{provider.name}</strong><p>Co-Founder · Head of Design</p></div>
-      <BriefTrigger>{nav.contact} <ArrowUpRight /></BriefTrigger>
-      <p>{studio.operator} — {provider.name} · <a href={legalPath(locale, 'impressum')}>{legalUi[locale].impressum}</a></p>
-    </section>
   </section>;
 }
