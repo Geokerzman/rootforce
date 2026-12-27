@@ -8,6 +8,7 @@ import StructuredData from './StructuredData';
 import { blogPath, posts, journal } from '@/lib/blog';
 import { messages, localePath } from '@/lib/i18n';
 import { servicePath } from '@/lib/services';
+import { agencyPilot } from '@/lib/service-offers';
 import { blogStructuredData } from '@/lib/structured-data';
 import './Blog.css';
 
@@ -81,6 +82,7 @@ function Block({ block: { text, list, table, diagram }, locale, heading, number 
 
 function Article({ locale, post, ui, next, links }) {
   const service = messages[locale].studio.services.find(item => item.slug === post.service);
+  const pilot = post.slug === 'backend-outsourcing-agencies' ? agencyPilot[locale] : null;
   const toc = post.sections.map(({ heading }, i) => <a key={heading} href={'#s'+i}>{heading}</a>);
   const figures = post.sections.flatMap(({ blocks = [] }) => blocks.filter(block => block.diagram));
   return <article>
@@ -120,8 +122,8 @@ function Article({ locale, post, ui, next, links }) {
         <section className="journal-offer">
           <h2>{post.topic}</h2>
           <p>{post.prompt}</p>
-          <BriefTrigger className="button light">{ui.discuss} <ArrowUpRight /></BriefTrigger>
-          <a href={servicePath(locale, post.service)}>{ui.related} / {service.title} <ArrowUpRight /></a>
+          <BriefTrigger className="button light">{pilot?.action || ui.discuss} <ArrowUpRight /></BriefTrigger>
+          <a href={servicePath(locale, post.service) + (pilot ? '#backend-agencies' : '')}>{ui.related} / {pilot?.title || service.title} <ArrowUpRight /></a>
         </section>
         <a className="journal-next" href={blogPath(locale, next.slug)}><span className="mono">{ui.next} <ArrowUpRight /></span>{next.title}</a>
       </div>
@@ -135,7 +137,9 @@ export default function Blog({ locale, slug }) {
   const post = entries.find(item => item.slug === slug);
   const ui = journal[locale];
   const index = blogPath(locale);
-  return <Brief locale={locale} labels={t.brief} topic={post?.topic}>
+  const service = post?.slug === 'backend-outsourcing-agencies' ? agencyPilot[locale].title
+    : post && t.studio.services.find(item => item.slug === post.service)?.title;
+  return <Brief locale={locale} labels={t.brief} topic={post?.topic} service={service} repair={post?.service === 'ai-code-repair'}>
     <StructuredData data={blogStructuredData(locale, index, entries, post)} />
     <SiteHeader locale={locale} page={slug ? 'blog/'+slug : 'blog'} contactAction={<BriefTrigger className="nav-cta">{t.nav.contact} <ArrowUpRight /></BriefTrigger>} />
     <main className="journal">

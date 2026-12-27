@@ -191,3 +191,28 @@
 .service-page .service-contact .garden-copy { padding-inline: 6%; }
 .service-page .work-index-heading { padding-top: clamp(35px,6vw,90px); }
 .service-page .work-back { color: inherit; }
+
+.service-page .service-problem h2 { margin-bottom: 20px; }
+.service-page :is(h1, h2, h3, .button) { overflow-wrap: anywhere; }
+.service-guides { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 36px; margin-top: 30px; }
+.service-guides a { line-height: 1.6; text-decoration: underline; text-underline-offset: 5px; }
+.service-guides a:hover { color: #ff9b80; }
+.service-guides .button svg { flex-shrink: 0; }
+.agency-pilot, .repair-demo { margin-top: clamp(36px, 5vw, 72px); border-top: 1px solid #596066; padding-top: 32px; }
+.agency-pilot h2 { max-width: 860px; }
+.agency-pilot p, .repair-demo p { max-width: 78ch; color: #c4c5c8; font-size: 16px; line-height: 1.65; }
+.repair-demo h3 { margin: 0; font-size: clamp(24px, 2.4vw, 36px); letter-spacing: -.025em; }
+.demo-controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 16px; }
+.demo-controls button { border: 1px solid #76787c; border-radius: 30px; background: none; padding: 10px 16px; min-height: 44px; font-size: 15px; }
+.demo-controls button[aria-pressed=true] { background: #eeede8; border-color: #eeede8; color: var(--ink); }
+.demo-results { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; border: 1px solid #596066; background: #596066; }
+.demo-results > div { background: #202225; padding: clamp(16px, 2vw, 30px); }
+.demo-results .mono { color: #ffad98; text-transform: uppercase; }
+.demo-results strong { display: block; margin-top: 10px; font-size: clamp(20px, 2vw, 28px); font-weight: 450; }
+@media (max-width: 600px) {
+  .demo-results { grid-template-columns: 1fr; }
+  .service-page .service-hero .service-display-title { font-size: clamp(30px, 8.6vw, 44px); }
+  .service-page .service-hero { padding-top: 74px; }
+  .service-hero-grid { padding-top: 20px; }
+  .service-hero-lead { line-height: 1.55; }
+}

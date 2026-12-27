@@ -314,6 +314,7 @@
     }
   },
   "saas-security-checklist": {
+    "seoTitle": "15 security checks for an AI-built SaaS",
     "title": "15 security checks before launching an AI-built SaaS",
     "topic": "Security Audit",
     "description": "A launch checklist for founders covering tenant isolation, billing, secrets, backups and the evidence to request from your developer.",
@@ -961,6 +962,7 @@
     ]
   },
   "website-cost-germany": {
+    "seoTitle": "What does a business website cost in Germany?",
     "title": "How much does a business website cost in Germany?",
     "topic": "Website Launch",
     "description": "Compare €3,200 and €8,000 website budgets for the same German business. See what changes when you add a second language, CMS and migration.",
@@ -1068,6 +1070,7 @@
     ]
   },
   "ai-code-acceptance": {
+    "seoTitle": "How to review AI-generated code before handover",
     "title": "What to check before accepting an AI-generated codebase",
     "topic": "Technical Audit",
     "description": "Before signing off a software delivery, ask another developer to reproduce the release, check a business rule and document the remaining risks.",
@@ -1180,6 +1183,7 @@
     ]
   },
   "ai-project-handover": {
+    "seoTitle": "Handing over an AI project to a developer",
     "title": "How to hand over an AI-built project to a developer",
     "topic": "Engineering Takeover",
     "description": "Turn a prototype and a long AI chat into a usable handover. Prepare the working version, account inventory and a safe first release.",
@@ -1483,6 +1487,7 @@
     ]
   },
   "website-preparation": {
+    "seoTitle": "How to prepare for a new website",
     "title": "What should you prepare before ordering a website?",
     "topic": "Website preparation",
     "description": "A simple list for business owners. What you need before the first call with a studio, what can wait, and a form that writes the email for you.",
@@ -1690,6 +1695,7 @@
     ]
   },
   "freelancer-or-studio": {
+    "seoTitle": "Freelancer or studio for your website?",
     "title": "Should you hire a freelancer or a studio for your website?",
     "topic": "Choosing a contractor",
     "description": "How freelancers, studios and agencies differ, which one suits your project and how to check them before you pay. Includes a short quiz.",
@@ -1944,6 +1950,7 @@
     ]
   },
   "website-or-instagram": {
+    "seoTitle": "Does your business need a website or Instagram?",
     "title": "Do you need a website if your business is on Instagram?",
     "topic": "Website or social media",
     "description": "When Instagram is enough, when you lose customers without a website, and how to connect the two on a small budget. Includes a quick check.",
@@ -2113,6 +2120,7 @@
     ]
   },
   "diy-website-or-hire": {
+    "seoTitle": "Build your own website or hire a professional?",
     "title": "Should you build your website yourself or hire someone?",
     "topic": "DIY or hire",
     "description": "What your own time costs, when a website builder or AI is enough and when it is cheaper to hire a specialist from the start. With a calculator.",
@@ -2308,6 +2316,7 @@
     ]
   },
   "when-to-redesign": {
+    "seoTitle": "When is it time to redesign your website?",
     "title": "How do you know when your website needs a redesign?",
     "topic": "Website refresh",
     "description": "Eight signs of an outdated website, a 15-minute check on your phone, and how to tell whether you need a full redesign or just a few changes.",
@@ -2486,6 +2495,7 @@
     ]
   },
   "redesign-without-losing-google": {
+    "seoTitle": "Website redesign without losing Google rankings",
     "title": "How to redesign your website without losing your place on Google",
     "topic": "Redesign and search",
     "description": "Why visits drop after a redesign, what a redirect is and which list to give your contractor. Explained without technical jargon.",
@@ -3367,6 +3377,7 @@
     ]
   },
   "ai-website-fix": {
+    "seoTitle": "How to fix errors on an AI-built website",
     "title": "You built a website with AI and it has errors. What next?",
     "topic": "AI website repair",
     "description": "A plain guide for anyone who built a website with AI and got stuck. What to check yourself, how to describe the problem and when to call a specialist.",
@@ -3648,6 +3659,7 @@
     ]
   },
   "before-advertising": {
+    "seoTitle": "Website checks before you run ads",
     "title": "What should you check on your website before you advertise?",
     "topic": "Ready for advertising",
     "description": "A plain-language website check before Google Ads. What one enquiry can cost, what to fix first and how to avoid wasting your budget.",

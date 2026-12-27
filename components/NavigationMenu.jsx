@@ -10,7 +10,7 @@ export default function NavigationMenu({ label, children }) {
     const menu = menuRef.current;
 
     function closeOnClick(event) {
-      if (menu.open && (!menu.contains(event.target) || event.target.closest('a[href]'))) {
+      if (menu.open && (!menu.contains(event.target) || event.target.closest('a[href], button'))) {
         menu.open = false;
       }
     }

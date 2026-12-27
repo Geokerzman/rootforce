@@ -70,7 +70,20 @@ dialog { width: min(560px,94vw); max-height: 90dvh; padding: 0 clamp(24px,4vw,44
 dialog::before { content: '~/rootforce — brief'; display: block; margin: 0 calc(-1 * clamp(24px,4vw,44px)) 22px; padding: 10px 14px; background: var(--ink); color: var(--paper); font: 11px/1.5 var(--font-mono); letter-spacing: .06em; }
 dialog::backdrop { background: #0b0c0ed9; }
 dialog h2 { font-size: clamp(32px, 4vw, 44px); }
-dialog form { display: grid; gap: 16px; }
+html:has(#brief[open]) { overflow: hidden; }
+dialog form, dialog fieldset { display: grid; gap: 13px; min-width: 0; }
+dialog fieldset { margin: 0; border: 0; padding: 0; }
+dialog h2, dialog label { overflow-wrap: anywhere; }
+dialog input, dialog textarea { min-width: 0; }
+#brief-status:empty { display: none; }
+dialog { overscroll-behavior: contain; }
+@media (max-height: 820px), (max-width: 600px) {
+  #brief { padding-bottom: 20px; }
+  #brief::before { margin-bottom: 14px; }
+  #brief h2 { font-size: 30px; }
+  #brief form, #brief fieldset { gap: 10px; }
+  #brief input, #brief textarea { padding: 7px 0; }
+}
 dialog form > .mono::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 10px; background: var(--accent); }
 dialog p { margin: 0; line-height: 1.5; }
 dialog label { display: grid; gap: 4px; font: 11px/1.5 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: #545451; }

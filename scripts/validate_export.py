@@ -21,9 +21,15 @@ class Page(HTMLParser):
         self.icons = []
         self.robots = []
         self.meta = {}
+        self.ids = set()
+        self.brief_buttons = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if attrs.get('id'):
+            self.ids.add(attrs['id'])
+        if tag == 'button' and attrs.get('aria-controls') == 'brief':
+            self.brief_buttons.append(attrs)
         if tag == 'link' and attrs.get('hreflang'):
             self.alternates[attrs['hreflang']] = attrs.get('href')
         if tag == 'html':
@@ -73,7 +79,7 @@ def validate(directory):
     expected = set()
     posts = sorted(p.parent.name for p in (base / 'blog').glob('*/index.html'))
     require(len(posts) >= 12, 'Missing blog articles')
-    services = ('redesign', 'design', 'development', 'ai-code-repair', 'consulting')
+    services = ('redesign', 'design', 'development', 'ai-code-repair', 'ai-automation', 'consulting')
     for language, prefix in [('en', ''), ('de', 'de/'), ('ru', 'ru/')]:
         for suffix in ('', 'blog/', *(f'blog/{slug}/' for slug in posts), 'impressum/', 'datenschutz/', 'work/', 'work/albina-beauty-concept/', *(f'services/{s}/' for s in services)):
             path = base / prefix / suffix / 'index.html'
@@ -87,6 +93,18 @@ def validate(directory):
             require('rootforce' in html.lower(), f'Invalid page: {path}')
             require(not {'noindex', 'none'}.intersection(page.robots), f'Page blocked from indexing: {path}')
             require(page.icons == ['/favicon.ico', '/icon.svg'], f'Unexpected favicon URLs: {path}: {page.icons}')
+            if suffix.startswith('services/'):
+                require(any(button.get('id') == 'service-discuss' for button in page.brief_buttons), f'Missing direct enquiry button: {path}')
+                require(any('nav-cta' in button.get('class', '').split() for button in page.brief_buttons),
+                        f'Missing header enquiry button: {path}')
+            if suffix == 'services/ai-code-repair/':
+                for article in ('ai-website-fix', 'vibe-coding-repair-cost'):
+                    require(f'/{prefix}blog/{article}/' in page.resources, f'Missing repair guide {article}: {path}')
+            if suffix == 'services/development/':
+                require('backend-agencies' in page.ids, f'Missing agency section: {path}')
+            if suffix == 'blog/backend-outsourcing-agencies/':
+                require(f'/{prefix}services/development/#backend-agencies' in page.resources,
+                        f'Missing agency pilot link: {path}')
             if suffix.startswith('blog/'):
                 for lang, directory in [('en', ''), ('de', 'de/'), ('ru', 'ru/'), ('x-default', '')]:
                     require(page.alternates.get(lang) == f'https://rootforce.dev/{directory}{suffix}', f'Wrong alternate {lang}: {path}')

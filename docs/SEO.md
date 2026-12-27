@@ -26,6 +26,7 @@
 | `/services/design/` | website design, product UI/UX design, design from scratch | Webdesign, UI/UX-Design, Produktdesign | дизайн сайта с нуля, UI/UX-дизайн продукта |
 | `/services/development/` | app development, MVP development, web product development | App-Entwicklung, MVP-Entwicklung, Webprodukt-Entwicklung | разработка приложений, разработка MVP, веб-продукты |
 | `/services/ai-code-repair/` | fix AI-generated website, vibe coding bugs, AI code repair | KI-Website reparieren, Vibe-Coding-Fehler, KI-Code reparieren | исправить AI-сайт, ошибки вайбкодинга, доработка AI-кода |
+| `/services/ai-automation/` | AI integration, AI assistants, workflow automation | KI-Integration, KI-Assistenten, Automatisierung | интеграция ИИ, ИИ-ассистенты, автоматизация процессов |
 | `/services/consulting/` | design consulting, development consulting, startup consulting | Designberatung, Entwicklungsberatung, Startup-Beratung | консультации по дизайну, разработке, для стартапов |
 | Главная, `#advertising` | ad campaign setup, ad account setup | Werbekonten einrichten, Werbekampagnen einrichten | настройка рекламных кабинетов, настройка рекламы |
 

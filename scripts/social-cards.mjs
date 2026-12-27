@@ -6,6 +6,7 @@ export const cards = [
   ['services/design', 'design', 'Web & product/design', 'Web- &/Produktdesign', 'Дизайн сайтов/и продуктов'],
   ['services/development', 'code', 'Apps & web/products', 'Apps &/Webprodukte', 'Приложения/и веб-продукты'],
   ['services/ai-code-repair', 'repair', 'AI code repair', 'KI-Code/reparieren', 'Исправление/AI-кода'],
+  ['services/ai-automation', 'automation', 'AI integration/& automation', 'KI-Integration &/Automatisierung', 'Интеграция ИИ/и автоматизация'],
   ['services/consulting', 'consulting', 'Technical/consulting', 'Technische/Beratung', 'Технический/консалтинг'],
   ['work', 'design', 'Selected work', 'Projekte', 'Наши проекты'],
   ['work/albina-beauty-concept', 'redesign', 'Albina Beauty/Concept', 'Albina Beauty/Concept', 'Albina Beauty/Concept'],

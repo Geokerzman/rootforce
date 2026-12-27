@@ -1,6 +1,7 @@
 import ArrowUpRight from '@/components/ArrowUpRight';
 import { blogPath, journal } from '@/lib/blog';
 import Brand from '@/components/Brand';
+import { BriefTrigger } from '@/components/Brief';
 import HeaderState from '@/components/HeaderState';
 import LanguageSelect from '@/components/LanguageSelect';
 import NavigationMenu from '@/components/NavigationMenu';
@@ -49,7 +50,7 @@ export default function SiteHeader({ locale, service, document, page, contactAct
             <li><a href={`${home}#process`}>{t.nav.process}</a></li>
             <li><a href={workPath(locale)} aria-current={page === workPage ? 'page' : undefined}>{t.work.title}</a></li>
             <li><a href={blogPath(locale)} aria-current={page === 'blog' ? 'page' : undefined}>{journal[locale].title}</a></li>
-            <li><a href={service ? '#contact' : `${home}#contact`}>{t.nav.contact}</a></li>
+            <li>{service ? <BriefTrigger>{t.nav.contact}</BriefTrigger> : <a href={`${home}#contact`}>{t.nav.contact}</a>}</li>
           </ul>
           <p className="site-menu-label mono">{legal.navigation}</p>
           <ul aria-label={legal.navigation}>

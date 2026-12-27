@@ -314,6 +314,7 @@
     }
   },
   "saas-security-checklist": {
+    "seoTitle": "15 Sicherheitschecks für dein KI-SaaS",
     "title": "15 Sicherheitschecks vor dem Start deines KI-SaaS",
     "topic": "Sicherheitsaudit",
     "description": "Prüfliste für Mandantentrennung, Zahlungen, Zugangsdaten und Backups. Welche Nachweise du vor der Freigabe verlangen solltest.",
@@ -549,6 +550,7 @@
     ]
   },
   "traffic-without-enquiries": {
+    "seoTitle": "Website mit Besuchern, aber ohne Anfragen?",
     "title": "Warum deine Website Besucher hat, aber keine Anfragen bekommt",
     "topic": "Website-Redesign",
     "description": "Vom Suchbegriff bis zum Vertriebspostfach. So findest du heraus, ob ein Formularfehler, das Angebot oder die Seite selbst Anfragen kostet.",
@@ -1068,6 +1070,7 @@
     ]
   },
   "ai-code-acceptance": {
+    "seoTitle": "KI-Code vor der Abnahme prüfen",
     "title": "KI-generierten Code abnehmen – was solltest du prüfen?",
     "topic": "Technisches Audit",
     "description": "Vor der Abnahme eine Version unabhängig bauen lassen, eine wichtige Geschäftsregel testen und offene Risiken schriftlich festhalten.",
@@ -1483,6 +1486,7 @@
     ]
   },
   "website-preparation": {
+    "seoTitle": "Eine neue Website in Auftrag geben – Checkliste",
     "title": "Was solltest du vorbereiten, bevor du eine Website beauftragst?",
     "topic": "Website vorbereiten",
     "description": "Eine einfache Liste für Unternehmer. Was du vor dem ersten Gespräch brauchst, was warten kann und ein Formular, das die Anfrage für dich schreibt.",
@@ -1690,6 +1694,7 @@
     ]
   },
   "freelancer-or-studio": {
+    "seoTitle": "Freelancer oder Studio für deine Website?",
     "title": "Freelancer oder Studio: Wer soll deine Website erstellen?",
     "topic": "Dienstleister auswählen",
     "description": "Worin sich Freelancer, Studio und Agentur unterscheiden, wer zu deinem Projekt passt und wie du ihn vor der Zahlung prüfst. Mit kurzem Test.",
@@ -1944,6 +1949,7 @@
     ]
   },
   "website-or-instagram": {
+    "seoTitle": "Eigene Website trotz Instagram?",
     "title": "Brauchst du eine Website, wenn du Instagram hast?",
     "topic": "Website oder Social Media",
     "description": "Wann Instagram genügt, wann dir ohne Website Kunden entgehen und wie du beides günstig verbindest. Mit einem kurzen Check für dein Geschäft.",
@@ -2308,6 +2314,7 @@
     ]
   },
   "when-to-redesign": {
+    "seoTitle": "Wann braucht deine Website ein Redesign?",
     "title": "Woran erkennst du, dass deine Website ein Redesign braucht?",
     "topic": "Website erneuern",
     "description": "Acht Zeichen einer veralteten Website, ein 15-Minuten-Test am Handy und die Antwort, ob ein paar Änderungen reichen oder ein Redesign nötig ist.",
@@ -2486,6 +2493,7 @@
     ]
   },
   "redesign-without-losing-google": {
+    "seoTitle": "Website-Relaunch ohne Rankingverlust bei Google",
     "title": "Website erneuern, ohne bei Google zu verschwinden",
     "topic": "Redesign und Google",
     "description": "Warum nach einem Redesign Besucher fehlen, was eine Weiterleitung ist und welche Liste dein Dienstleister braucht. Ohne Fachbegriffe erklärt.",
@@ -3140,6 +3148,7 @@
     ]
   },
   "developer-disappeared": {
+    "seoTitle": "Webentwickler nicht erreichbar – was tun?",
     "title": "Dein Webentwickler meldet sich nicht mehr. Was nun?",
     "topic": "Projekt retten",
     "description": "Ein Plan für die ersten Tage, wenn dein Entwickler nicht mehr antwortet. Wie du Domain und Zugänge zurückholst, was du sicherst und wie es weitergeht.",
@@ -3648,6 +3657,7 @@
     ]
   },
   "before-advertising": {
+    "seoTitle": "Website prüfen, bevor du Werbung schaltest",
     "title": "Was solltest du auf deiner Website prüfen, bevor du wirbst?",
     "topic": "Bereit für Werbung",
     "description": "Der Website-Check vor Google Ads in einfachen Worten. Was eine Anfrage kosten kann, was du zuerst reparierst und wie du kein Budget verschwendest.",

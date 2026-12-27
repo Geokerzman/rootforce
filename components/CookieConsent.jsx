@@ -39,7 +39,6 @@ export default function CookieConsent({ locale, privacy }) {
       const current = readConsent();
       if (current !== 'preferences') forgetMotion();
       setChoice(current);
-      setOpen(!current && location.hash !== '#cookies');
     }
     sync();
     window.addEventListener('pageshow', sync);
@@ -49,7 +48,7 @@ export default function CookieConsent({ locale, privacy }) {
   function close() {
     setOpen(false);
     setError(false);
-    if (choice) trigger.current.focus({ preventScroll: true });
+    trigger.current.focus({ preventScroll: true });
   }
 
   function select(next) {

@@ -1,6 +1,7 @@
 import ArrowUpRight from '@/components/ArrowUpRight';
 import AsciiMark from '@/components/AsciiMark';
 import AsciiObject, { Terrain } from '@/components/AsciiObject';
+import Workflow from '@/components/Workflow';
 import MotionControl from '@/components/MotionControl';
 import Brief, { BriefTrigger } from '@/components/Brief';
 import './Landing.css';
@@ -20,11 +21,6 @@ function Lines({ lines }) {
 
 export default function Landing({ locale }) {
   const t = messages[locale];
-  const steps = t.studio.steps.map(step => {
-    const [number, name] = step.title.split(' / ');
-    return { ...step, number, name };
-  });
-
   return <Brief labels={t.brief} locale={locale}>
     <StructuredData data={homeStructuredData(locale)} />
     <SiteHeader locale={locale} contactAction={
@@ -88,30 +84,14 @@ export default function Landing({ locale }) {
         </div>
       </section>
 
-      <section id="process" className="rf-process" aria-labelledby="process-title">
-        <div className="rf-head">
-          <div><p className="rf-label-inline mono">{t.studio.processLabel}</p><h2 id="process-title"><Lines lines={t.studio.processTitle} /></h2></div>
-          <p className="rf-head-copy"><Lines lines={t.studio.lead} /></p>
-        </div>
-        <div className="rf-diagram">
-          <div className="rf-diagram-bar mono" aria-hidden="true"><span>FIG. 02 — {t.studio.processLabel}</span><span>{t.hero.journey}</span></div>
-          <ol>
-            {steps.map(step => <li key={step.title}>
-              <span className="mono rf-node-number">{step.number}</span>
-              <span className="rf-node mono">{step.name}</span>
-              <p>{step.description}</p>
-            </li>)}
-          </ol>
-          <span className="rf-loop mono">{t.studio.loop}</span>
-        </div>
-      </section>
+      <Workflow locale={locale} />
 
       <section className="rf-principle">
         <Terrain className="rf-principle-terrain" />
         <div className="rf-principle-copy">
           <p className="rf-label-inline mono">{t.hero.motto}</p>
           <p className="rf-principle-text">{t.studio.outro[0]} <span>{t.studio.outro[1]}</span></p>
-          <a href="#contact" className="rf-principle-link mono">{t.studio.cta} <ArrowUpRight /></a>
+          <BriefTrigger className="rf-principle-link mono">{t.studio.cta} <ArrowUpRight /></BriefTrigger>
         </div>
       </section>
 
@@ -135,7 +115,7 @@ export default function Landing({ locale }) {
             <p className="mono rf-label-inline">{t.brief.eyebrow}</p>
             <p className="rf-brief-title">{t.brief.title}</p>
             <ol className="rf-brief-fields">
-              {[t.brief.project, t.brief.email, t.brief.idea].map((field, index) => <li key={field}><span className="mono">{String(index + 1).padStart(2, '0')}</span>{field}</li>)}
+              {[t.brief.email, t.brief.idea].map((field, index) => <li key={field}><span className="mono">{String(index + 1).padStart(2, '0')}</span>{field}</li>)}
             </ol>
             <BriefTrigger className="button dark" id="brief-open">{t.brief.open} <ArrowUpRight /></BriefTrigger>
           </div>
