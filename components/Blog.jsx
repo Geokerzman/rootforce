@@ -15,6 +15,11 @@ function Plate({ post, eager }) {
   return <img className="plate" width="1200" height="630" src={post.image} alt="" loading={eager ? 'eager' : 'lazy'} />;
 }
 
+function ReadingTime({ locale, minutes }) {
+  const unit = { en: 'min read', de: 'Min. Lesezeit', ru: 'мин чтения' }[locale];
+  return <time dateTime={`PT${minutes}M`}>{minutes} {unit}</time>;
+}
+
 function Index({ locale, entries, ui }) {
   return <>
     <div className="journal-mast">
@@ -25,7 +30,7 @@ function Index({ locale, entries, ui }) {
       <a className="journal-card" key={item.slug} href={blogPath(locale, item.slug)}>
         <Plate post={item} eager={i === 0} />
         <div>
-          <span className="mono">{item.number} / {item.topic} <ArrowUpRight /></span>
+          <span className="mono"><span>{item.number} / {item.topic} · <ReadingTime locale={locale} minutes={item.minutes} /></span><ArrowUpRight /></span>
           <h2>{item.title}</h2>
           <p>{item.description}</p>
         </div>
@@ -83,7 +88,7 @@ function Article({ locale, post, ui, next, links }) {
       <div>
         <span className="mono">[ {post.number} ] / {post.topic}</span>
         <h1>{post.title}</h1>
-        <div className="mono">rootforce · <time dateTime={post.date}>{new Date(post.date).toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC' })}</time></div>
+        <div className="mono">rootforce · <time dateTime={post.date}>{new Date(post.date).toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC' })}</time> · <ReadingTime locale={locale} minutes={post.minutes} /></div>
       </div>
       <Plate post={post} eager />
     </header>
@@ -107,8 +112,9 @@ function Article({ locale, post, ui, next, links }) {
             {diagram && <ArticleFigure diagram={diagram} locale={locale} number={post.number} />}
           </section>
         )}
-        {links.length > 0 && <section className="journal-links">
+        {(post.reference || links.length > 0) && <section className="journal-links">
           <h2>{ui.more}</h2>
+          {post.reference && <a href={post.reference.url}>{post.reference.label} <ArrowUpRight /></a>}
           {links.map(item => <a key={item.slug} href={blogPath(locale, item.slug)}>{item.title} <ArrowUpRight /></a>)}
         </section>}
         <section className="journal-offer">

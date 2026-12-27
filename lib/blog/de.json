@@ -3,14 +3,15 @@
     "title": "Warum deine KI-App im Livebetrieb ausfällt",
     "topic": "KI-Projekt retten",
     "description": "Bezahlt und trotzdem ausgesperrt? So lässt sich der Fehler zwischen Checkout und Freischaltung eingrenzen, bevor du eine Neuentwicklung beauftragst.",
-    "answer": "Bei der Vorführung schließt eine Person den Kauf einmal ab. Im Betrieb kommen Bestätigungen verspätet oder doppelt an. Manchmal schließt der Käufer einfach den Tab. Genau an diesen Stellen lohnt sich die Fehlersuche.",
+    "answer": "Der Kunde hat die Quittung, du hast das Geld und die App bietet ihm denselben Kurs noch einmal zum Kauf an. Gestern lief bei der Vorführung alles glatt. Wo ist die Bestellung zwischen Zahlung und erster Unterrichtsstunde hängen geblieben?",
     "prompt": "Beschreibe den betroffenen Vorgang, das Ausmaß und den letzten erfolgreichen Versuch. Bitte ohne Kundendaten oder Passwörter.",
     "sections": [
       {
         "heading": "Die Zahlung ist da, der Kurs bleibt gesperrt",
         "paragraphs": [
           "Eine Kursplattform schaltet Lektionen frei, sobald der Käufer vom Zahlungsanbieter zurückkehrt. In der Demo klappt das immer. Wer auf dem Handy bezahlt und danach den Browser schließt, wartet dagegen vergeblich auf den Zugang.",
-          "Lass eine einzelne Bestellung verfolgen. Hat der Anbieter die Zahlung bestätigt? Steht die Bestellung in deiner Datenbank? Liegt für genau dieses Konto eine Kursberechtigung vor? Fehlt der letzte Schritt, hilft auch eine zweite Bestätigungsmail wenig."
+          "Lass eine einzelne Bestellung verfolgen. Hat der Anbieter die Zahlung bestätigt? Steht die Bestellung in deiner Datenbank? Liegt für genau dieses Konto eine Kursberechtigung vor? Fehlt der letzte Schritt, hilft auch eine zweite Bestätigungsmail wenig.",
+          "Welche Rolle spielt die KI dabei? Am Montag bittest du den Baukasten, nach der Zahlung die erste Lektion zu öffnen. Am Mittwoch kommt der Kauf als Geschenk dazu. In der ersten Version waren Käufer und Teilnehmer dieselbe Person. Jetzt sind es zwei. Beide Seiten können tadellos aussehen, während sich nach wie vor die zahlende Person im Kurs wiederfindet. Schau dir die letzte Ergänzung an. Welche frühere Annahme gilt seitdem nicht mehr?"
         ],
         "list": [],
         "diagram": {
@@ -35,7 +36,17 @@
       {
         "heading": "Was passiert bei doppelter Zustellung?",
         "paragraphs": [
-          "Stripe kann dieselbe Benachrichtigung mehrfach zustellen. Der Server muss die Zahlung prüfen und die Leistung pro Kauf genau einmal buchen. Das lässt sich mit einem Testkauf über 50 Guthabenpunkte zeigen. Nach erneuter Zustellung müssen immer noch 50 Punkte im Konto stehen."
+          "Stripe kann dieselbe Benachrichtigung mehrfach zustellen. Der Server muss die Zahlung prüfen und die Leistung pro Kauf genau einmal buchen. Das lässt sich mit einem Testkauf über 50 Guthabenpunkte zeigen. Nach erneuter Zustellung müssen immer noch 50 Punkte im Konto stehen.",
+          "Gib vor der zweiten Meldung sieben Guthabeneinheiten aus. Jetzt müssen 43 übrig bleiben. Setzt die App den Stand bei jeder Meldung einfach auf 50, besteht sie den ersten Test und macht beim zweiten den Verbrauch rückgängig. Kaufe anschließend ein weiteres Paket mit demselben Konto. Jetzt solltest du 93 Einheiten haben. So merkst du auch, ob die App einen zweiten Kauf desselben Produkts irrtümlich als Duplikat behandelt."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was sieht der Käufer in der Zwischenzeit?",
+        "paragraphs": [
+          "Zurück zur Kursteilnehmerin. Sie öffnet die Kursseite erneut, sieht „Jetzt kaufen“ und zahlt ein zweites Mal. Damit hast du zwei echte Käufe. Der Schutz vor doppelten Benachrichtigungen kann diese zweite Zahlung nicht verhindern.",
+          "Gib den beiden Phasen der Bestellung eigene Meldungen. Solange der Zahlungsdienst den Vorgang bearbeitet, passt „Wir prüfen die Zahlung für Bestellung 184. Status aktualisieren“. Steht die Zahlung fest, wechsle zu „Zahlung eingegangen. Wir schalten deinen Kurs frei“. Nenne eine Wartezeit und eine Kontaktmöglichkeit für den Fall, dass es länger dauert.",
+          "Spiele auch den ungünstigen Ausgang durch. Die Bank lehnt die Zahlung schließlich ab. Eine Stunde später kommt die Teilnehmerin zurück. Jetzt braucht sie den Bezahlknopf wieder. Ein endloses „Bitte warten“ kostet die Schule einen Verkauf."
         ],
         "list": []
       },
@@ -83,11 +94,17 @@
       {
         "heading": "Was gehört ins Angebot?",
         "paragraphs": [
-          "Lass die Korrektur bestehender Buchungen und die dauerhafte Fehlerbehebung getrennt ausweisen. Zur Abnahme gehören ein Abgleich der offenen Fälle, ein wiederholbarer Test mit geschlossenem Tab und eine Meldung, wenn künftig eine bezahlte Bestellung ohne Freischaltung bleibt."
+          "Lass die Korrektur bestehender Buchungen und die dauerhafte Fehlerbehebung getrennt ausweisen. Zur Abnahme gehören ein Abgleich der offenen Fälle, ein wiederholbarer Test mit geschlossenem Tab und eine Meldung, wenn künftig eine bezahlte Bestellung ohne Freischaltung bleibt.",
+          "Spielt die Alarmierung durch. Die Schule verspricht Zugang innerhalb von zehn Minuten. Um 19 Uhr ist die Zahlung bestätigt. Um 19.10 Uhr fehlt die Einschreibung immer noch. Wer sieht am Freitagabend die Nummer der offenen Bestellung? Kann die Person vor Unterrichtsbeginn um 19.30 Uhr helfen? Probiert das nach Absprache mit dem Bereitschaftsdienst mit einem Testkauf aus.",
+          "Lass dir zum Schluss zeigen, wo im Projekt der Test für diesen Fehler liegt. Wenn jemand demnächst per KI einen Rabattcode in den Bezahlvorgang einbaut, sollte das Team den Kauf mit geschlossenem Tab in wenigen Minuten erneut prüfen können."
         ],
         "list": []
       }
-    ]
+    ],
+    "reference": {
+      "url": "https://docs.stripe.com/checkout/fulfillment",
+      "label": "Stripe — Bestellungen nach der Zahlung erfüllen"
+    }
   },
   "vibe-coding-repair-cost": {
     "title": "Was kostet die Reparatur einer Vibe-Coding-App?",
@@ -100,14 +117,15 @@
         "heading": "Was bringen sechs Stunden Analyse?",
         "paragraphs": [
           "Eine Terminbuchung vergibt denselben Platz gelegentlich zweimal. Im Beispiel braucht der Entwickler zwei Stunden für die Testumgebung, zwei für zwei zeitgleiche Buchungen und zwei, um den Speichervorgang nachzuvollziehen und Lösungswege festzuhalten. Bleibt die Ursache unklar, steht an dieser Stelle eine Entscheidung an.",
-          "Zur Einordnung nennt der Freelancer-Kompass 2026 im Schnitt 103 € pro Stunde. Das konkrete Angebot einer Fachkraft kann deutlich abweichen."
+          "Was du mitbringst, entscheidet mit darüber, wie weit ihr in den ersten beiden Stunden kommt. „Manchmal haben wir doppelte Termine“ lässt vieles offen. Hilfreich sind zwei anonymisierte Buchungsnummern, die Ortszeit des Salons, die Uhrzeiten aus den Bestätigungen und ein Hinweis darauf, wer die Termine eingetragen hat. Hat der Empfang eine Buchung telefonisch angenommen, gehört dessen Kalender von Anfang an zur Prüfung."
         ],
         "list": []
       },
       {
         "heading": "Wie kommen die weiteren 1.800 € zustande?",
         "paragraphs": [
-          "Bei einem Kalender und einer zentralen Buchungsfunktion könnten acht Stunden für die Korrektur anfallen, sechs für parallele Buchungen und Stornotests sowie vier für die Veröffentlichung und Kontrolle. Wer bereits doppelt gebuchte Kunden anruft, sollte ebenfalls feststehen."
+          "Bei einem Kalender und einer zentralen Buchungsfunktion könnten acht Stunden für die Korrektur anfallen, sechs für parallele Buchungen und Stornotests sowie vier für die Veröffentlichung und Kontrolle. Wer bereits doppelt gebuchte Kunden anruft, sollte ebenfalls feststehen.",
+          "Vereinbart vor Beginn der Abrechnung, wie ihr mit neuen Versionen aus dem Baukasten umgeht. Sammelt Wünsche auf einer eigenen Liste, während die Entwicklerin den Fehler nachstellt. Sonst bezahlt ihr womöglich einen halben Tag für einen Stand, den eine Chatänderung mittags ersetzt. Muss eine dringende Änderung sein, haltet den Zeitpunkt der Veröffentlichung fest und informiert die Entwicklerin. So lassen sich die Ergebnisse im Bericht der richtigen Version zuordnen."
         ],
         "list": [],
         "diagram": {
@@ -162,6 +180,15 @@
         ]
       },
       {
+        "heading": "Wann kostet die tägliche Kontrolle mehr als die Reparatur?",
+        "paragraphs": [
+          "Nehmen wir einen Salon, in dem der Empfang täglich 20 Minuten lang Termine abgleicht. In 24 Arbeitstagen kommen acht Stunden zusammen. Kostet eine Arbeitsstunde den Betrieb 25 €, macht das 200 € im Monat. Nach der Diagnose dauert es also neun Monate, bis sich die übrigen 1.800 € allein durch die gewonnene Arbeitszeit bezahlt machen.",
+          "Diese Rechnung ist optimistisch, falls ein Teil der Kontrollen bleibt. Andererseits fehlt die Zeit, in der wegen Terminproblemen Stühle leer bleiben. Schau dir die letzten vier Wochen an. Wie viele Termine sind wirklich entfallen? Zähle einen auf morgen verschobenen Haarschnitt getrennt von einem Kunden, der nie wiederkam.",
+          "Daraus ergibt sich ein sinnvoller Auftragsumfang. Ein Salon, der in drei Monaten das Buchungssystem wechselt, kann eine kleine Korrektur bestellen und weiter täglich prüfen. Wer bald eine zweite Filiale an denselben Kalender anschließt, sollte mit beiden Standorten rechnen."
+        ],
+        "list": []
+      },
+      {
         "heading": "Wenn das Budget nur für die Diagnose reicht",
         "paragraphs": [
           "Vereinbare das Format vor Beginn. Ein anderer Entwickler sollte mit dem Bericht ohne Rücksprache weiterarbeiten können. Dazu gehören die geprüfte Version, die einzelnen Schritte, die Sicherheit der Diagnose und offene Fragen. Trat der Fehler in sechs Stunden nie auf, lass dir erklären, welche Beobachtungen beim nächsten Vorfall helfen würden.",
@@ -172,7 +199,8 @@
       {
         "heading": "Wann muss neu kalkuliert werden?",
         "paragraphs": [
-          "Trägt das Team Termine zusätzlich in einen externen Kalender ein, braucht es eine Regel für widersprüchliche Einträge. Kläre zuerst, welcher Kalender Vorrang hat. Lass dir die Diagnose schriftlich geben, damit auch ein anderer Entwickler darauf aufbauen kann."
+          "Angenommen, die Website funktioniert einwandfrei und der zweite Termin stammt aus einem externen Kalender am Empfang. Von der ursprünglichen Schätzung bleiben 1.800 € übrig. Für eine Korrektur an der Website gibt es jetzt wenig Anlass. Klärt zuerst, wo das Team freie Termine nachschlagen soll und was bei einem Ausfall dieses Kalenders passiert.",
+          "Vielleicht kommt ihr einen Monat lang mit einer einfachen Regel aus. Der Empfang trägt telefonische Buchungen über dasselbe Formular ein wie die Kunden. Probiert das eine ganze Schicht lang aus. Manche Anrufer geben keine E-Mail-Adresse an, das Formular verlangt aber eine. Jetzt könnt ihr eine Buchungsoption für das Personal kalkulieren lassen und die Kosten mit einem Abgleich beider Kalender vergleichen."
         ],
         "list": []
       }
@@ -182,14 +210,15 @@
     "title": "Ist deine Lovable-App bereit für echte Kunden?",
     "topic": "Prüfung vor dem Launch",
     "description": "Zwei fiktive Firmen, ein gleichnamiges Projekt und ein Passwort-Reset zeigen, wo es vor dem ersten zahlenden Kunden noch hakt.",
-    "answer": "Lade zahlende Kunden ein, wenn zwei Firmen unabhängig arbeiten können, die Kontowiederherstellung funktioniert und eine zweite Person eine Korrektur veröffentlichen kann.",
+    "answer": "Stell dir vor, du hast direkt nach dem Start einen Tag frei. Kann der erste Kunde ohne dich einen Kollegen einladen, sein Konto wiederherstellen und Hilfe bekommen? Spiel den Tag vor dem ersten Verkauf mit zwei Testfirmen durch.",
     "prompt": "Welche Dateien laden Kunden hoch? Welche Rollen gibt es? Wofür bezahlen sie? Daraus lässt sich eine konkrete Prüfung vor dem Start ableiten.",
     "sections": [
       {
         "heading": "Ein Montag mit zwei Firmen",
         "paragraphs": [
           "Lege in der Testumgebung zwei Firmen mit je einem Projekt namens Mai an. Hinterlege bei einer Firma eine Musterrechnung. Lass einen Kollegen die Organisation wechseln, nach Mai suchen und die Treffer exportieren. In jede Datei gehören ausschließlich die jeweils freigegebenen Datensätze.",
-          "Bei Supabase gehören die Zugriffsregeln für Datenbankzeilen und Dateien auf den Prüfstand. Die Sicherheitsprüfungen von Lovable helfen beim Einstieg. Ob ein externer Mitarbeiter Rechnungen sehen darf, entscheidet dein Unternehmen."
+          "Bei Supabase gehören die Zugriffsregeln für Datenbankzeilen und Dateien auf den Prüfstand. Die Sicherheitsprüfungen von Lovable helfen beim Einstieg. Ob ein externer Mitarbeiter Rechnungen sehen darf, entscheidet dein Unternehmen.",
+          "Gib jedem Projekt einen unverwechselbaren Eintrag. Bei der Druckerei steht „Auflage 400“, beim Café „Essen für 12 Gäste“. Bitte deine Kollegin, vor dem Eintragen einer Ausgabe laut zu sagen, in welcher Firma sie gerade arbeitet. Selbst wenn der Server alle Daten sauber trennt, kann eine Rechnung des Cafés bei der Druckerei landen, wenn Mitglieder beider Teams die aktive Firma auf dem Bildschirm nicht erkennen."
         ],
         "list": [],
         "diagram": {
@@ -252,6 +281,16 @@
         ]
       },
       {
+        "heading": "Lass die erste Firma morgen wiederkommen",
+        "paragraphs": [
+          "Gemeinsam habt ihr eine Tabelle importiert, einen Kollegen eingeladen und einen ansehnlichen Bericht erstellt. Am nächsten Morgen schickt die Buchhaltung eine korrigierte Tabelle. Ein Eintrag ist neu, ein Betrag hat sich geändert, die übrigen 48 Zeilen sind gleich geblieben. Was soll der Kunde jetzt tun?",
+          "Frag nach, bevor er auf „Hochladen“ klickt. Vielleicht erwartet er, dass die App die gestrigen Zahlen vollständig ersetzt. Du hast den Import so gebaut, dass er alle Zeilen anhängt. Bei einer Vorführung mit leerer Datenbank liefern beide Varianten dasselbe Ergebnis.",
+          "Erstelle ein Beispiel mit drei Zeilen und schreibe auf, was beim zweiten Import herauskommen soll. Falls sich Einträge noch nicht automatisch aktualisieren lassen, zeige die manuelle Korrektur und den Namen der zuletzt geladenen Datei. Dann ist der Kunde allein dran. Gelingt die Korrektur problemlos und stimmen Zeilenzahl und Endsumme, kann das automatische Aktualisieren bis zur nächsten Version warten.",
+          "Gerade bei einer Anwendung, die man einmal im Monat öffnet, lohnt sich dieser zweite Besuch. Hebe das Beispiel auf und wiederhole es eine Woche später ohne Anleitung. Bis dahin hast du selbst einige Feinheiten der Bedienung vergessen."
+        ],
+        "list": []
+      },
+      {
         "heading": "Vom Gratiszugang zum Abo",
         "paragraphs": [
           "Lege in einer Testfirma mehrere Dokumente an und wechsle den Tarif. Nach einem Wechsel in einen kleineren Tarif besitzt der Kunde eventuell mehr Projekte als erlaubt. Darf er alte Daten weiterhin lesen und exportieren? Welche Änderungen bleiben möglich? Wer sieht die Zahlungsaufforderung?",
@@ -262,11 +301,17 @@
       {
         "heading": "Wer spielt morgen eine Korrektur ein?",
         "paragraphs": [
-          "Prüfe, ob die Firma das Projekt und das angebundene GitHub-Repository kontrolliert. Eine zweite Person sollte eine harmlose Änderung im Testsystem veröffentlichen und zurücknehmen können. Sieht eine Firma Daten der anderen, muss der Start warten. Ein Tippfehler in der Begrüßung hat weniger Gewicht."
+          "Prüfe, ob die Firma das Projekt und das angebundene GitHub-Repository kontrolliert. Eine zweite Person sollte eine harmlose Änderung im Testsystem veröffentlichen und zurücknehmen können. Sieht eine Firma Daten der anderen, muss der Start warten. Ein Tippfehler in der Begrüßung hat weniger Gewicht.",
+          "Hinterlege eine kurze Anleitung für die Veröffentlichung. Dazu gehören die Adresse, die Kunden aufrufen, der Speicherort der aktuellen Version und eine Kontrolle mit einem normalen Konto. Erscheint der geänderte Text nur im Editor, geht die Veröffentlichung bis zur Kundendomain gemeinsam durch.",
+          "Nenne den ersten Firmen feste Supportzeiten und eine direkte Ansprechperson. Zähle nach der ersten Woche, wie oft der Ersteller selbst eingreifen musste. Geht diese Fälle vor der nächsten Einladungsrunde durch."
         ],
         "list": []
       }
-    ]
+    ],
+    "reference": {
+      "url": "https://docs.lovable.dev/features/security",
+      "label": "Lovable — integrierte Sicherheitsprüfungen"
+    }
   },
   "saas-security-checklist": {
     "title": "15 Sicherheitschecks vor dem Start deines KI-SaaS",
@@ -277,7 +322,9 @@
     "sections": [
       {
         "heading": "Konten und Mandanten",
-        "paragraphs": [],
+        "paragraphs": [
+          "Beginne mit einem Dokument, bei dem ein Kunde genau überlegt, wem er es anvertraut. Für eine Buchhaltungssoftware eignet sich eine Gehaltsliste mit erfundenen Namen. Wer lädt sie hoch, wer prüft sie und wem reicht die Gesamtsumme? Geben Gründerin und Entwickler unterschiedliche Antworten, gibt es schon vor dem ersten Test Klärungsbedarf."
+        ],
         "list": [
           "Halte die Rechte von Inhabern, Mitarbeitern und Gästen fest.",
           "Prüfe, ob der Server privilegierte Aktionen nur Berechtigten erlaubt.",
@@ -288,7 +335,9 @@
       },
       {
         "heading": "Daten und Zahlungen",
-        "paragraphs": [],
+        "paragraphs": [
+          "Verfolge, wo Angaben aus der Liste noch auftauchen. Für die Bestätigung per E-Mail reichen vielleicht der Abrechnungsmonat und der Firmenname. Will das Team zur Orientierung die ersten fünf Zeilen mitschicken, prüft erneut den Empfängerkreis. An dieselbe Adresse gehen womöglich die Rechnungen fürs Abo und das ganze Büro liest mit."
+        ],
         "list": [
           "Halte geheime Serverzugänge aus dem Browsercode heraus.",
           "Trenne Testschlüssel von echten Zahlungszugängen.",
@@ -299,7 +348,9 @@
       },
       {
         "heading": "Betrieb",
-        "paragraphs": [],
+        "paragraphs": [
+          "Denk an die letzte Funktion, die du im KI-Chat ergänzt hast. Falls es ein Dokumentenupload war, wer behält jetzt den Speicherplatz im Blick und weiß, wie sich eine Datei aus der Sicherung zurückholen lässt? Auch das gehört zur Verantwortung für die Funktion."
+        ],
         "list": [
           "Verlange Mehrfaktorauthentifizierung für die Produktionsadministration.",
           "Benenne eine Person für Sicherheitsmeldungen zu Abhängigkeiten und deren Behebung.",
@@ -325,6 +376,16 @@
           ],
           "footer": "Zwei Ausgaben prüfen"
         }
+      },
+      {
+        "heading": "Eine Wiederherstellung am Beispiel eines Vormittags",
+        "paragraphs": [
+          "Die Sicherung stammt von 9 Uhr. Um 9.15 Uhr lädt die Buchhalterin die Gehaltsliste hoch, um 9.40 Uhr gibt der Geschäftsführer sie frei. Um 10 Uhr entdeckt das Team einen Fehler und stellt probeweise den Stand von neun Uhr wieder her. Was kannst du der Buchhalterin jetzt zusagen?",
+          "Suche zuerst ein Dokument von gestern. Öffne den Anhang, vergleiche die Summe mit dem Kontrollwert und prüfe, wer ihn sehen darf. Der Dateiname kann im Verzeichnis stehen, während der Inhalt in einem anderen Speicher liegt. Halte fest, wie lange es dauert, bis die Buchhalterin weiterarbeiten kann.",
+          "Jetzt zur Gehaltsliste von heute Morgen. Dass sie in der Sicherung von neun Uhr fehlt, ist zu erwarten. Schwieriger ist die Frage, wer die Vorgänge seit der Sicherung ermittelt, einen erneuten Upload anfordert und dem Geschäftsführer sagt, dass er die Liste nochmals freigeben muss.",
+          "Halte zwei Zahlen getrennt fest. In diesem Beispiel steht eine Stunde an Änderungen auf dem Spiel. Wie lange es bis zur Wiederaufnahme der Arbeit dauert, zeigt erst die Übung. Kann der Kunde einen halben Tag warten, aber keinen einzigen Vorgang wiederholen, löst ein schnellerer Serverstart nur einen Teil des Problems."
+        ],
+        "list": []
       },
       {
         "heading": "Wie viel wurde tatsächlich geprüft?",
@@ -374,23 +435,30 @@
       {
         "heading": "Was gehört in den Prüfbericht?",
         "paragraphs": [
-          "Verlange ein anonymisiertes Beispiel eines Befunds samt Nachprüfung und verbleibendem Risiko. Vereinbare vorab, welche Anforderungen des OWASP ASVS geprüft werden. Die Liste allein ist kein Sicherheitszertifikat."
+          "Verlange ein anonymisiertes Beispiel eines Befunds samt Nachprüfung und verbleibendem Risiko. Vereinbare vorab, welche Anforderungen des OWASP ASVS geprüft werden. Die Liste allein ist kein Sicherheitszertifikat.",
+          "Ergänze einen kurzen Hinweis für die nächste Version. Bei geänderten Rollen nehmt ihr die Gehaltsliste und die vereinbarten Rechte wieder zur Hand. Bei einem neuen Maildienst prüft ihr Nachrichteninhalt und Empfängerkreis. Legt fest, wer die Prüfliste selbst ergänzt, wenn neue Funktionen hinzukommen."
         ],
         "list": []
       }
-    ]
+    ],
+    "reference": {
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "label": "OWASP ASVS — Anforderungen an die Sicherheitsprüfung von Anwendungen"
+    }
   },
   "refactor-or-rebuild": {
     "title": "KI-Code überarbeiten oder neu entwickeln?",
     "topic": "KI-Code reparieren",
     "description": "An einer Teilerstattung lässt sich prüfen, ob sich ein Refactoring lohnt und welche Kosten ein Neuaufbau oft auslässt.",
-    "answer": "Refactoring lohnt sich, wenn das gewünschte Verhalten klar ist, sich mit einem Test absichern lässt und ein Teil unabhängig geändert werden kann. Passt das Geschäftsmodell kaum noch in die Datenstruktur, lohnt ein Vergleich mit einem Ersatz.",
+    "answer": "Wegen eines Cents zu viel im Bericht soll der ganze Shop neu gebaut werden. Kläre zuerst, ob sich die Berechnung einzeln korrigieren lässt und ob der Shop die nötigen Zahlen gespeichert hat. Davon hängt ab, wie viel ihr tatsächlich ersetzen müsst.",
     "prompt": "Nenne eine Änderung, die regelmäßig eine andere Funktion beeinträchtigt. Wir vergleichen die Reparatur mit dem Austausch des betroffenen Moduls.",
     "sections": [
       {
         "heading": "Ein Cent Unterschied",
         "paragraphs": [
-          "Ein Shop berechnet Erstattungen an der Kasse, in der Verwaltung und im Tagesbericht. Eine Ansicht weicht um einen Cent ab. Bezahle zuerst für einen Test mit Rabatt, Steuerrundung und zwei Teilerstattungen. Sobald die Buchhaltung die Sollbeträge bestätigt, kann die Berechnung an einer Stelle zusammengeführt werden."
+          "Ein Shop berechnet Erstattungen an der Kasse, in der Verwaltung und im Tagesbericht. Eine Ansicht weicht um einen Cent ab. Bezahle zuerst für einen Test mit Rabatt, Steuerrundung und zwei Teilerstattungen. Sobald die Buchhaltung die Sollbeträge bestätigt, kann die Berechnung an einer Stelle zusammengeführt werden.",
+          "Nimm drei gleiche Tassen für je 10 € mit 1 € Rabatt auf den Einkauf. Die Kundin hat 29 € bezahlt. Erstattet der Shop pro Tasse 9,67 €, hat er nach der dritten Rückgabe 29,01 € ausgezahlt. Bei je 9,66 € fehlen der Kundin zwei Cent.",
+          "Eine Möglichkeit wäre, beim Kauf 9,67 €, 9,67 € und 9,66 € auf die Positionen zu verteilen und diese Beträge zu speichern. So sieht der Kundendienst, wie viel noch erstattet werden kann. Selbst wenn alle drei Ansichten übereinstimmen, kann der Gesamtbetrag falsch sein. Vielleicht runden alle drei auf dieselbe Weise auf."
         ],
         "list": [],
         "diagram": {
@@ -423,7 +491,8 @@
         "heading": "Ein Refactoring zur Probe",
         "paragraphs": [
           "Wähle eine Regel, die sich im letzten Jahr mehrfach geändert hat. Im Shop könnte das die Verteilung eines Rabatts auf zurückgegebene Artikel sein. Lass die Berechnung auslagern und mit anonymisierten früheren Bestellungen durchspielen. Während des Versuchs fließt kein Geld.",
-          "Das wichtigste Ergebnis ist die Liste der Abweichungen. Die Buchhaltung legt jeweils fest, welches Ergebnis stimmt und seit wann die Regel gilt. Hat der Shop im Juli seine Bedingungen geändert, braucht eine im August retournierte Bestellung aus dem Juni womöglich noch die alte Berechnung. An fünf Beispielen lässt sich das günstiger klären als nach der Neuberechnung eines ganzen Jahres."
+          "Das wichtigste Ergebnis ist die Liste der Abweichungen. Die Buchhaltung legt jeweils fest, welches Ergebnis stimmt und seit wann die Regel gilt. Hat der Shop im Juli seine Bedingungen geändert, braucht eine im August retournierte Bestellung aus dem Juni womöglich noch die alte Berechnung. An fünf Beispielen lässt sich das günstiger klären als nach der Neuberechnung eines ganzen Jahres.",
+          "Ob der Umbau geholfen hat, lässt sich einfach feststellen. Gib dem Entwickler nach dem Versuch eine weitere Regel. Bei Rückgaben aus einem Geschenkset verteilt sich der Rabatt jetzt anteilig nach Artikelpreis. Wie viele Stellen muss er ändern? Brauchen Kasse, Verwaltung und Tagesbericht wieder eigene Anpassungen, bleibt die Ursache der Abweichungen bestehen. Genügen eine geänderte Berechnung und drei Ergebniskontrollen, spricht das für die schrittweise Überarbeitung."
         ],
         "list": []
       },
@@ -453,6 +522,15 @@
         ]
       },
       {
+        "heading": "Den Rechenweg im laufenden Betrieb wechseln",
+        "paragraphs": [
+          "Lass das Team einen Tag lang die Ergebnisse vergleichen. Das alte Modul führt die Erstattung weiter aus. Das neue erhält eine Kopie der Eingaben und speichert nur sein Ergebnis. Am nächsten Morgen liegen zwei Spalten mit Beträgen vor, daneben jeweils die Bestellnummer. Geld fließt dabei nur einmal.",
+          "Schau zuerst nach, welche Bestellungen es in beide Spalten geschafft haben. Angenommen, bei 96 von 100 Erstattungen stimmt alles überein. Vier hat ein Mitarbeiter von Hand bearbeitet. Genau so nimmt der Shop Ware aus einer alten Kollektion zurück, deren Artikel inzwischen im Katalog fehlen. Ohne diese vier Fälle ist eine Entscheidung verfrüht.",
+          "Ihr könnt gewöhnliche Bestellungen umstellen und die Ausnahmen vorerst beim Mitarbeiter lassen. Zeigt ihm, woran er die beiden Fälle erkennt. Vereinbart einen Termin, an dem ihr die manuellen Erstattungen erneut zählt. Steigt ihre Zahl mit jeder Rabattaktion, gehört dieser laufende Aufwand in den Kostenvergleich."
+        ],
+        "list": []
+      },
+      {
         "heading": "Was der Parallelbetrieb kostet",
         "paragraphs": [
           "Beim Neubau beantwortet jemand weiterhin Fragen zum alten Shop, während die neue Lösung entsteht. Acht Stunden Betreuung pro Woche ergeben in zwölf Wochen 96 Stunden. Bei beispielhaften 90 € pro Stunde kommen 8.640 € hinzu, falls die Betreuung im Angebot fehlt.",
@@ -463,7 +541,8 @@
       {
         "heading": "Angebote vergleichbar machen",
         "paragraphs": [
-          "Beide Angebote sollten Altdaten, Betreuung beim Wechsel und einen Rückweg enthalten. Gib beiden Anbietern zehn anonymisierte Bestellungen mit erwarteten Salden. Endet das Angebot für den Neubau bei einer leeren Datenbank, fehlt ein wesentlicher Kostenpunkt."
+          "Beide Angebote sollten Altdaten, Betreuung beim Wechsel und einen Rückweg enthalten. Gib beiden Anbietern zehn anonymisierte Bestellungen mit erwarteten Salden. Endet das Angebot für den Neubau bei einer leeren Datenbank, fehlt ein wesentlicher Kostenpunkt.",
+          "Stell im Gespräch eine Frage, die bei der Vorstellung eines neuen Systems selten fällt. „Was bleibt uns, wenn wir das Projekt nach einem Monat beenden?“ Nach einem gelungenen Versuch hat der Shop Beispielbestellungen, Rundungsregeln und eine geprüfte Berechnung. Selbst bei einer kompletten Neuentwicklung könnt ihr die neue Version an denselben Beispielen messen."
         ],
         "list": []
       }
@@ -473,13 +552,14 @@
     "title": "Warum deine Website Besucher hat, aber keine Anfragen bekommt",
     "topic": "Website-Redesign",
     "description": "Vom Suchbegriff bis zum Vertriebspostfach. So findest du heraus, ob ein Formularfehler, das Angebot oder die Seite selbst Anfragen kostet.",
-    "answer": "Schick zuerst vom Handy eine Testanfrage. Kommt sie bei der richtigen Person an, vergleiche die Suchbegriffe deiner Besucher mit den Aufträgen, die du gewinnen möchtest.",
+    "answer": "Von 800 Besuchern melden sich acht bei der Werkstatt. Im nächsten Monat kommen nur sechs Anfragen, aber doppelt so viele passen zum Betrieb. Wie geht das? Verfolgen wir den Weg von der Suchanfrage bis zur ersten Antwort des Tischlers.",
     "prompt": "Schick uns eine Einstiegsseite, deinen Wunschauftrag und die Frage, die ein passender Kunde meist zuerst stellt.",
     "sections": [
       {
         "heading": "Was passiert nach der Danke-Seite?",
         "paragraphs": [
-          "Verwende einen eindeutigen Testnamen. Prüfe Posteingang, Spamordner, Zuständigkeit im CRM und Antwortadresse. Antworte probeweise. Eine Erfolgsmeldung kann selbst dann erscheinen, wenn sämtliche Anfragen an das Postfach eines ehemaligen Mitarbeiters gehen."
+          "Verwende einen eindeutigen Testnamen. Prüfe Posteingang, Spamordner, Zuständigkeit im CRM und Antwortadresse. Antworte probeweise. Eine Erfolgsmeldung kann selbst dann erscheinen, wenn sämtliche Anfragen an das Postfach eines ehemaligen Mitarbeiters gehen.",
+          "Tauscht die Rollen. Lass den Vertrieb wie an einem normalen Arbeitstag antworten. Öffne die Antwort auf dem Handy. Wer ist der Absender? Erkennst du am Betreff die Werkstatt wieder, der du gestern ein Foto geschickt hast? Sollst du das Zimmer erneut beschreiben, obwohl die Maße im Anhang standen, schau dir an, was der Vertrieb im Eintrag tatsächlich sieht."
         ],
         "list": [],
         "diagram": {
@@ -514,6 +594,15 @@
         "paragraphs": [
           "Nimm die letzten zehn Kundengespräche einschließlich der Telefonate. Lass den Vertrieb den ersten Einwand jeweils wörtlich aufschreiben. „Kommen Sie auch nach Potsdam?“ „Geht das unter einer Dachschräge?“ „Muss ich vorher ein Aufmaß buchen?“ Diese Fragen gehören auf die Seite. Wer dieselben Zweifel hat und ungern telefoniert, geht womöglich einfach wieder.",
           "Öffne die Seite mit diesen Fragen auf dem Handy. Wie weit musst du scrollen, bis klar ist, dass die Tischlerei Dachschrägen einpasst? Steckt die Antwort in der Bildunterschrift des vierten Fotos einer Galerie, stelle sie versuchsweise neben das erste Projekt."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was unter dem Schrankfoto stehen könnte",
+        "paragraphs": [
+          "„Individuelle Lösungen für jede Herausforderung“ kann durchaus stimmen. Versuch einmal, damit ein Gespräch anzufangen. Der Besucher muss sich überlegen, wie er die Dachschräge beschreibt, wo er die Höhe misst und wie viele Fotos er schickt. Er verschiebt das Ganze aufs Wochenende, wenn er den Zollstock findet.",
+          "Falls der Werkstatt für eine erste Einschätzung ein Bild reicht, könnte dort stehen „Einbauschrank unter einer Dachschräge in Spandau. Rechts blieben nur 82 cm Höhe, deshalb haben wir dort Schubladen eingebaut. Schicken Sie uns ein Foto der ganzen Wand. Unser Tischler sagt Ihnen, ob Türen passen und welche zwei Maße wir fürs Angebot brauchen.“",
+          "Das Bild zeigt jetzt, wie der Tischler ein ähnliches Problem gelöst hat, und erleichtert den ersten Kontakt. Braucht er für eine Einschätzung genaue Maße, ersetze die Bitte um ein Foto durch eine Skizze mit zwei Pfeilen. Kunden wollen wissen, was sie für ihre Mühe bekommen."
         ],
         "list": []
       },
@@ -553,7 +642,9 @@
       {
         "heading": "Erst eine Seite testen",
         "paragraphs": [
-          "Ersetze „Kontakt aufnehmen“ durch „Raummaße für eine erste Schätzung senden“. Vergleiche passende Anfragen je 100 relevanter Besuche in ähnlichen Zeiträumen. Zwei Aufträge aus der Umgebung können wertvoller sein als dreißig Anfragen von außerhalb des Liefergebiets."
+          "Ersetze „Kontakt aufnehmen“ durch „Raummaße für eine erste Schätzung senden“. Vergleiche passende Anfragen je 100 relevanter Besuche in ähnlichen Zeiträumen. Zwei Aufträge aus der Umgebung können wertvoller sein als dreißig Anfragen von außerhalb des Liefergebiets.",
+          "Schreib vor der Änderung auf, was du erwartest. Etwa „Bei mindestens fünf der nächsten zehn Anfragen bekommen wir ein Foto oder Maße und können gleich in der ersten Antwort einen Richtpreis nennen.“ Kommen mehr Fotos an, die Antworten dauern aber genauso lange, geh eine Anfrage mit dem Tischler durch. Vielleicht fehlt ihm immer noch eine einzige Angabe, etwa das Material der Fronten.",
+          "Hebe die alte Seite und das Datum der Änderung auf. Steigt im Frühjahr die Nachfrage nach Möbeln für Ferienhäuser, schreibt man den Erfolg leicht der neuen Schaltfläche zu. Aussagekräftiger sind Anfragen zum gleichen Schranktyp aus derselben Stadt."
         ],
         "list": []
       }
@@ -563,14 +654,15 @@
     "title": "Backend-Entwicklung als Agentur auslagern",
     "topic": "Agenturpartnerschaft",
     "description": "Ein bezahlter Pilot für Agenturen. So regelst du Schnittstellen, Kundenkontakt, Störungen und Übergabe, bevor du ein ganzes Projekt vergibst.",
-    "answer": "Vergib zuerst einen bezahlten Ablauf, den dein Frontend-Team selbst abnehmen kann. Halte Schnittstelle, Kundenkommunikation und Zuständigkeiten nach dem Start schriftlich fest.",
+    "answer": "Der Kunde sieht „Anfrage eingegangen“. Der Vertrieb öffnet das CRM und findet nichts. Wer übernimmt den Anruf am Freitagabend? Vergib vor dem gesamten Backend eine einzelne bezahlte Integration und begleite sie vom Entwurf bis zur ersten Supportanfrage.",
     "prompt": "Nenne uns Liefertermin, Frontend-Technik und einen Ablauf, den wir übernehmen sollen. Sag dazu, ob wir unter eurem Namen auftreten sollen.",
     "sections": [
       {
         "heading": "Ein Pilot mit erkennbarem Ergebnis",
         "paragraphs": [
           "Der Kunde hat ein Angebotsformular freigegeben, das Anfragen ins CRM überträgt. Gib dem Partner einen Beispieldatensatz, die Pflichtfelder und drei Fälle vor. Die Anfrage kommt an, die E-Mail-Adresse ist ungültig oder das CRM ist nicht erreichbar. Was sieht der Besucher jeweils?",
-          "Anhand vereinbarter Beispielantworten kann dein Team bereits das Frontend bauen. Ändert jemand später einen Feldnamen, ist klar, welche Seite die Anpassung übernehmen muss."
+          "Anhand vereinbarter Beispielantworten kann dein Team bereits das Frontend bauen. Ändert jemand später einen Feldnamen, ist klar, welche Seite die Anpassung übernehmen muss.",
+          "Formuliert einen Fehlerfall so, dass beide Teams ihn verstehen. „Die Antwort nennt das Feld email. Die Website behält Maße und Anschrift bei, setzt den Fokus ins Mailfeld und erklärt die Korrektur. Im CRM kommt nichts an.“ Liefert der Partner nur „Ungültige Daten“, weiß das Frontend nicht, welches Feld es hervorheben soll. Auf dem Papier fällt das am ersten Tag günstiger auf."
         ],
         "list": [],
         "diagram": {
@@ -595,7 +687,8 @@
       {
         "heading": "Wer geht am Freitag ans Telefon?",
         "paragraphs": [
-          "Fehlt kurz vor Feierabend eine Anfrage, braucht die Kundenbetreuung einen festen Ansprechpartner. Wer prüft die Zustellung? Wer informiert den Kunden? Ist das Wochenende abgedeckt? Übernimm die vereinbarten Reaktionszeiten und Ausnahmen in dein eigenes Kundenangebot."
+          "Fehlt kurz vor Feierabend eine Anfrage, braucht die Kundenbetreuung einen festen Ansprechpartner. Wer prüft die Zustellung? Wer informiert den Kunden? Ist das Wochenende abgedeckt? Übernimm die vereinbarten Reaktionszeiten und Ausnahmen in dein eigenes Kundenangebot.",
+          "Gleicht die Arbeitszeiten ab. Der Kunde arbeitet bis 18 Uhr Berliner Zeit, das Team des Partners macht zwei Stunden früher Schluss. Wer kann bei einem Anruf um 16.30 Uhr zumindest bestätigen, dass die Anfrage gespeichert ist? Eine erste Rückmeldung innerhalb einer Stunde und die Wiederherstellung der Zustellung innerhalb einer Stunde sind zwei verschiedene Zusagen. Spielt beide Fristen an einem Freitagnachmittag durch."
         ],
         "list": []
       },
@@ -604,6 +697,15 @@
         "paragraphs": [
           "Zeige zwei echte Ansichten aus dem Vertrieb mit erfundenen Daten. Die erste sieht der Besucher nach dem Absenden. Die zweite öffnet der Vertrieb im CRM. Dazwischen können Währung, Korrespondenzsprache und Standort verloren gehen. Verwendet das CRM eine Filialnummer, kläre die Herkunft der Zuordnung und wer sie bei einer Neueröffnung pflegt.",
           "Was verspricht „Anfrage eingegangen“? Der Besucher erwartet einen Rückruf. Für den Entwickler bedeutet die Meldung womöglich, dass der Server die Nachricht zur späteren Zustellung gespeichert hat. Dann braucht der Vertrieb eine Übersicht offener Anfragen und eine Bestätigung, sobald der zweite Versuch erfolgreich war."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Wie eine Filiale den Auftrag verändert",
+        "paragraphs": [
+          "Am Mittwoch schreibt der Kunde in den Gruppenchat. „Wir eröffnen in Wien. Könnt ihr bitte eine Zeile in der Auswahlliste ergänzen?“ Die Designerin schätzt fünf Minuten. Der Partner fragt, an welche Abteilung österreichische Anfragen gehen. Die Vertriebsleitung antwortet, dass Wien ein eigenes CRM hat.",
+          "Gib dem Kunden zwei Optionen mit eigenen Terminen. Zur Eröffnung könnt ihr Adresse und Telefonnummer veröffentlichen, wenn im Büro schon jemand ans Telefon geht. Für Anfragen über das Formular braucht ihr Zugang zum Testsystem, eine Abstimmung der Felder, eine neue Zuordnung und eine Zustellprobe mit dem Wiener Team.",
+          "Halte die Entscheidung so fest, dass eine andere Projektleiterin sie in einem Monat versteht. Zum Beispiel „Bis 12. Mai veröffentlichen wir die Telefonnummer. Wien erscheint im Formular, sobald Anna vom Vertrieb den Testeintrag bestätigt hat. Die Anbindung kalkulieren wir gesondert.“ Schick dem Partner denselben Text. So muss er aus dem geänderten Entwurf keine zweite Integration herauslesen."
         ],
         "list": []
       },
@@ -647,7 +749,9 @@
       {
         "heading": "Übergabe schon im Pilot prüfen",
         "paragraphs": [
-          "Lass jemanden aus deiner Agentur die Funktion anhand der Anleitung aus dem vereinbarten Repository bereitstellen. Testdaten und laufende Hostingkosten gehören dazu. Danach kannst du besser einschätzen, wie abhängig ihr in sechs Monaten vom Partner seid."
+          "Lass jemanden aus deiner Agentur die Funktion anhand der Anleitung aus dem vereinbarten Repository bereitstellen. Testdaten und laufende Hostingkosten gehören dazu. Danach kannst du besser einschätzen, wie abhängig ihr in sechs Monaten vom Partner seid.",
+          "Lass die Kundenbetreuung eine Testanfrage anhand der Nummer finden, die der Besucher gesehen hat. Zähle die Nachrichten ans Entwicklungsteam. Muss jedes Mal der Autor der Integration helfen, ergänzt im Pilotprojekt eine Suche nach der Nummer oder eine klare Anleitung für den Support.",
+          "Wertet den Versuch intern aus, bevor ihr über Mengenrabatte sprecht. Wie viele Stunden hat die Abnahme gekostet? Bei welchen Fragen musstet ihr zwischen Auftraggeber und Entwickler vermitteln? Diese Stunden gehören in die nächste Kalkulation, selbst wenn der Partner den Code pünktlich liefert."
         ],
         "list": []
       }
@@ -657,13 +761,15 @@
     "title": "Individualsoftware oder Standardsoftware?",
     "topic": "IT-Beratung",
     "description": "Drei Jahre Lizenzen, Nacharbeit und Wartung durchgerechnet. Schon wenige Stunden pro Woche können die Kaufentscheidung drehen.",
-    "answer": "Standardsoftware passt, wenn dein Team auch schwierige Routinefälle ohne teure Umwege erledigt. Eine Eigenentwicklung lohnt die Kalkulation, sobald wiederkehrende Ausnahmen viel bezahlte Arbeitszeit binden.",
+    "answer": "Ein Abo für 60 € pro Beschäftigten wirkt neben 38.000 € für eine Eigenentwicklung günstig. Nach drei Jahren Lizenzkosten und fünf Stunden Handarbeit pro Woche ist die Wahl schon schwieriger. Rechnen wir es für einen Großhandel durch.",
     "prompt": "Bring die letzte Lizenzrechnung, die Teamgröße und einen wiederkehrenden Umweg mit. Daraus lässt sich eine Wirtschaftlichkeitsrechnung ableiten.",
     "sections": [
       {
         "heading": "Lass dir die komplizierte Bestellung zeigen",
         "paragraphs": [
-          "Ein Großhandel liefert einen Auftrag aus zwei Lagern. Nach Monatsabschluss kommt ein Artikel zurück. Bitte den Anbieter, die Retoure zu buchen und die Abrechnung zu korrigieren. Zähle mit, wie viele Tabellen und manuelle Eingriffe dafür nötig sind."
+          "Ein Großhandel liefert einen Auftrag aus zwei Lagern. Nach Monatsabschluss kommt ein Artikel zurück. Bitte den Anbieter, die Retoure zu buchen und die Abrechnung zu korrigieren. Zähle mit, wie viele Tabellen und manuelle Eingriffe dafür nötig sind.",
+          "Spannend wird es, wenn der Anbieter die Maus dem Lageristen überlässt. Der sucht nach der Lieferscheinnummer, die Software verlangt die Bestellnummer. Beide Nummern existieren. Eine steht auf dem Paket, die andere sieht der Vertrieb auf dem Bildschirm. Bei einer Vorführung mit bereits geöffneter Bestellung wäre das niemandem aufgefallen.",
+          "Wiederholt den Ablauf nur mit den Unterlagen, die im Lager vorliegen. Manchmal löst eine zusätzliche Zeile auf dem Etikett das Problem. Probiert das aus, bevor ihr eine neue Suche in Auftrag gebt."
         ],
         "list": []
       },
@@ -722,6 +828,15 @@
         }
       },
       {
+        "heading": "Was passiert, wenn das Lager nächstes Jahr wächst?",
+        "paragraphs": [
+          "Bisher bleibt die Zahl der Lizenzen gleich. Angenommen, der Großhändler eröffnet im 13. Monat ein zweites Lager. Acht weitere Beschäftigte erhalten für zwei Jahre eigene kostenpflichtige Zugänge. Bei gleichem Preis steigen die Kosten beider Abovarianten um 11.520 €. Die Lösung mit Zusatzmodul kostet jetzt 55.800 €, fast so viel wie die Eigenentwicklung.",
+          "Da liegt die Entscheidung für eine Eigenentwicklung nahe. Frag das Team, wie die Software zwei Lager unterscheidet. Kann ein Standort Retouren für den anderen annehmen? Wer sieht die Ware unterwegs? Sind Schulungen für die zweite Schicht in den 38.000 € enthalten? Tauchen diese Fragen erst jetzt auf, braucht auch die Gegenseite eine neue Kalkulation.",
+          "Frag den Anbieter nach den Konditionen für Mitarbeiter, die nur den Wareneingang bestätigen. Gibt es dafür eine günstigere Lizenz, setze sie in die Rechnung ein. Jetzt geht es im Gespräch um acht konkrete Zugänge und du weißt, was die Antwort wert ist."
+        ],
+        "list": []
+      },
+      {
         "heading": "Den Ausstieg mitrechnen",
         "paragraphs": [
           "Lass einen abgeschlossenen Auftrag samt Positionen, Korrekturen, Anhängen und Retouren exportieren. Öffne das Ergebnis außerhalb der Software. Lässt sich eine Gutschrift der ursprünglichen Position zuordnen? Bleiben nur Tagessummen übrig, verursacht ein späterer Wechsel zusätzliche Arbeit.",
@@ -732,7 +847,8 @@
       {
         "heading": "Welche Annahme verdient einen zweiten Blick?",
         "paragraphs": [
-          "Miss die Nacharbeit zwei Wochen lang. Bei zwei Stunden pro Woche sinken die Gesamtkosten der Standardlösung auf 40.440 €. Lass zusätzlich eine kleine Schnittstelle kalkulieren, die nur die Retoure automatisiert und die vorhandene Software weiter nutzt."
+          "Miss die Nacharbeit zwei Wochen lang. Bei zwei Stunden pro Woche sinken die Gesamtkosten der Standardlösung auf 40.440 €. Lass zusätzlich eine kleine Schnittstelle kalkulieren, die nur die Retoure automatisiert und die vorhandene Software weiter nutzt.",
+          "Lass die Beschäftigten eine Bedingung nennen, ohne die selbst die günstigste Lösung ausscheidet. Im Lager könnte das die Paketannahme nach Feierabend des Vertriebs sein. Spielt genau diesen Fall in der Testversion durch. Mit der Entscheidung lebt die Spätschicht drei Jahre lang."
         ],
         "list": []
       }
@@ -742,7 +858,7 @@
     "title": "Was passiert nach dem Website-Launch?",
     "topic": "Rootforce Care",
     "description": "Ein Wartungsplan für den ersten Monat. Wer kümmert sich nach dem Start um Anfragen, Weiterleitungen, Backups und Verlängerungen?",
-    "answer": "Am ersten Tag zählt die Erreichbarkeit. In der ersten Woche geht es um alte Links. Spätestens nach einem Monat sollte feststehen, wer Wartung, Störungen und Verlängerungen übernimmt.",
+    "answer": "Am Montag geht die neue Website online. Am Dienstag scannt ein Kunde den Code auf einem alten Flyer und landet in einer Sackgasse. Welche Wege zu dir solltest du in der ersten Woche noch prüfen und wer betreut sie ab Ende des Monats?",
     "prompt": "Nenne uns Hostinganbieter, Wert einer verpassten Anfrage und wichtige Geschäftszeiten. So können wir die Betreuung passend eingrenzen.",
     "sections": [
       {
@@ -755,7 +871,9 @@
       {
         "heading": "Die erste Woche gehört alten Links",
         "paragraphs": [
-          "Öffne die meistbesuchten Adressen des Vormonats, den Link auf einer alten Rechnung und den QR-Code im gedruckten Prospekt. Landest du jeweils bei der richtigen Leistung? Eine pauschale Weiterleitung zur Startseite kann einen unterbrochenen Buchungsweg verdecken. Beobachte in der Search Console die Klicks auf alte und neue Seiten."
+          "Öffne die meistbesuchten Adressen des Vormonats, den Link auf einer alten Rechnung und den QR-Code im gedruckten Prospekt. Landest du jeweils bei der richtigen Leistung? Eine pauschale Weiterleitung zur Startseite kann einen unterbrochenen Buchungsweg verdecken. Beobachte in der Search Console die Klicks auf alte und neue Seiten.",
+          "Sammle die Links bei verschiedenen Leuten ein. Die Buchhaltung schickt die Rechnungsvorlage, der Empfang zeigt eine Terminerinnerung und der Vertrieb öffnet eine gespeicherte Chatantwort. Selten genutzte Links übersieht man in der Statistik leicht. Bringt einer davon im Monat einen großen Auftrag, gehört er weit nach oben auf die Liste.",
+          "Halte für jeden Fund fest, wer das Original ändern kann. Eine Mailvorlage ist schnell angepasst. Auf tausend verteilten Visitenkarten steht weiterhin die alte Adresse. Dieser Weg muss erhalten bleiben."
         ],
         "list": [],
         "diagram": {
@@ -781,7 +899,8 @@
         "heading": "Wen anrufen, wenn die Buchung ausfällt?",
         "paragraphs": [
           "Für eine Praxis ist eine erreichbare Startseite wenig wert, wenn auf dem Handy der Terminkalender leer bleibt. Eine einfache Verfügbarkeitsprüfung der Startseite kann diesen Ausfall übersehen. Wähle mit dem Dienstleister einen Vorgang, dessen Ausfall sofort Umsatz kostet. Vereinbare Prüfintervalle und Empfänger der Meldung.",
-          "Ein eigener Testkalender eignet sich, sofern die Buchung denselben Weg nimmt wie beim Kunden. Kennzeichne Testtermine, nimm sie aus der Statistik und vereinbare ihre Löschung. Patienten dürfen durch eine laufende Prüfung keinen freien Termin verlieren."
+          "Ein eigener Testkalender eignet sich, sofern die Buchung denselben Weg nimmt wie beim Kunden. Kennzeichne Testtermine, nimm sie aus der Statistik und vereinbare ihre Löschung. Patienten dürfen durch eine laufende Prüfung keinen freien Termin verlieren.",
+          "Leg einen kurzen Hinweis ans Telefon der Anmeldung. Etwa „Öffnet sich der Kalender nicht, Uhrzeit und Seitenadresse notieren, Bereitschaft informieren und einen Rückruf anbieten. Erst nach Abgleich mit dem Kalender eine feste Uhrzeit zusagen.“ Bei einer Schlange am Empfang kann die vorbereitete Antwort eine Doppelbuchung verhindern. Klärt, wer nach der Störung zurückruft und ob alle eine Antwort bekommen haben."
         ],
         "list": []
       },
@@ -815,6 +934,15 @@
         ]
       },
       {
+        "heading": "Die erste Änderung in eigener Regie",
+        "paragraphs": [
+          "Am Donnerstag erfahrt ihr, dass die Praxis am Samstag zwei Stunden früher schließt. Wer kann die Patienten informieren? Gib die Aufgabe der Person, die künftig die Website betreut. Lass sie von der Anmeldung im Editor bis zur Kontrolle auf dem eigenen Handy alles durchspielen. Nutzt dafür eine Kopie der Website.",
+          "Die Uhrzeit auf der Kontaktseite ist meist schnell geändert. Öffne jetzt die Fußzeile, den Buchungskalender und die Bestätigungsmail. An einer Stelle kommen die Zeiten aus einem Verzeichnis, an einer anderen hat sie jemand direkt in den Text geschrieben. Für 16.30 Uhr gibt es schon einen Termin. Die neuen Öffnungszeiten allein klären noch nicht, was damit passiert.",
+          "Schreibt eine kurze Anleitung für den nächsten Feiertag. Haltet fest, wo die Zeiten stehen, wer bereits angemeldete Personen kontaktiert und wann die üblichen Zeiten wieder gelten. Tragt dieses Datum gleich in den Kalender ein. Wer den letzten Schritt vergisst, hat im nächsten Jahr noch den alten Urlaubshinweis auf der Startseite."
+        ],
+        "list": []
+      },
+      {
         "heading": "Eine Sicherung mit einer aktuellen Änderung prüfen",
         "paragraphs": [
           "Am Montag ändert die Verwaltung die Öffnungszeiten, am Dienstag löscht sie versehentlich die Seite. Lass die Wiederherstellung auf einer separaten Kopie vorführen. Öffne die Seite und vergleiche die Zeiten. Erscheint der alte Plan, weißt du, wie viel aktuelle Arbeit bei einer Wiederherstellung verloren gehen kann.",
@@ -825,7 +953,8 @@
       {
         "heading": "Wofür lohnt sich die monatliche Pauschale?",
         "paragraphs": [
-          "Bitte um einen Musterbericht mit Formularprüfung, erledigten Änderungen, offenen Punkten und dem letzten erfolgreichen Wiederherstellungstest. Wer verlängert die Domain? Wer erhält im Urlaub die Warnungen? Vereinbare getrennt, wie schnell der Dienstleister einen Ausfall bestätigt und welche Reparaturen zusätzlich kosten."
+          "Bitte um einen Musterbericht mit Formularprüfung, erledigten Änderungen, offenen Punkten und dem letzten erfolgreichen Wiederherstellungstest. Wer verlängert die Domain? Wer erhält im Urlaub die Warnungen? Vereinbare getrennt, wie schnell der Dienstleister einen Ausfall bestätigt und welche Reparaturen zusätzlich kosten.",
+          "Ein brauchbarer Eintrag könnte so lauten. „Am 12. Juni fiel die mobile Buchung 34 Minuten lang aus. In dieser Zeit zeigten wir die Telefonnummer der Anmeldung an. Nach der Wiederherstellung bestätigte die Anmeldung eine Probebuchung. Bis 19. Juni prüfen wir, ob sich die Nummer automatisch einblenden lässt.“ Damit weißt du, wofür du bezahlt hast und was du beim nächsten Termin fragen kannst."
         ],
         "list": []
       }
@@ -842,7 +971,7 @@
         "heading": "Was passt in 32 Stunden?",
         "paragraphs": [
           "Ein Kölner Heizungsbetrieb liefert freigegebene Texte, Fotos und Rechtstexte. Er braucht ein Kontaktformular und lässt spätere Änderungen vom Entwickler erledigen. Rechne mit vier Stunden Planung, acht Stunden Gestaltung, 14 Stunden Umsetzung und sechs Stunden für Prüfung und Veröffentlichung.",
-          "Zur Orientierung liegen die angenommenen 100 € nahe am Durchschnitt von 103 € aus dem Freelancer-Kompass 2026. Die Befragung umfasst verschiedene Fachrichtungen und gibt keinen Agenturtarif vor."
+          "Kläre mindestens einen dieser Posten im Detail. Der Inhaber versteht unter „Prüfung und Veröffentlichung“ vielleicht auch den Umzug aller Postfächer auf einen neuen Server. Der Entwickler hat den Formularcheck, die Domainanbindung und die Veröffentlichung eingeplant. Klärt, wo die Postfächer bleiben und wer sie am Tag der Umstellung prüft."
         ],
         "list": []
       },
@@ -904,6 +1033,15 @@
         ]
       },
       {
+        "heading": "Was kostet ein zusätzliches Formularfeld?",
+        "paragraphs": [
+          "Der Chef wünscht sich die Postleitzahl im Formular. Entscheidet der Innendienst über die Anfahrt, genügt es, die PLZ zu speichern und in der Mail anzuzeigen. Der Betrieb hat aber zwei Teams. Anfragen aus dem linksrheinischen Köln sollen ans erste Team gehen, rechtsrheinische ans zweite. Was passiert mit einem neuen Viertel, das in der Liste fehlt?",
+          "Jetzt braucht ihr eine Gebietstabelle, jemanden für die Pflege und ein gemeinsames Postfach für unklare Adressen. Besucher sehen weiterhin ein einziges Feld. Im Angebot steht Arbeit, die beim Blick auf den Entwurf leicht untergeht.",
+          "Angenommen, die Agentur schätzt für die automatische Verteilung sechs zusätzliche Stunden. Bei unserem Stundensatz sind das 600 €. Lass eine Woche lang aufschreiben, wie lange das manuelle Weiterleiten dauert und wie viele Anfragen liegen bleiben. Bei zwei Anfragen im Monat reicht anfangs vielleicht ein gemeinsames Postfach. Wartet der Monteur jeden Morgen auf die Verteilung der Post vom Vortag, hat die Automatisierung ein klares Ziel."
+        ],
+        "list": []
+      },
+      {
         "heading": "In vier Wochen ist Eröffnung. Wo lässt sich sparen?",
         "paragraphs": [
           "Der Betrieb hat erst für zwei Leistungen ein Montageteam und fertige Bilder. Veröffentliche diese Seiten zuerst. Nutze eine als Vorlage, teste die Anfrage am Handy und übergib einem Mitarbeiter die Anleitung. Bevor du ein umfangreiches Redaktionssystem kaufst, lass ihn auf einer Testkopie ohne Hilfe einen Preis und ein Foto ändern.",
@@ -922,7 +1060,8 @@
       {
         "heading": "Was kostet das erste Jahr?",
         "paragraphs": [
-          "Lass Hosting, Lizenzen und Wartung getrennt ausweisen. Bei beispielhaften 80 € monatlich kostet die kleinere Variante im ersten Jahr 4.160 € netto. Prüfe, ob die Angebote Umsatzsteuer enthalten, wie viele Korrekturrunden vorgesehen sind und auf wen die Domain registriert wird."
+          "Lass Hosting, Lizenzen und Wartung getrennt ausweisen. Bei beispielhaften 80 € monatlich kostet die kleinere Variante im ersten Jahr 4.160 € netto. Prüfe, ob die Angebote Umsatzsteuer enthalten, wie viele Korrekturrunden vorgesehen sind und auf wen die Domain registriert wird.",
+          "Ist die Wartung jährlich im Voraus fällig, rechne sie zum Geldbedarf beim Start hinzu. Monatliche Zahlungen können bei gleicher Jahressumme den Start erleichtern. Lass dir die Zahlungstermine zusammen mit Anzahlung, Fototermin und ersten Lizenzverlängerungen in einen Kalender eintragen. Das hilft besonders, wenn im selben Monat das Firmenschild und die Werbung fällig werden."
         ],
         "list": []
       }
@@ -932,13 +1071,14 @@
     "title": "KI-generierten Code abnehmen – was solltest du prüfen?",
     "topic": "Technisches Audit",
     "description": "Vor der Abnahme eine Version unabhängig bauen lassen, eine wichtige Geschäftsregel testen und offene Risiken schriftlich festhalten.",
-    "answer": "Nimm eine Version ab, die dein Team eindeutig zuordnen, bauen und betreiben kann. Verlange den genauen Stand der Liveversion, Belege für wichtige Geschäftsregeln und eine Liste der Firmenkonten.",
+    "answer": "Der Auftragnehmer zeigt hundert bestandene Tests. Die Buchhalterin importiert zehn Rechnungen und sieht neun. Ist das ein Fehler oder hat die Software genau richtig reagiert? Klärt das vor der Abnahme und prüft es auf einer Kopie, die euer Team selbst erstellen kann.",
     "prompt": "Schick uns den vereinbarten Lieferumfang, den Abnahmetermin und den wichtigsten Geschäftsablauf. Zugangsdaten und Kundenunterlagen bleiben bei dir.",
     "sections": [
       {
         "heading": "Kann ein Außenstehender die gezeigte Version bauen?",
         "paragraphs": [
-          "Lass einen zweiten Entwickler mit einer frischen Kopie des Repositorys beginnen. Er nutzt die dokumentierte Laufzeitumgebung, festgelegte Paketversionen, eine leere Datenbank und Testdaten. Muss jemand einen Ordner privat nachreichen, fehlt er in der Lieferung. Vergleiche das Ergebnis mit der vorgeführten Version."
+          "Lass einen zweiten Entwickler mit einer frischen Kopie des Repositorys beginnen. Er nutzt die dokumentierte Laufzeitumgebung, festgelegte Paketversionen, eine leere Datenbank und Testdaten. Muss jemand einen Ordner privat nachreichen, fehlt er in der Lieferung. Vergleiche das Ergebnis mit der vorgeführten Version.",
+          "Stell die kürzeste Frage des Termins. „Woher wissen wir, dass wir dieselbe Version vor uns haben?“ Zeigt der Auftragnehmer eine Korrektur auf seinem Laptop und siehst du auf der Testseite den Stand von gestern, führt die Diskussion ins Leere. Halte die Testadresse und den Weg zur Versionsnummer im Protokoll fest."
         ],
         "list": []
       },
@@ -1005,6 +1145,16 @@
         ]
       },
       {
+        "heading": "Was beweisen hundert grüne Tests?",
+        "paragraphs": [
+          "Lass dir einen Test für den Import öffnen und lest ihn gemeinsam. Welche Datei kommt hinein? Womit vergleicht das Programm das Ergebnis? Endet die Prüfung bei „Upload abgeschlossen“, bleibt sie auch dann grün, wenn nur acht der neun Rechnungen in der Datenbank angekommen sind.",
+          "Es ist verlockend, einer KI die fertige Funktion zu geben und sie die Tests schreiben zu lassen. Dabei kann eine genaue Beschreibung des heutigen Verhaltens entstehen, Fehler eingeschlossen. Nimm als unabhängigen Vergleich eine Summe, die die Buchhaltung selbst errechnet hat. Lege die Begründung für den Betrag zur Datei.",
+          "Ändere jetzt in einer Kopie eine Zeile. Erhöhe eine der neun gültigen Rechnungen von 120 auf 150 €. Importiere die Datei in eine leere Testdatenbank. Die Anzahl bleibt gleich, die Summe steigt um 30 € und die fehlerhafte Zeile verlangt weiterhin Aufmerksamkeit. Stimmt der Bericht auf den Cent mit gestern überein, kläre, wann er aktualisiert wird und woher die Zahlen kommen.",
+          "Hebe beide Dateien auf. Bei einem Wechsel sieht der nächste Entwickler in einem Durchlauf, was das Unternehmen seinen Mitarbeitern zugesagt hat."
+        ],
+        "list": []
+      },
+      {
         "heading": "Was vor der letzten Zahlung vorliegen sollte",
         "paragraphs": [
           "Wo liegt alles, was die Firma in sechs Monaten für Änderungen braucht? Neben dem Repository können das Einstellungen im Baukasten, Datenbankregeln, E-Mail-Vorlagen, lizenzierte Schriften oder Automatisierungen im persönlichen Konto des Dienstleisters sein. Halte jeweils Inhaber, Zugangsweg und Bedingungen der weiteren Nutzung fest.",
@@ -1015,7 +1165,8 @@
       {
         "heading": "Welche Mängel können warten?",
         "paragraphs": [
-          "Betrachte die Folgen für die erste Arbeitswoche. Lassen sich Rechnungsbeträge unbemerkt ändern oder braucht man zum Start den Laptop des Entwicklers, verlange eine Korrektur und eine erneute Vorführung. Bei einer ungünstigen Spaltenfolge kann die Buchhaltung vorübergehend selbst umsortieren. Halte Zeitaufwand und Ende dieser Übergangslösung fest."
+          "Betrachte die Folgen für die erste Arbeitswoche. Lassen sich Rechnungsbeträge unbemerkt ändern oder braucht man zum Start den Laptop des Entwicklers, verlange eine Korrektur und eine erneute Vorführung. Bei einer ungünstigen Spaltenfolge kann die Buchhaltung vorübergehend selbst umsortieren. Halte Zeitaufwand und Ende dieser Übergangslösung fest.",
+          "Frag nach der Häufigkeit. Einmal im Monat zwei Minuten lang Spalten zu verschieben ist machbar. Für 40 Filialen jeden Morgen ergibt das 80 Minuten am Tag. Kläre mit der Buchhaltung, welche der beiden Aufgaben sie übernimmt. Ein solches Gespräch kann die Reihenfolge der nächsten zwei Korrekturen umdrehen."
         ],
         "list": []
       },
@@ -1032,14 +1183,15 @@
     "title": "Ein KI-Projekt an einen Entwickler übergeben",
     "topic": "Projektübernahme",
     "description": "Vom Prototyp zur ersten betreuten Veröffentlichung. Welche Version, Zugänge und Entscheidungen der neue Entwickler wirklich braucht.",
-    "answer": "Übergib eine funktionierende Version, eine kurze Aufnahme des wichtigsten Kundenablaufs und eine Übersicht der beteiligten Dienste. Behalte die Firmenkonten und vergib persönliche Zugänge.",
+    "answer": "Im KI-Chat stehen Hunderte Nachrichten und der Entwickler fragt, warum ein Tisch für acht Personen eine Freigabe braucht. Erspar ihm einen Tag Lektüre. Zeig den funktionierenden Stand, nimm ein kurzes Video auf und markiere Entscheidungen, die wie Fehler aussehen könnten.",
     "prompt": "Mit welchem Werkzeug hast du die App gebaut? Wo läuft sie? Was soll der neue Entwickler als Erstes ändern?",
     "sections": [
       {
         "heading": "Entscheidungen aus dem Chat herausziehen",
         "paragraphs": [
           "Zeige in einem dreiminütigen Video mit einem Testkonto, wie die App funktioniert. Halte dort an, wo etwas ungewöhnlich aussieht, aber gewollt ist. Eine Buchung bleibt beispielsweise offen, bis die Filialleitung zustimmt. Dieser Satz kann Stunden unnötiger Fehlersuche sparen.",
-          "Markiere die letzte funktionierende Version und die erste mit dem Fehler. Verlinke nur Chatstellen, die eine Entscheidung erklären."
+          "Markiere die letzte funktionierende Version und die erste mit dem Fehler. Verlinke nur Chatstellen, die eine Entscheidung erklären.",
+          "Besonders wertvoll sind Entscheidungen, die du später geändert hast. Anfangs wolltest du alle Reservierungen sofort bestätigen. Eine Woche später hast du für Gruppen ab acht Personen die manuelle Freigabe wieder eingeführt. Im Chat steht beides. Datiere das jüngste Beispiel und zeige zwei Buchungen nebeneinander, eine für sieben und eine für acht Personen. So ist klar, wo die Grenze liegt und welche Anweisung gilt."
         ],
         "list": []
       },
@@ -1075,6 +1227,15 @@
         "paragraphs": [
           "Beginne im eigenen Konto. Suche das Projekt, die zuletzt veröffentlichte Version, die verbundene Domain und die Abrechnung. Kläre, was der Export umfasst. In einem Download der Oberfläche können Datenbankinhalte, hochgeladene Dateien, Hintergrundaufgaben und Einstellungen für externe Anmeldedienste fehlen.",
           "Lass den Entwickler einen Vorgang aufzeichnen. Ein Besucher schickt eine Anfrage, der Betrieb sieht sie im Kundenbereich und eine E-Mail kommt an. Kläre für jeden Schritt Speicherort und Kontoinhaber. Verschickt eine Automatisierung im persönlichen Konto des Gründers die E-Mail, muss diese Abhängigkeit vor der Kündigung des Baukastens geklärt sein."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Was passiert über Nacht?",
+        "paragraphs": [
+          "Öffne den Kalender für morgen. Ein Gast hat die Bestätigung schon erhalten, am Morgen soll noch eine Erinnerung kommen. Diesen Teil der Arbeit zeigt dein dreiminütiges Video kaum. Suche die letzte Testerinnerung und kläre, welcher Dienst den Versandzeitpunkt bestimmt.",
+          "Stell dir den Umzug am Dienstagabend vor. Eine Reservierung für Donnerstag stammt vom Montag. Das alte System hat die Mail schon vorgemerkt. Das neue sucht planmäßig alle Buchungen für den Folgetag heraus. Am Mittwoch bekommt der Gast womöglich zwei Erinnerungen. Gehen beide Teams davon aus, dass die jeweils andere Seite alte Buchungen betreut, kommt gar keine Mail.",
+          "Nehmt je eine Buchung vor und nach der Umstellung in den Umzugsplan auf. Legt fest, welches System welche Nachricht verschickt, wer die Zustellung prüft und wann der alte Zeitplan enden darf. Ergänzt eine stornierte Buchung, für die keine Erinnerung kommen soll. So lassen sich auch Monatsberichte oder auslaufende Probeabos durchspielen, bevor sich der erste Kunde meldet."
         ],
         "list": []
       },
@@ -1125,7 +1286,8 @@
       {
         "heading": "Der erste Release darf klein sein",
         "paragraphs": [
-          "Lass den neuen Entwickler eine Bestätigung im Testsystem umformulieren, die frühere Version wiederherstellen und die Schritte dokumentieren. Prüfe nach erfolgreicher Veröffentlichung die alten Zugänge mit dem bisherigen Team. Plane neue Funktionen ein, sobald eine weitere Person den Ablauf wiederholen kann."
+          "Mach die kleine Änderung für den Empfang nützlich. Ergänze etwa in der Mail für größere Gruppen, bis wann sie mit einer Entscheidung der Leitung rechnen können. Prüfe beide Mails für sieben und acht Gäste, stelle sicher, dass nur die zweite geändert wurde, und behalte beide Muster.",
+          "Lass den Empfang am nächsten Tag eine neue Buchung finden und ohne deine Hilfe antworten. Kläre danach mit dem bisherigen Team die alten Zugänge. Halte fest, wer die nächste Veröffentlichung übernimmt und wo die Anleitung für den Fehlerfall liegt."
         ],
         "list": []
       }
@@ -1135,7 +1297,7 @@
     "title": "Wie lange dauert es, eine Website zu erstellen?",
     "topic": "Zeitplan bis zum Start",
     "description": "Warum fünf Seiten einen Monat brauchen, was den Start am häufigsten verzögert und wie du deinen Termin berechnest. Mit Rechner und Café-Beispiel.",
-    "answer": "Für eine kleine Website mit fünf Seiten und fertigen Texten solltest du etwa vier Wochen einplanen. Fehlen Texte, brauchst du eine Online-Buchung oder entscheiden drei Personen mit, rechne mit sechs bis neun.",
+    "answer": "Im Angebot stehen 32 Arbeitsstunden. Das Studio schlägt einen Start in einem Monat vor. Wo bleiben die anderen drei Wochen? Schauen wir in den Kalender eines kleinen Cafés, dessen Eröffnungstermin schon auf den Einladungen steht.",
     "prompt": "Schreib uns, wann die Website online sein soll und was schon fertig ist: Texte, Fotos, Logo. Wir sagen dir, ob der Termin realistisch ist und was zuerst starten kann.",
     "sections": [
       {
@@ -1237,6 +1399,20 @@
         ]
       },
       {
+        "heading": "Wie aus einem Tag Verspätung eine Woche wird",
+        "blocks": [
+          {
+            "text": "Der Designer schickt die Speisekarte am Dienstagabend. Mittwochfrüh gleicht die Inhaberin die Preise mit dem Koch ab. Am Donnerstag beginnt der Entwickler mit der Seite. Ist der Koch nur mittwochs da und kommt der Entwurf am Donnerstag an, verschiebt sich der gesamte Ablauf um eine Woche. Im Bericht des Designers stehen zwei Tage Verspätung. Das Café verliert sieben."
+          },
+          {
+            "text": "Markiere zu Beginn die schwer verschiebbaren Termine. Halte für jeden fest, welche Entscheidung ansteht. Der Koch braucht die Gerichte, Preise und Angaben zu den Zutaten. Auf Schriftauswahl und Bildbearbeitung muss er kaum warten. Schick ihm am Dienstag die Tabelle und besprecht die Gestaltung getrennt."
+          },
+          {
+            "text": "Frag den Entwickler, was ohne diese Antwort weitergehen kann. Sind Kontakt und Anfahrt fertig, kann er sie schon umsetzen. Schwieriger wird es bei der Online-Buchung, solange die Inhaberin zwischen einer festen Tischreservierung und einer Rückrufbitte schwankt. Die Abläufe unterscheiden sich so stark, dass ein Teil der Arbeit doppelt anfällt."
+          }
+        ]
+      },
+      {
         "heading": "Vom Eröffnungstag zurückrechnen",
         "blocks": [
           {
@@ -1244,6 +1420,12 @@
           },
           {
             "text": "Plane noch eine Woche für Unvorhergesehenes ein. Dann suchst du im März nach einem Dienstleister und nicht erst im Mai. Denk dabei auch an Speisekarten und Ladenschild: Die Webadresse darauf muss endgültig sein."
+          },
+          {
+            "text": "Suche jetzt nach einem Termin, den man leicht vergisst. Wann braucht die Druckerei die Vorlage für die Einladung? Ist es der 10. Mai, braucht ihr die Adresse für den QR-Code schon drei Wochen vor den ersten Gästen. Veröffentlicht bis dahin eine kurze Seite mit Datum, Anfahrt und Telefonnummer. Dann funktionieren die Einladungen schon, während das Studio die Speisekarte fertigstellt."
+          },
+          {
+            "text": "Lass dir einen Probedruck in Originalgröße geben. Prüfe den Code mit zwei Handys und behalte die Adresse beim Start der vollständigen Website bei. So ist ein Termin abgehakt, bevor der Koch die Preise freigegeben hat."
           }
         ]
       },
@@ -1315,6 +1497,9 @@
           },
           {
             "text": "Eine Fahrradwerkstatt könnte sagen: „Die Leute sehen den Preis der Reparatur, merken, dass wir bis sieben geöffnet haben, und kommen ohne Anruf vorbei.“ Aus diesem Satz kann ein Studio einen Aufbau ableiten. „Wir brauchen eine schöne moderne Website“ verrät fast nichts."
+          },
+          {
+            "text": "Vervollständige jetzt den Satz „Wir können den Auftrag nicht annehmen, wenn …“ Vielleicht repariert die Werkstatt normale Fahrräder, übernimmt aber keine Arbeiten an der Elektrik oder nimmt Lastenräder nur donnerstags an. Solche Einschränkungen hat häufig nur der Inhaber im Kopf. Der Besucher erfährt davon an der Tür, mit dem schweren Fahrrad in der Hand. Dieser eine Satz hilft mehr als ein Absatz über die Erfahrung der Mechaniker."
           }
         ]
       },
@@ -1415,6 +1600,23 @@
         ]
       },
       {
+        "heading": "Aus einem Anruf wird ein ganzer Abschnitt",
+        "blocks": [
+          {
+            "text": "„Können Sie heute einen Schlauch wechseln? Ich fahre mit dem Rad zur Arbeit.“ Der Mechaniker erklärt, dass er es bei Abgabe vor Mittag meistens bis abends schafft, wenn der passende Schlauch da ist. Er fragt nach den Zahlen auf der Reifenflanke. Der Anrufer weiß nicht, wo er schauen soll, und schickt ein Foto vom ganzen Rad."
+          },
+          {
+            "text": "Damit steht der Inhalt für die Seite zur Pannenhilfe. Fotografiere die Reifenbeschriftung aus der Nähe und kreise die richtigen Zahlen ein. Schreib dazu, ob der Schlauch im Preis enthalten ist, bis wann man anrufen sollte und ob das Rad über Nacht bleiben kann. Platziere die Schaltfläche für den Fotoversand neben dem Beispiel."
+          },
+          {
+            "text": "Gib dem Designer mit dem Foto die Frage und die Antwort des Mechanikers. Vermerke, dass der Termin vom Ersatzteil abhängt. So wird aus einem vorsichtigen „meist bis abends“ bei der Bearbeitung seltener ein Versprechen wie „jede Reparatur an einem Tag“."
+          },
+          {
+            "text": "Wiederhole die Übung für deine teuerste Leistung. Braucht sie eine Besichtigung und die Freigabe eines Angebots, beginnt die Seite mit einem anderen Schritt. Besprecht die zweite Vorlage vor der Kalkulation."
+          }
+        ]
+      },
+      {
         "heading": "Welche Fotos dir helfen",
         "blocks": [
           {
@@ -1430,6 +1632,9 @@
         "blocks": [
           {
             "text": "Such dir drei Websites, die dir gefallen, und eine, die dich ärgert. Schreib zu jeder einen Satz mit dem Grund. „Hier sehe ich sofort den Preis“ hilft mehr als „tolles Design“. Die Beispiele müssen nicht aus deiner Branche stammen."
+          },
+          {
+            "text": "Öffne dein Lieblingsbeispiel gemeinsam mit dem Studio auf einem Handy. Mit „So möchte ich das auch“ meint die Inhaberin vielleicht den großen Preis und die sichtbare Telefonnummer. Der Designer plant schon einen teuren Dreh mit bildschirmfüllendem Video. Zeig genau, was dir wichtig ist und worauf du gut verzichten kannst."
           }
         ]
       },
@@ -1472,6 +1677,9 @@
         "blocks": [
           {
             "text": "Viele fürchten, das Studio werde die genannte Summe einfach ausschöpfen. Ohne Anhaltspunkt bekommst du aber vielleicht eine einzelne Seite angeboten und vom nächsten ein Portal mit Kundenkonten. Nenne deine Obergrenze und bitte um zwei Varianten: eine für den vollen Betrag und eine für zwei Drittel davon. So siehst du sofort, für welche Funktionen du den Aufpreis zahlst."
+          },
+          {
+            "text": "Ergänze deinen Mailentwurf um einen Satz zur eigenen Mitarbeit. „Dienstags habe ich eine Stunde für Freigaben, Fotos liefere ich selbst, für die Texte brauche ich redaktionelle Hilfe.“ Das Studio kann die Unterstützung gleich ins Budget und deine Zeit in den Kalender aufnehmen."
           }
         ]
       }
@@ -1485,14 +1693,14 @@
     "title": "Freelancer oder Studio: Wer soll deine Website erstellen?",
     "topic": "Dienstleister auswählen",
     "description": "Worin sich Freelancer, Studio und Agentur unterscheiden, wer zu deinem Projekt passt und wie du ihn vor der Zahlung prüfst. Mit kurzem Test.",
-    "answer": "Für eine kleine, klare Aufgabe reicht ein erfahrener Freelancer. Brauchst du Design, Entwicklung und Betreuung zusammen, ist ein Studio einfacher. Wichtiger als die Bezeichnung ist, wer für das Ergebnis geradesteht und auf wen deine Konten laufen.",
+    "answer": "Ein Freelancer verlangt 2.600 €, ein Studio 3.400 € für dieselbe Website. Lohnen sich die 800 € mehr? Frag nach, wer Unterlagen sammelt, Änderungen abstimmt und nach dem Start ans Telefon geht. Ein Teil der Arbeit könnte bei dir landen.",
     "prompt": "Beschreib die Aufgabe und was dir am wichtigsten ist: Preis, Termin oder Betreuung. Wir sagen dir ehrlich, wenn ein Freelancer genügt.",
     "sections": [
       {
         "heading": "Der Unterschied im Alltag",
         "blocks": [
           {
-            "text": "Ein Freelancer erledigt die Arbeit selbst. Du sprichst direkt mit der Person, die deine Website baut, und zahlst kein Projektmanagement. Es gibt eine Schwachstelle: Bei Krankheit oder Urlaub steht die Arbeit still."
+            "text": "Bei einem Freelancer sprichst du meist direkt mit der Person, die deine Website baut. Arbeitet sie allein, koordinierst du die Freigaben selbst und solltest die Urlaubsvertretung früh klären."
           },
           {
             "text": "Ein kleines Studio vereint mehrere Fachleute. Design, Code und Tests liegen bei verschiedenen Personen, und jemand behält den Zeitplan im Blick. Das kostet meistens mehr, dafür musst du Designer und Entwickler nicht selbst koordinieren."
@@ -1533,6 +1741,9 @@
                 "Leichter vertraglich zu regeln"
               ]
             ]
+          },
+          {
+            "text": "Prüfe im Gespräch, wie die Leute tatsächlich arbeiten. Ein Freelancer kann eine feste Urlaubsvertretung haben, während sich im zehnköpfigen Studio nur eine Person mit deinem Buchungssystem auskennt. Frag, wer nächste Woche eine dringende Änderung veröffentlichen könnte und wie gut diese Person das Projekt kennt."
           }
         ]
       },
@@ -1639,6 +1850,20 @@
         ]
       },
       {
+        "heading": "Lohnen sich 800 € mehr für die Projektleitung?",
+        "blocks": [
+          {
+            "text": "Eine Sprachschule hat zwei Angebote. Der Freelancer verlangt 2.600 €, das Studio 3.400 €. Beide liefern Stundenplan, Lehrerprofile und Anmeldeformular. Im ersten Angebot sammelt die Schulleiterin selbst Fotos von acht Lehrkräften ein, stimmt Kursbeschreibungen ab und prüft Termine in drei Sprachfassungen. Im zweiten übernimmt das ein Projektleiter."
+          },
+          {
+            "text": "Schätze nur den Unterschied beim eigenen Aufwand. Das Sammeln und Prüfen kostet vier Abende zu je drei Stunden und weitere vier Stunden am Samstag. Das ergibt 16 Stunden für 800 €, also 50 € pro gewonnener Stunde. Entscheidend ist, wofür du diese Zeit nutzen kannst. Während der Anmeldephase könntest du Gespräche mit den Eltern künftiger Schüler führen."
+          },
+          {
+            "text": "Sind die Fotos schon da, pflegt das Sekretariat den Stundenplan und stehen die Kurse im gedruckten Programm, schrumpft der Vorteil des Studios. Zeig beiden den Ordner und bitte um aktualisierte Angebote. Vielleicht fällt damit schon die Entscheidung."
+          }
+        ]
+      },
+      {
         "heading": "Warnzeichen",
         "blocks": [
           {
@@ -1695,6 +1920,9 @@
         "blocks": [
           {
             "text": "Du schwankst zwischen zwei Anbietern? Gib beiden einen kleinen Auftrag, etwa den Aufbau der Startseite oder eine Reparatur an der alten Website. Schon nach wenigen Arbeitsstunden siehst du, wie jemand nachfragt, Termine hält und Entscheidungen erklärt. Verlange das nicht kostenlos, denn gute Fachleute lehnen dann eher ab."
+          },
+          {
+            "text": "Nimm für den Versuch eine Seite, auf der Kunden nur schwer die passende Leistung finden. Gib beiden dieselben Unterlagen. Frag, was sie zuerst zeigen, was sie weglassen und welche Fragen noch offen sind. Vereinbart eine Korrekturrunde. Am Umgang mit einer Änderung erkennst du viel über die nächsten zwei Monate der Zusammenarbeit."
           }
         ]
       },
@@ -1702,7 +1930,10 @@
         "heading": "Was bei dir bleiben muss",
         "blocks": [
           {
-            "text": "Egal, wer den Vertrag unterschreibt: Nach dem Start braucht dein Unternehmen eigene Zugänge zu Domain, Hosting und Statistik sowie die Designdateien und den Code. Lass im Vertrag festhalten, welche Nutzungsrechte du bekommst. Damit kannst du den Dienstleister in einer Woche wechseln. Ohne diese Dinge fängst du womöglich von vorn an."
+            "text": "Prüfe die Übergabe an einer Aufgabe. In sechs Monaten willst du das Foto auf der Startseite ersetzen. Wo liegt das Original, wer kann die neue Größe vorbereiten und wie geht das Bild online? Lass jemanden aus dem Betrieb die Anleitung ausprobieren."
+          },
+          {
+            "text": "Sichere dem Unternehmen den Zugang zu Domain, Hosting, Statistik und Arbeitsdateien. Kläre die Nutzungsrechte für Code, Gestaltung, Fotos und Schriften. Nutzt der Anbieter ein gemeinsames Studioabo, frag nach den Kosten, die nach Ende der Zusammenarbeit auf dich zukommen."
           }
         ]
       }
@@ -1716,7 +1947,7 @@
     "title": "Brauchst du eine Website, wenn du Instagram hast?",
     "topic": "Website oder Social Media",
     "description": "Wann Instagram genügt, wann dir ohne Website Kunden entgehen und wie du beides günstig verbindest. Mit einem kurzen Check für dein Geschäft.",
-    "answer": "Kommen deine Kunden über Empfehlungen und buchen per Nachricht, kann Instagram genügen. Eine Website brauchst du, wenn man dich bei Google sucht, Preise vergleicht oder dir täglich dieselben Fragen stellt.",
+    "answer": "Wenn morgen tausend weitere Menschen deinen besten Beitrag sehen, was machst du dann am Abend? Buchungen annehmen oder zum vierzigsten Mal erklären, was im Preis enthalten ist? Die Antwort zeigt, ob Instagram reicht und welche Arbeit dir eine Website abnehmen könnte.",
     "prompt": "Schick uns dein Profil und erzähl, woher deine Kunden kommen. Wir sagen dir, ob du jetzt eine Website brauchst oder das Geld anders besser einsetzt.",
     "sections": [
       {
@@ -1812,6 +2043,23 @@
                 "Website mit Beispielen und Anfrage"
               ]
             ]
+          },
+          {
+            "text": "Denk an die zweite Person, die über die Küche mitentscheidet. Sie folgt dem Monteur nicht, hat die Beiträge vom Vorjahr verpasst und bekommt vom Partner einen Link mit der Frage „Was meinst du?“ Öffne ihn in einem Browser, in dem du abgemeldet bist. Erkennst du den Ort, wer die Arbeitsplatte besorgt hat und was die Montage umfasst? Bei wochenlangen Kaufentscheidungen ist ein Link hilfreich, mit dem beide arbeiten können."
+          }
+        ]
+      },
+      {
+        "heading": "Was zwanzig Kundengespräche verraten",
+        "blocks": [
+          {
+            "text": "Nimm die letzten zwanzig Gespräche mit Interessenten. Notiere jeweils die erste Frage, die Zahl der Nachrichten bis zur Einigung und den Grund für das Gesprächsende. Namen und Telefonnummern brauchst du dafür nicht. Achte auf den Moment, in dem du zum dritten Mal am selben Tag dasselbe Bild mit derselben Erklärung verschickst."
+          },
+          {
+            "text": "Angenommen, neun Personen haben nach dem Preis gefragt. Sechs genügte eine Antwort. Drei schickten Küchenpläne und fragten, ob vor der Montage Steckdosen versetzt werden müssen. Der ersten Gruppe hilft womöglich ein angehefteter Beitrag. Für die anderen lohnt sich ein Küchenbeispiel mit Plan, Fotos vor der Montage und einer Liste der Vorarbeiten des Kunden."
+          },
+          {
+            "text": "Veröffentliche das Beispiel zuerst dort, wo du bereits Leser hast. Verschicke in den nächsten Gesprächen den Link und beobachte die Folgefragen. Bekommst du statt „Was muss ich überhaupt tun?“ einen Plan mit markierten Steckdosen und eine Terminanfrage, hast du eine nützliche Seite für die künftige Website gefunden. Braucht niemand den Link, erfährst du das vor dem ersten Designauftrag."
           }
         ]
       },
@@ -1844,6 +2092,9 @@
           },
           {
             "text": "Frag nach einem Monat zehn neue Kunden, wo sie dich gefunden haben. Eine einfache Tabelle mit den Antworten zeigt dir ohne komplizierte Analyse, was funktioniert."
+          },
+          {
+            "text": "Stell zwei Fragen. „Wo haben Sie unsere Arbeit zum ersten Mal gesehen?“ und „Was hat Ihnen bei der Entscheidung geholfen?“ Die Antworten können auseinanderliegen. Jemand sieht eine Küche in einem kurzen Video, speichert es und liest einen Monat später auf der Website, dass du auch fremde Küchen montierst. Wer nur den letzten Klick zählt, unterschätzt leicht das Video."
           }
         ]
       },
@@ -1865,7 +2116,7 @@
     "title": "Website selbst erstellen oder erstellen lassen?",
     "topic": "Selbst machen oder beauftragen",
     "description": "Was deine eigene Zeit kostet, wann Baukasten oder KI genügen und wann es günstiger ist, gleich Fachleute zu beauftragen. Mit Rechner.",
-    "answer": "Ist die Website einfach, hast du Zeit und kostet ein Fehler nichts, dann mach sie selbst. Bringt sie Geld ein oder bist du von früh bis spät beschäftigt, vergleiche deine Stunden mit einem Angebot. Der Abstand ist oft kleiner als gedacht.",
+    "answer": "Der Baukasten kostet 25 € im Monat. Der Samstag, an dem du statt eines bezahlten Shootings deine Website baust, kann teurer sein als das ganze Jahresabo. Rechne beide Varianten durch, bevor du den Auftrag vergibst oder deine Wochenenden verplanst.",
     "prompt": "Schick uns den Link zu dem, was du schon hast. Wir sagen dir, ob du es selbst fertigstellen kannst oder was du besser abgibst.",
     "sections": [
       {
@@ -1934,7 +2185,27 @@
             }
           },
           {
-            "text": "Mit den Startwerten kostet die eigene Lösung 2.700 € und der Auftrag 4.560 €. Ist deine Stunde mehr als 77 € wert, dreht sich das Ergebnis um. Das gilt nicht nur für Anwälte. Überleg, was du verdienst, wenn du in deinem eigentlichen Beruf arbeitest."
+            "text": "Mit den Ausgangswerten kostet die eigene Lösung 2.700 € und der Auftrag 4.560 €. Die Vergabe spart 50 Stunden. Honorar und Betreuung kosten zusammen 3.860 € mehr als das Abo. Geteilt durch 50 ergibt das 77,20 € pro Stunde. Oberhalb dieses Wertes lohnt sich der Auftrag."
+          },
+          {
+            "text": "Rechne zweimal. Bewerte zuerst die Zeit, die du tatsächlich hättest verkaufen können. Ein Fotograf sagt etwa ein Shooting am Samstag ab, um sein Portfolio fertigzustellen. Zieh vom Honorar die Studiomiete und Fahrtkosten ab, die er jetzt spart. So lässt sich der entgangene Verdienst besser einschätzen."
+          },
+          {
+            "text": "Schau im zweiten Durchgang, wie viel Geld im ersten Monat vom Konto abgeht. Selbst wenn sich ein Auftrag wegen deiner Arbeitszeit lohnt, ist die Rechnung jetzt fällig. Ein neuer Betrieb kann durchaus eine Woche Zeit und zu wenig Geld für eine Anzahlung haben. Dann ist der eigene Start sinnvoll."
+          }
+        ]
+      },
+      {
+        "heading": "Was du an den ersten beiden Abenden schaffst",
+        "blocks": [
+          {
+            "text": "Fang mit der unangenehmsten Seite an. Bei einem Fotografen ist das vielleicht die Preisliste. Für ein Shooting gibt es einen Grundpreis, Anfahrtskosten, zwei Varianten der Bildbearbeitung und eine Höchstzahl fertiger Bilder. Passt das auf einen kleinen Bildschirm, schafft die Vorlage wahrscheinlich auch eine kurze Biografie."
+          },
+          {
+            "text": "Stell am ersten Abend ein echtes Angebot zusammen. Lass Farben und Schriften, wie sie sind. Schick einem Bekannten den Link mit einer konkreten Aufgabe. „Wir möchten am Sonntag ein Familienshooting außerhalb der Stadt. Was zahlen wir, wann bekommen wir die Fotos und wie prüfen wir, ob der Termin frei ist?“"
+          },
+          {
+            "text": "Schau dir am zweiten Abend die Antwort an. Hat dein Bekannter die Lieferzeit verwechselt, weil auf der Seite zwei verschiedene Zahlen stehen? Das kannst du selbst lösen. Alles verstanden, aber auf dem Handy verdeckt der Kalender den Sendeknopf? Nimm ein kurzes Video auf und frag nach dem Preis für diese eine Korrektur. Am Ende hast du entweder eine funktionierende Seite oder einen klaren Auftrag."
           }
         ]
       },
@@ -2013,6 +2284,9 @@
           },
           {
             "text": "Umgekehrt geht es auch. Das Studio baut die Grundlage und eine Musterseite, den Rest füllst du nach einer kurzen Anleitung. Lass dir vor Beginn zeigen, wie du in diesem System einen Preis und ein Foto austauschst."
+          },
+          {
+            "text": "Klärt, wie die Übergabe läuft. Traust du dir nach der Einrichtung kein zusätzliches Formularfeld zu, bitte um eine kurze Aufnahme dieser Änderung. Brauchst du dafür jedes Mal einen Entwickler, frag vor der ersten Zahlung nach dem Preis der nächsten Änderung."
           }
         ]
       },
@@ -2037,7 +2311,7 @@
     "title": "Woran erkennst du, dass deine Website ein Redesign braucht?",
     "topic": "Website erneuern",
     "description": "Acht Zeichen einer veralteten Website, ein 15-Minuten-Test am Handy und die Antwort, ob ein paar Änderungen reichen oder ein Redesign nötig ist.",
-    "answer": "Das Alter allein ist kein Grund. Es wird Zeit, wenn Kunden nicht schnell erkennen, was du anbietest, was es kostet und wie sie dich erreichen, oder wenn du dich selbst nicht mehr traust, etwas zu ändern.",
+    "answer": "Die Website der Praxis sieht aus wie 2016. Patienten haben konkretere Beschwerden. Die Preise passen nicht aufs Handydisplay und zur Buchung steht ein Zahnarzt, der längst weg ist. Was sollte die Praxis sofort ändern und wann lohnt sich ein kompletter Umbau?",
     "prompt": "Schick uns die Adresse deiner Website und nenne eine Sache, die dich daran stört. Wir sagen dir, ob ein paar Änderungen reichen.",
     "sections": [
       {
@@ -2048,6 +2322,9 @@
           },
           {
             "text": "Bitte danach jemanden, der deine Firma nicht kennt, um dasselbe. Hilf nicht. Wenn die Person blinzelt, zurückgeht oder fragt „Wo muss ich drücken?“, bekommst du die nützlichsten Hinweise für ein Redesign."
+          },
+          {
+            "text": "Verrate in der Aufgabe keine Schaltflächen. „Öffne den Bereich Fachpersonal“ prüft, ob jemand ein Menü lesen kann. „Du möchtest wieder zu der Zahnärztin vom letzten Winter, erinnerst dich aber nur an ihr Gesicht. Wie gehst du vor?“ zeigt dir, wo Besucher Fotos, Sprechzeiten und die Auswahl einer bestimmten Person erwarten."
           }
         ]
       },
@@ -2141,6 +2418,9 @@
           },
           {
             "text": "Zuerst bringt die Praxis die Preise aus der Datei auf die Seite, aktualisiert das Team und setzt den Terminbutton nach oben. Das sind wenige Arbeitstage. Einen Monat später prüft sie, ob weniger Anrufe zu Preisen kommen. Erst dann entscheidet sie über den Rest. Womöglich wird das große Projekt nur halb so groß."
+          },
+          {
+            "text": "Ein mögliches Ergebnis sieht erfreulich aus. Nur noch halb so viele Menschen rufen wegen der Preise an. Dem Empfang fällt aber auf, dass auch die telefonischen Buchungen zurückgehen und online keine hinzukommen. Ruf vor der Feier die Nummer auf der neuen Seite an. Vielleicht ist mit der Preisliste die Telefonnummer einer anderen Filiale auf die Seite gelangt."
           }
         ]
       },
@@ -2152,6 +2432,23 @@
           },
           {
             "text": "Sammle die Kundenfragen des letzten Monats aus E-Mails und Anrufen. Haben fünf Leute nach Parkplätzen gefragt, ist das für die neue Website wichtiger als eine Animation auf der Startseite."
+          }
+        ]
+      },
+      {
+        "heading": "Wie oft muss man einen Namen ändern?",
+        "blocks": [
+          {
+            "text": "Es gibt einen weiteren Grund für einen Umbau, den Besucher lange übersehen können. Eine neue Zahnärztin kommt ins Team. Der Empfang ergänzt das Foto auf der Teamseite und ändert dann von Hand die Listen auf fünf Behandlungsseiten, zwei Standortseiten und im Buchungsformular. Einen Monat später bietet die englische Seite immer noch Termine beim Vorgänger an."
+          },
+          {
+            "text": "Miss die Zeit vom Eingang des Fotos bis zur letzten veröffentlichten Änderung. Schreib alle Stellen auf und markiere diejenigen, die dir erst beim zweiten Durchgang eingefallen sind. Lass einen Kollegen die Aufgabe mit deiner Liste auf einer Kopie der Website wiederholen. Welchen Schritt hat er übersehen?"
+          },
+          {
+            "text": "Weichen die Angaben selbst mit Anleitung voneinander ab, lass ein gemeinsames Teamverzeichnis kalkulieren. Name, Foto und Standort werden dort einmal geändert und die Behandlungsseiten übernehmen die Angaben. Kläre getrennt, woher der Buchungskalender seine Informationen bezieht. Vielleicht betreibt ihn ein anderer Anbieter."
+          },
+          {
+            "text": "Für diesen Umbau gibt es einen einfachen Abnahmetest. Nach dem Standortwechsel verschwindet die bisherige Adresse aus Profil, Leistungsliste und Buchungsformular. Wer einen alten Link zur Zahnärztin öffnet, findet sie weiterhin."
           }
         ]
       },
@@ -2192,7 +2489,7 @@
     "title": "Website erneuern, ohne bei Google zu verschwinden",
     "topic": "Redesign und Google",
     "description": "Warum nach einem Redesign Besucher fehlen, was eine Weiterleitung ist und welche Liste dein Dienstleister braucht. Ohne Fachbegriffe erklärt.",
-    "answer": "Behalte die Adressen wichtiger Seiten. Muss sich eine ändern, leite die alte auf die neue weiter. Lösche keine Texte, über die man dich findet. Kleine Schwankungen nach dem Start sind normal, ein starker Einbruch hat fast immer eine konkrete Ursache.",
+    "answer": "Eine Seite bekam 80 Klicks pro Woche aus der Google-Suche. Nach dem Redesign sind es zwölf. Verlierst du Kunden oder schaust du nur auf die alte Adresse? Sichere vor dem Umzug die wichtigsten Seiten und ihre Suchanfragen, damit du das später unterscheiden kannst.",
     "prompt": "Schick uns deine aktuelle Website und den geplanten Termin. Wir erstellen eine Liste der Seiten, die du nicht verlieren darfst.",
     "sections": [
       {
@@ -2267,6 +2564,26 @@
         ]
       },
       {
+        "heading": "Drei alte Adressen, drei verschiedene Entscheidungen",
+        "blocks": [
+          {
+            "text": "Beginne die Umzugstabelle mit den genauen Links. „Dacharbeiten“ und „Dachreparatur“ lassen sich einen Monat später leicht verwechseln. Kopiere jede Adresse aus dem Browser und notiere daneben, was Besucher dort erwarten. Für den Dachdecker ergeben sich drei Möglichkeiten."
+          },
+          {
+            "text": "Die Reparaturseite bleibt an ihrem Platz. Die bisherige Adresse öffnet nach der Veröffentlichung direkt die überarbeitete Seite. Eine Weiterleitung wäre hier unnötig."
+          },
+          {
+            "text": "Zwei Projektgalerien werden zusammengelegt. Prüfe, ob die neue Sammlung Fotos aus beiden enthält. Richte von jeder wegfallenden Adresse eine dauerhafte Weiterleitung direkt zur fertigen Galerie ein. Im Bericht des Entwicklers steht dafür etwa 301 oder 308. Ersetze auch die Links im eigenen Menü durch die neue Adresse."
+          },
+          {
+            "text": "Die Meldung über einen Ruhetag im Mai 2017 entfällt ersatzlos. Hier passt eine Seite mit dem Statuscode 404 und hilfreichen Links zu aktuellen Öffnungszeiten und Kontakt. Eine pauschale Weiterleitung zur Startseite ließe die Besucher rätseln, wo die gesuchte Information geblieben ist."
+          },
+          {
+            "text": "Prüfe die Tabelle rückwärts. Öffne die neue Galerie und suche ein Dach, das du aus dem alten Prospekt kennst. Selbst die beste Weiterleitung bringt kein vergessenes Foto zurück."
+          }
+        ]
+      },
+      {
         "heading": "Wirf keine Texte weg, nur weil es schöner aussieht",
         "blocks": [
           {
@@ -2323,6 +2640,9 @@
           },
           {
             "text": "Der vierte Punkt wirkt unwichtig, ist aber ein klassischer Fehler. Während der Arbeit wird eine Website absichtlich vor Google versteckt. Beim Start muss diese Sperre weg, und manchmal denkt niemand daran."
+          },
+          {
+            "text": "Öffne eine neue Seite in der URL-Prüfung der Search Console. Lass dir zeigen, ob Google die veröffentlichte Seite erreichen kann und welche Adresse ihr als Hauptversion angegeben habt. Entwickler nennen sie die kanonische URL. Verweist sie noch auf die Testumgebung, korrigiert die Vorlage und prüft weitere Seiten desselben Typs. Ein Fehler in der Vorlage kann den ganzen Katalog betreffen."
           }
         ]
       },
@@ -2338,6 +2658,9 @@
               "Eine Seite bringt keine Besucher mehr. Prüfe Adresse und Text.",
               "Die Besuche brechen auf der ganzen Website ein. Ruf am selben Tag deinen Dienstleister an und lass Sperre und Weiterleitungen prüfen."
             ]
+          },
+          {
+            "text": "Zähle Klicks für dieselbe Leistung zusammen. Die Dachrinnenreinigung bekam vor dem Umzug 80 Klicks pro Woche. Danach verzeichnet die alte Adresse zwölf und die neue 65. Allein die alte Zeile sieht erschreckend aus. Zusammen kommt die Leistung auf 77 Klicks. Prüfe jetzt Suchbegriffe und Anfragen. Der Vergleich ist sinnvoll, wenn beide Seiten dieselbe Frage beantworten."
           }
         ]
       },
@@ -2356,7 +2679,11 @@
     "links": [
       "when-to-redesign",
       "website-after-launch"
-    ]
+    ],
+    "reference": {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google — Websiteumzug mit URL-Änderungen"
+    }
   },
   "app-development-cost": {
     "title": "Was kostet es, eine App entwickeln zu lassen?",
@@ -2424,6 +2751,12 @@
                 ]
               ]
             }
+          },
+          {
+            "text": "Teile die 120 Stunden so auf, dass ihr darüber sprechen könnt. Beispielsweise 16 Stunden für den Ablauf in der Disposition und einen Prototyp, 24 für die Gestaltung, 32 für Formular und Kalender und weitere 24 für Speicherung und Weitergabe der Anfrage. Es bleiben 24 Stunden für Tests, Korrekturen und Veröffentlichung. Andere Abläufe verschieben diese Anteile."
+          },
+          {
+            "text": "In diesem Kalender gibt der Kunde einen Wunschtag an. Für die feste Zusage eines Teams um 9 Uhr müsst ihr die vorherige Reinigung und die Fahrtzeit berücksichtigen. Das erfordert eine neue Schätzung, auch wenn der Kalender genauso aussieht."
           }
         ]
       },
@@ -2442,7 +2775,10 @@
         "heading": "Brauchst du App Store und Google Play?",
         "blocks": [
           {
-            "text": "Für viele Dienste reicht eine App, die sich über einen Link im Browser öffnet. Niemand muss sie herunterladen, und Updates sehen alle sofort. Die Stores lohnen sich, wenn die App täglich genutzt wird, offline funktionieren soll oder besondere Funktionen des Handys braucht."
+            "text": "Frag Kunden und Teamleitung getrennt. Der Kunde öffnet einmal im Monat einen Link. Die Teamleitung erfasst den ganzen Tag erledigte Arbeiten, auch in Kellern ohne Empfang. Beide brauchen vielleicht unterschiedliche Lösungen. Prüfe für das Team zuerst, was aus einem offline erfassten Auftrag wird, wenn das Handy wieder Empfang hat."
+          },
+          {
+            "text": "Für eine Buchungsanfrage reicht meist der Browser. Ist die Arbeit ohne Empfang wichtig, lass sie dir auf den Handys des Teams zeigen. Manche Aufgaben funktionieren auch im Browser offline. Kalkuliere die Veröffentlichung in den Stores getrennt, sobald feststeht, welche Funktionen ihr auf den Geräten braucht."
           },
           {
             "table": [
@@ -2458,13 +2794,13 @@
               ],
               [
                 "Updates",
-                "Sofort für alle",
+                "Beim Laden der neuen Websiteversion",
                 "Oft nach einer Prüfung durch den Store"
               ],
               [
                 "Geeignet für",
                 "Buchungen, Bestellungen, Konten",
-                "Tägliche Nutzung"
+                "Apps, die Nutzer im Store suchen"
               ],
               [
                 "Entwicklerkonto",
@@ -2527,6 +2863,20 @@
         ]
       },
       {
+        "heading": "Wie viele Buchungen rechtfertigen die zusätzlichen 9.600 €?",
+        "blocks": [
+          {
+            "text": "Zwischen den beiden Varianten liegen 96 Arbeitsstunden. Angenommen, Konten, Bezahlung und Mitarbeiterbereich sparen der Verwaltung zusammen acht Minuten pro Reinigung. Bei Personalkosten von 30 € pro Stunde macht das 4 € je Buchung. Um die Differenz auszugleichen, braucht ihr 2.400 solcher Buchungen."
+          },
+          {
+            "text": "Bei hundert Reinigungen im Monat sind das zwei Jahre, bei vierhundert ein halbes Jahr. Zahlungsgebühren, die Differenz bei der Wartung und Hilfe bei vergessenen Passwörtern fehlen in der Rechnung. Ebenso fehlen zusätzliche Aufträge, die abends ohne die Disposition eingehen können."
+          },
+          {
+            "text": "Prüfe die unsicherste Annahme. Nimm zehn Buchungen von gestern und miss, wie lange die Disposition allein für Dateneingabe und Zahlungskontrolle gebraucht hat. Ging es am Telefon hauptsächlich um Parkplätze und den Zugang zur Wohnung, spart ein Kundenkonto mit Bestellhistorie kaum die vollen acht Minuten."
+          }
+        ]
+      },
+      {
         "heading": "Warum Angebote um das Dreifache auseinanderliegen",
         "blocks": [
           {
@@ -2554,8 +2904,8 @@
   "app-idea-first-steps": {
     "title": "Du hast eine App-Idee. Womit fängst du an?",
     "topic": "Von der Idee zum Produkt",
-    "description": "Schritte von der Idee zur ersten Version, ganz ohne technisches Vorwissen. Wie du die Nachfrage testest, die Aufgabe beschreibst und Geld sparst.",
-    "answer": "Beginne mit fünf Gesprächen mit künftigen Nutzern und noch nicht mit einem Programmierer. Beschreib dann die eine Handlung, die ihr Problem löst, probiere sie von Hand aus und gib erst danach eine erste Version in Auftrag.",
+    "description": "Wie du die Nachfrage für eine App prüfst, erste Nutzer findest und die wichtigsten Funktionen auswählst. Ein Beispiel mit einem Gassiservice.",
+    "answer": "„Das würde ich nutzen“ hört man gern. „Ich brauche heute um sieben jemanden. Was kostet das?“ gibt dir die Chance, die Idee auszuprobieren. Beginne mit fünf Gesprächen und erfülle die erste Anfrage von Hand, solange das Entwicklungsbudget noch da ist.",
     "prompt": "Erzähl uns deine Idee in drei Sätzen. Wir sagen dir, was du kostenlos testen kannst und was in die erste Version gehört.",
     "sections": [
       {
@@ -2606,10 +2956,16 @@
         "heading": "Schritt zwei: mit fünf Menschen sprechen",
         "blocks": [
           {
-            "text": "Wähle Leute, die dieses Problem im letzten Monat hatten. Frag nicht „Würde dir so eine App gefallen?“, denn aus Höflichkeit sagen alle Ja. Frag, was beim letzten Mal passiert ist, was sie getan und ausgegeben haben und was sie geärgert hat."
+            "text": "Frag Hundehalter, wann sie zuletzt jemanden für eine Gassirunde suchen mussten. Sprich ausführlicher mit denen, die das gerade erlebt haben. Was haben sie getan und ausgegeben? Was hat sie geärgert?"
           },
           {
-            "text": "Fällt dreien von fünf kein einziger Fall ein, ist das Problem vielleicht zu selten. Das nach fünf Gesprächen zu erfahren ist deutlich angenehmer als nach fünf Monaten Entwicklung."
+            "text": "Findest du im Bekanntenkreis kaum fünf aktuelle Beispiele, frag in einer anderen Gruppe. Menschen im Schichtdienst haben womöglich andere Bedürfnisse als Leute im Homeoffice."
+          },
+          {
+            "text": "So könnte das Gespräch weitergehen. „Sie sagten, am Ende hat ein Nachbar geholfen. Um wie viel Uhr haben Sie ihm geschrieben? Wen hatten Sie vorher angerufen? Warum haben Sie die Person vom letzten Mal nicht gefragt?“ Lass dein Gegenüber den Ablauf rekonstruieren. Warte mit der Erklärung, wie deine App alles lösen würde."
+          },
+          {
+            "text": "Vielleicht kommt ein entscheidendes Detail. „Ich wusste, wer Zeit hat, aber mein Hund hat Angst vor Fremden.“ Jetzt hast du eine andere Aufgabe. Vielleicht müssen Halter vorab zwei Ersatzpersonen kennenlernen, damit sie im Krankheitsfall eine davon anrufen können. Eine Karte mit freien Fremden in der Nähe hilft da wenig."
           }
         ]
       },
@@ -2641,6 +2997,20 @@
           },
           {
             "text": "Beim Hundebeispiel zeigt sich vielleicht, dass sich leicht jemand zum Ausführen findet. Schwierig sind die Schlüsselübergabe und die Gewissheit, dass alles in Ordnung ist. Dann braucht die erste Version ein Foto vom Spaziergang und einen Vermerk zum Schlüssel statt einer Karte mit Bewertungen."
+          }
+        ]
+      },
+      {
+        "heading": "Wie wertest du die Probewoche aus?",
+        "blocks": [
+          {
+            "text": "Lege vorher fest, welches Ergebnis einen weiteren Versuch rechtfertigt. Angenommen, du kannst fünf Spaziergänge in einem Viertel von Hand organisieren. Diese Woche möchtest du mindestens drei Buchungen zum angegebenen Preis und wissen, wie lange die Vermittlung dauert. Das ist eine Bedingung für einen kleinen Versuch. Für eine stadtweite Nachfrageprognose reichen die Daten kaum."
+          },
+          {
+            "text": "Am Freitag liegen zehn Anfragen vor, zwei Spaziergänge und acht Absagen. Sortiere die Absagen, bevor du die Idee aufgibst. Fünf Personen brauchten morgens um sieben Hilfe, deine Helfer beginnen erst um neun. Zwei Halter wohnten außerhalb des Viertels. Nur eine Person fand den Preis zu hoch."
+          },
+          {
+            "text": "Suche nächste Woche eine Frühaufsteherin und wiederhole das Angebot im selben Viertel zum selben Preis. Änderst du Preis, Gebiet und Zeiten gleichzeitig, erfährst du kaum, was gewirkt hat. Sind die frühen Termine ausgebucht, solltest du als Nächstes mit Leuten sprechen, die regelmäßig um sieben anfangen würden."
           }
         ]
       },
@@ -2757,6 +3127,9 @@
         "blocks": [
           {
             "text": "Teile das Budget in drei Teile: die erste Version, Korrekturen nach dem Kontakt mit echten Nutzern und die Betreuung. Gibst du alles für den Start aus, fehlt es beim wertvollsten Teil, nämlich bei den Änderungen, sobald Menschen die App tatsächlich verwenden."
+          },
+          {
+            "text": "Halte für den zweiten Teil des Budgets Fragen fest, die sich am Schreibtisch kaum beantworten lassen. Buchen die Leute einen zweiten Spaziergang bei derselben Person? Wollen sie ihn vorab vereinbaren? Nimm die Liste nach den ersten Folgebuchungen wieder zur Hand. Fragen Kunden selbst nach einer Möglichkeit, ihren Lieblingshelfer zu speichern, habt ihr einen guten Grund für die nächste Funktion."
           }
         ]
       }
@@ -2838,6 +3211,12 @@
           },
           {
             "text": "Die Reihenfolge ist wichtig. Ohne Domain öffnet sich die Website nicht, auch wenn du den ganzen Code hast. Und eine neue Website unter anderer Adresse verliert deine bisherigen Besucher und E-Mails."
+          },
+          {
+            "text": "Sortiere anstehende Termine nach Dringlichkeit. Am Mittwoch läuft das Baukastenabo aus, nächsten Monat wird die Domain verlängert und morgen startet eine Anzeige für eine Seite, die noch fehlt. Die geplante Kampagne kannst du sofort pausieren und beim Anbieter die Verlängerung klären. Dafür brauchst du noch keinen neuen Entwickler."
+          },
+          {
+            "text": "Nimmt die Website Bestellungen an, lass in den nächsten Tagen eine Person die Eingänge mit Mails und Anrufen abgleichen. Sorge dafür, dass sie Käufer erreichen kann. So gewinnst du Zeit für die Bestandsaufnahme und behältst laufende Aufträge im Blick."
           }
         ]
       },
@@ -2891,6 +3270,20 @@
         ]
       },
       {
+        "heading": "Was belegt eine bezahlte Rechnung?",
+        "blocks": [
+          {
+            "text": "Die Buchhaltung findet drei Rechnungen. Eine für die „Erstellung der Website“, eine für die jährliche Betreuung und eine für zehn Postfächer. Alle sind bezahlt. Kann die Firma ihre Domain selbst verlängern? Das ist noch offen. In der Betreuung stecken vielleicht Domain, Server und eine Arbeitsstunde pro Monat, während beim Anbieter das Studio als Rechnungsempfänger steht."
+          },
+          {
+            "text": "Schreib eine Zeile pro Dienst. Etwa „E-Mail — eigener Vertrag, Buchhaltung sieht Rechnungen, Administrator kann sich anmelden. Domain — laut Auftragnehmer in der Betreuung enthalten, Bestätigung vom Registrar fehlt noch.“ In der nächsten Nachricht kannst du gezielt nach den Lücken fragen."
+          },
+          {
+            "text": "Achte besonders auf die Postfächer. Läuft die Wiederherstellung des Hostingzugangs über dieselbe Domain, bewahre offizielle Supportkontakte und Vertragsnummern unabhängig von der Firmenmail auf. Teile dem Anbieter über einen Kanal der Firma eine zweite Kontaktmöglichkeit mit. Lass vor und nach Änderungen an den Domaineinstellungen den Versand und Empfang von Mails prüfen."
+          }
+        ]
+      },
+      {
         "heading": "Wenn die Domain auf den Entwickler läuft",
         "blocks": [
           {
@@ -2907,7 +3300,7 @@
           {
             "list": [
               "Erstelle eine vollständige Kopie von Website und Datenbank.",
-              "Ändere die Passwörter und aktiviere die Anmeldung in zwei Schritten.",
+              "Ändere die Passwörter und aktiviere die Mehrfaktorauthentifizierung.",
               "Entferne alte Benutzerkonten, aber kläre vorher, was davon abhängt.",
               "Prüfe, über welche Karte Domain und Hosting bezahlt werden.",
               "Schick eine Testanfrage."
@@ -2950,6 +3343,9 @@
           },
           {
             "text": "Hörst du „Das ist alles furchtbar und muss neu geschrieben werden“, lass dir Beispiele zeigen. Manchmal stimmt es. Manchmal arbeitet jemand einfach lieber mit eigenem Code."
+          },
+          {
+            "text": "Lass die Prüfung getrennt von den weiteren Arbeiten abrechnen. Auch wenn du danach jemand anderen beauftragst, brauchst du die Liste der gefundenen Unterlagen, fehlenden Teile und fälligen Zahlungen. Lass dazuschreiben, was tatsächlich geprüft wurde. Zwischen „Archiv erhalten“ und „Shop aus dem Archiv gestartet und Testbestellung aufgegeben“ liegt ein großer Unterschied."
           }
         ]
       },
@@ -2974,7 +3370,7 @@
     "title": "Deine KI-Website hat Fehler. Wie geht es weiter?",
     "topic": "KI-Website reparieren",
     "description": "Eine einfache Anleitung, wenn du mit deiner KI-Website feststeckst. Was du selbst prüfst, wie du den Fehler beschreibst und wann du Hilfe holst.",
-    "answer": "Hör auf, im Chat weiter zu ändern, sichere die funktionierende Version und beschreib einen Fehler Schritt für Schritt. Geht es ums Aussehen, kannst du ihn selbst beheben. Geht es um Anfragen, Geld oder fremde Daten, lass zuerst Fachleute darauf schauen.",
+    "answer": "Wenn du nach dem dritten „Jetzt ist es wirklich behoben“ die Website kaum noch öffnen magst, mach eine Chatpause. Sichere die letzte funktionierende Version. Wähle einen Fehler, den du reproduzieren kannst, und entscheide, ob du die Korrektur selbst sicher prüfen kannst.",
     "prompt": "Schick uns den Link und beschreib einen Fehler: was du angeklickt hast, was du erwartet hast und was passiert ist. Damit fangen wir an.",
     "sections": [
       {
@@ -3005,6 +3401,12 @@
               ],
               "footer": "Immer nur ein Fehler auf einmal"
             }
+          },
+          {
+            "text": "Beschrifte die letzten drei Versionen in einfachen Worten. „Montag funktionierte das Menü, aber die Telefonnummer war alt. Dienstag stimmte die Nummer, auf dem Handy fehlte die Schaltfläche. Mittwoch war sie zurück, das Formular verschickte nichts mehr.“ Vielleicht ist es einfacher, auf einer Kopie vom Montag die Nummer erneut zu ändern, als den Mittwoch weiter zu reparieren."
+          },
+          {
+            "text": "Trenne die Seitenversionen von den Vorgängen im Betrieb. Während der Menüarbeit können neue Bestellungen eingegangen sein. Kläre zuerst, was die Wiederherstellung beim Anbieter genau zurücksetzt und wo die neuen Einträge bleiben."
           }
         ]
       },
@@ -3097,6 +3499,23 @@
         ]
       },
       {
+        "heading": "Wie du der KI eine einzelne Änderung beschreibst",
+        "blocks": [
+          {
+            "text": "Angenommen, auf einem schmalen Bildschirm ist der deutsche Text der Buchungsschaltfläche abgeschnitten. Mit „Mach die mobile Ansicht schöner“ gibst du dem Baukasten die ganze Seite zur Bearbeitung. Versuche eine Aufgabe, deren Ergebnis du in einer Minute prüfen kannst."
+          },
+          {
+            "text": "„Auf einer Kopie der Buchungsseite fehlt bei 360 Pixeln Bildschirmbreite das Ende der Beschriftung. Erlaube einen Umbruch in die zweite Zeile. Behalte Wortlaut, Farbe, Link und Reihenfolge der Elemente bei. Erkläre vor einer Änderung des gemeinsamen Schaltflächenstils, wo er noch verwendet wird.“"
+          },
+          {
+            "text": "Prüfe zuerst die lange Beschriftung. Wechsle dann in eine Sprache mit kurzem Text. Öffne zum Schluss das Menü und schau nach, ob dieselbe Schaltfläche im Kopfbereich noch neben das Logo passt. Hat die Korrektur nur geklappt, weil das Logo verschwunden ist, verwirf den Vorschlag und geh zur gespeicherten Kopie zurück."
+          },
+          {
+            "text": "Diese Art von Auftrag hat Grenzen. Abgeschnittenen Text siehst du sofort. Ob ein Klick genau einen Termin erzeugt hat, muss jemand im Kalender nachprüfen."
+          }
+        ]
+      },
+      {
         "heading": "Fünf Prüfungen ohne Programmierkenntnisse",
         "blocks": [
           {
@@ -3154,6 +3573,9 @@
           },
           {
             "text": "Füge einen Screenshot hinzu. Mach persönliche Daten von Kunden darauf unkenntlich."
+          },
+          {
+            "text": "Tritt der Fehler nur gelegentlich auf, lass die Ursache offen. Nenne die Häufigkeit und den letzten Schritt davor. „Zwei von fünf Versuchen schlugen fehl. Beide Male hatte ich zuerst von Deutsch auf Englisch gewechselt. Öffne ich die englische Seite direkt, kommt die Mail an.“ Selbst wenn die Sprache keine Rolle spielt, hat der Entwickler zwei Wege zum Vergleich."
           }
         ]
       },
@@ -3201,6 +3623,9 @@
           },
           {
             "text": "Lass zuerst einen Fehler beheben. Die dafür nötige Zeit sagt mehr über den Rest der Website aus als ein langer Bericht."
+          },
+          {
+            "text": "Öffne zum Schluss den gewohnten Link im Firmenprofil. Prüfe, ob die Korrektur dort sichtbar ist und die Schaltflächen auf benachbarten Seiten noch funktionieren. Bekommst du für jede Vorführung eine neue Vorschauadresse, kläre, wie die Änderung auf die Hauptseite kommt und wer sie veröffentlicht."
           }
         ]
       },
@@ -3226,7 +3651,7 @@
     "title": "Was solltest du auf deiner Website prüfen, bevor du wirbst?",
     "topic": "Bereit für Werbung",
     "description": "Der Website-Check vor Google Ads in einfachen Worten. Was eine Anfrage kosten kann, was du zuerst reparierst und wie du kein Budget verschwendest.",
-    "answer": "Prüfe drei Dinge: Besucher sehen, was die Anzeige versprochen hat, sie erreichen dich vom Handy aus, und du erfährst, woher sie kamen. Solange eines davon nicht klappt, bezahlt deine Werbung Besuche und keine Kunden.",
+    "answer": "600 € Werbung bringen acht Anfragen zu je 75 €. Was hat ein Kunde gekostet? Damit du das nach dem Start beantworten kannst, prüfe vor dem ersten bezahlten Klick die Zielseite, das Telefon und die Erfassung der Aufträge.",
     "prompt": "Schick uns die Seite, auf die deine Anzeige führt, und dein geplantes Monatsbudget. Wir prüfen sie, bevor du den ersten Klick bezahlst.",
     "sections": [
       {
@@ -3290,6 +3715,12 @@
           },
           {
             "text": "Vergleiche das mit deinem Verdienst. Bringt ein Auftrag 40 € Gewinn, lohnt sich eine Anfrage für 75 € nicht. Bringt er 900 €, kannst du weitermachen, selbst wenn nur jeder Vierte kauft."
+          },
+          {
+            "text": "Rechne die acht Anfragen zu Ende. Werden zwei davon zu Kunden, kostet jeder Neukunde 300 €. Angenommen, die geänderte Seite bringt zwölf Anfragen und weiterhin zwei Käufer. Die Anfrage kostet nur noch 50 €, die Kosten pro Neukunde bleiben gleich. Dafür bearbeitet der Vertrieb vier zusätzliche Anfragen."
+          },
+          {
+            "text": "Halte vor dem Start fest, was nach Arbeitslohn, Ersatzteilen und Fahrtkosten pro erledigtem Auftrag übrig bleibt. Bleiben 180 € und kostet die Kundengewinnung 300 €, fehlen beim ersten Auftrag 120 €. Beziehe Folgeaufträge ein, sobald du dazu Erfahrungswerte hast."
           }
         ]
       },
@@ -3362,6 +3793,23 @@
         ]
       },
       {
+        "heading": "Wie aus einer Anfrage auf dem Papier drei werden",
+        "blocks": [
+          {
+            "text": "Teste die tatsächliche Zielseite. Öffne den vorbereiteten Link ohne bezahlten Anzeigenklick. Tippe auf die Telefonnummer, brich den Anruf aber ab. Sende dann eine Testanfrage und lade die Bestätigungsseite zweimal neu. Wie viele Neukunden zeigt der Bericht?"
+          },
+          {
+            "text": "Landet jeder Tipp auf die Telefonnummer zusammen mit Formularversand und Aufrufen der Bestätigungsseite in einer Spalte, kann ein Kontaktversuch wie mehrere Erfolge aussehen. Trenne die Ereignisse. Ein Tipp zeigt Interesse. Beim Vertrieb sollten genau eine neue Anfrage und kein geführtes Telefonat ankommen."
+          },
+          {
+            "text": "Versuche es erneut mit einer ungültigen Mailadresse. Fordert das Formular eine Korrektur, während die Statistik den Druck auf „Senden“ bereits als Anfrage zählt? Lass den Erfolg erst nach bestätigtem Eingang erfassen. Notiere die Testzeit, damit du den Versuch später aus dem Verkaufsbericht herausnehmen kannst."
+          },
+          {
+            "text": "Lehnen einige Besucher die Analyse ab, können Websitebericht und Vertriebszahlen voneinander abweichen. Führe Anfragen unbekannter Herkunft getrennt. Wer sie auf Verdacht Anzeigen zuordnet, riskiert eine falsche Budgetentscheidung."
+          }
+        ]
+      },
+      {
         "heading": "Wer die Anfrage beantwortet",
         "blocks": [
           {
@@ -3369,6 +3817,9 @@
           },
           {
             "text": "Zeig keine Anzeigen für Anrufe, wenn niemand ans Telefon geht. Die Uhrzeiten kannst du in den Einstellungen wählen. Einfacher lässt sich kaum Geld sparen."
+          },
+          {
+            "text": "Spielt auch das Gespräch durch, bei dem ihr heute nicht mehr helfen könnt. Der letzte Termin ist seit zehn Minuten vergeben, die Anzeige verspricht weiterhin einen Besuch am selben Tag. Wer merkt, dass der Kalender voll ist? Gib der Disposition einen schnellen Kontakt zur Anzeigenbetreuung. Bereite eine Seite mit dem nächsten freien Termin vor und entferne das Versprechen aus der Anzeige, sobald ihr es nicht mehr halten könnt."
           }
         ]
       },

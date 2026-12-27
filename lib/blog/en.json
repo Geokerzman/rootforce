@@ -3,14 +3,15 @@
     "title": "Why your AI-built app breaks in production",
     "topic": "AI Project Rescue",
     "description": "A customer pays and still sees a locked account. Follow one order from checkout to access before paying for a rewrite.",
-    "answer": "A demo usually proves that one person can finish a task once. Production asks a different question. What happens when the same task runs twice, finishes late or stops halfway through?",
+    "answer": "Your customer has a receipt. You have the money. And the app is asking them to buy the course again. How did yesterday’s flawless demo turn into today’s support ticket? Follow one order from checkout to the first lesson.",
     "prompt": "Tell us which action failed, who was affected and when it last worked. Leave out personal data and passwords.",
     "sections": [
       {
         "heading": "Payment received, account still locked",
         "paragraphs": [
           "Imagine a course platform that grants access when the buyer returns from checkout. It works perfectly in a recorded demo. A real buyer pays on their phone and closes the tab. The money arrives. The lesson stays locked.",
-          "Ask the developer to trace a single order through the payment provider, your order record and the permission to view the course. If the third step depends on the customer returning, sending another confirmation email won’t fix it."
+          "Ask the developer to trace a single order through the payment provider, your order record and the permission to view the course. If the third step depends on the customer returning, sending another confirmation email won’t fix it.",
+          "Where does AI come in? Imagine asking the builder on Monday to unlock lesson one after payment. On Wednesday you add the option to buy the course as a gift. In the first version the buyer and student were the same person. Now there are two people. Both screens can look perfect while the app still enrols whoever paid. Look at the last feature you added and write down which earlier assumption it changed."
         ],
         "list": [],
         "diagram": {
@@ -35,7 +36,17 @@
       {
         "heading": "Can the same event arrive twice?",
         "paragraphs": [
-          "Stripe can deliver a webhook more than once. A repair should let the server verify payment and grant access exactly once per purchase. Test that promise with a credit pack. Buy 50 credits in a test environment, repeat delivery and check that the balance stays at 50."
+          "Stripe can deliver a webhook more than once. A repair should let the server verify payment and grant access exactly once per purchase. Test that promise with a credit pack. Buy 50 credits in a test environment, repeat delivery and check that the balance stays at 50.",
+          "Now spend seven credits before the second notification arrives. The balance should stay at 43. A quick fix that sets the balance to 50 every time would pass the first test and quietly erase the customer’s spending in the second. Buy another pack with the same account. You should now have 93. This last step catches a fix that mistakes a second purchase of the same product for a duplicate."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What does the buyer see while they wait?",
+        "paragraphs": [
+          "Back to the student. She opens the course page again, sees “Buy now” and pays a second time. You now have two genuine purchases. Even perfect handling of duplicate notifications won’t prevent that second charge.",
+          "Give the order two distinct messages. While the payment provider is still processing the transaction, try “Checking payment for order 184. Refresh status.” Once payment is confirmed and the lessons are being unlocked, switch to “Payment received. Preparing your course.” Give the student a time to expect access and a way to reach the school if it passes.",
+          "Try the disappointing outcome too. The bank eventually declines the payment and the student comes back an hour later. Now she needs the pay button again. A permanent “Please wait” costs the school a sale."
         ],
         "list": []
       },
@@ -83,11 +94,17 @@
       {
         "heading": "What should a rescue quote include?",
         "paragraphs": [
-          "Separate the cost of restoring affected accounts from the cost of fixing future orders. Ask for a reconciliation report, a repeatable test for a closed tab and a way to spot paid orders without access. A green checkout screen proves none of those things."
+          "Separate the cost of restoring affected accounts from the cost of fixing future orders. Ask for a reconciliation report, a repeatable test for a closed tab and a way to spot paid orders without access. A green checkout screen proves none of those things.",
+          "Get specific about the alert. Suppose the school promises access within ten minutes. Payment clears at 7 pm. At 7:10 the student still has no enrolment. Who sees the stranded order number on a Friday evening? Can that person help before class starts at 7:30? Arrange a dry run with whoever is covering support that night.",
+          "Finally, ask the developer to show you where the test for this failure lives in the project. Next time someone asks an AI tool to add a discount code to checkout, the team should be able to rerun the closed-tab purchase in a few minutes."
         ],
         "list": []
       }
-    ]
+    ],
+    "reference": {
+      "url": "https://docs.stripe.com/checkout/fulfillment",
+      "label": "Stripe — fulfilling orders after payment"
+    }
   },
   "vibe-coding-repair-cost": {
     "title": "How much does it cost to fix a vibe-coded app?",
@@ -100,14 +117,15 @@
         "heading": "What can six hours buy?",
         "paragraphs": [
           "Take a booking app that occasionally sells the same time slot twice. Budget two hours to run it with sample appointments, two to reproduce simultaneous bookings and two to trace the write and document options. Stop there if the failure is still a guess.",
-          "For context, Freelancer-Kompass 2026 reports an average hourly rate of €103 across its respondents. A specialist’s quote may differ considerably."
+          "What you bring affects those first two hours. “Sometimes we get duplicates” takes time to unpack. Bring two anonymised booking references, the salon’s local time, the times on the confirmation emails and a note of who created each appointment. If the receptionist took one booking over the phone, the developer knows to include the desk calendar from the start."
         ],
         "list": []
       },
       {
         "heading": "Where the other €1,800 goes",
         "paragraphs": [
-          "Suppose there is one calendar and one place that confirms bookings. Allow eight hours to change the reservation logic, six for concurrent booking and cancellation tests and four for deployment and verification. Ask who will contact customers with existing clashes."
+          "Suppose there is one calendar and one place that confirms bookings. Allow eight hours to change the reservation logic, six for concurrent booking and cancellation tests and four for deployment and verification. Ask who will contact customers with existing clashes.",
+          "Before the clock starts, agree how to handle new versions from the builder. Keep requests on a separate list while the developer reproduces the failure. Otherwise you could pay for half a day on a version replaced by a chat edit before lunch. If an urgent change really is necessary, record its release time and tell the developer what changed. The report can then tie its findings to the right version."
         ],
         "list": [],
         "diagram": {
@@ -162,6 +180,15 @@
         ]
       },
       {
+        "heading": "When does checking by hand cost more than the repair?",
+        "paragraphs": [
+          "Take a salon where reception spends 20 minutes a day comparing bookings. Over 24 working days that adds up to eight hours. If staff time costs €25 an hour, the check costs €200 a month. After diagnosis, it would take nine months to recover the remaining €1,800 in staff time alone.",
+          "That calculation is optimistic if some checks will still be needed. It also leaves out any time stylists spend waiting for missing customers. Look back over four weeks. How many appointments did you actually lose? Count a haircut moved to tomorrow separately from a customer who never came back.",
+          "Use the numbers to set the scope. A salon switching booking systems in three months might pay for a small correction and keep the daily check. A salon about to add a second branch to the same calendar should run the numbers for both locations."
+        ],
+        "list": []
+      },
+      {
         "heading": "What if you can only afford diagnosis?",
         "paragraphs": [
           "Agree the format before work begins. A useful report can travel to another developer without a call to the original investigator. It identifies the revision, reproduction steps, confidence in the suspected cause and remaining unknowns. If the bug never appeared during the six hours, ask what observations would capture the next occurrence.",
@@ -172,7 +199,8 @@
       {
         "heading": "When to reopen the estimate",
         "paragraphs": [
-          "If staff also edit appointments in a separate calendar, the team needs a rule for which system wins. Decide that before approving extra hours. The cheapest useful first milestone is a written diagnosis you can take to another developer."
+          "Suppose the website works perfectly and the second booking comes from reception using an external calendar. That leaves €1,800 in the original estimate. Spending it automatically on a website fix makes little sense. First decide where staff should look up availability and what they should do when that calendar is offline.",
+          "One rule might get you through the month. Reception enters phone bookings through the same form that customers use. Try it for a whole shift. A caller may have no email address to give, and the form might require one. Now you can price a phone booking option for staff and compare it with the cost of synchronising two systems."
         ],
         "list": []
       }
@@ -182,14 +210,15 @@
     "title": "Is your Lovable app ready for real users?",
     "topic": "Production Readiness",
     "description": "Run a two-company rehearsal before inviting customers. Check workspace privacy, account recovery and who can ship a fix.",
-    "answer": "Invite the first paying customer when two unrelated teams can use the app independently, a locked-out user can recover access and someone besides the builder can release a fix.",
+    "answer": "Imagine you take the day off just after launch. Can the first customer invite a colleague, recover a locked account and get help without you? Rehearse that day with two test companies before taking your first payment.",
     "prompt": "Tell us what users can upload, which roles exist and what you plan to charge for. We can scope a launch review around that journey.",
     "sections": [
       {
         "heading": "Rehearse a Monday morning",
         "paragraphs": [
           "Create two fictional companies in a staging environment. Give both a project called May. Add a sample invoice to one. Ask a colleague to switch organisations, search for May and export the results. Each export should contain only the records that person is allowed to see.",
-          "If you use Supabase, include database row policies and file storage permissions in the review. Lovable’s security checks are a useful starting point. Only your team knows whether a contractor should see that invoice."
+          "If you use Supabase, include database row policies and file storage permissions in the review. Lovable’s security checks are a useful starting point. Only your team knows whether a contractor should see that invoice.",
+          "Give each project one memorable entry. The printer gets “400 copies” and the café gets “Dinner for 12”. Ask your colleague to say which company they’re working in before adding an expense. Even with perfect separation on the server, a café invoice can end up in the printer’s books if someone who belongs to both teams can’t tell which one is active."
         ],
         "list": [],
         "diagram": {
@@ -252,6 +281,16 @@
         ]
       },
       {
+        "heading": "Bring the first company back tomorrow",
+        "paragraphs": [
+          "Together you imported a spreadsheet, invited a teammate and produced an impressive report. Next morning the accountant sends a corrected spreadsheet. There’s one new entry, one amount has changed and the other 48 rows are identical. What should the customer do now?",
+          "Ask before they press Upload. They might expect the app to replace yesterday’s figures in full. You may have built an import that appends every row. In a demo with an empty database both versions give exactly the same result.",
+          "Make a three-row sample and write down what the second upload should produce. If updates aren’t supported yet, explain how to make a correction by hand and where to see which file was imported last. Then let the customer do it alone. If they can correct the amount easily and both the row count and report total match, automatic updates can wait for another release.",
+          "This second visit is particularly useful for a product people open once a month. Keep the example and repeat it a week later without your notes. By then even you will have forgotten a few tricks for getting around the interface."
+        ],
+        "list": []
+      },
+      {
         "heading": "Moving from free access to subscriptions",
         "paragraphs": [
           "Create a sample company, add a few documents and switch plans. After a downgrade, the customer may own more projects than the new plan permits. Decide whether they can still read and export existing records, which changes remain available and which role gets the billing prompt.",
@@ -262,11 +301,17 @@
       {
         "heading": "Can you release a correction tomorrow?",
         "paragraphs": [
-          "Confirm the company controls the project and any connected GitHub repository. Have a second maintainer release a harmless change in staging and reverse it. Postpone invitations if access crosses company boundaries. A typo in the welcome email can wait."
+          "Confirm the company controls the project and any connected GitHub repository. Have a second maintainer release a harmless change in staging and reverse it. Postpone invitations if access crosses company boundaries. A typo in the welcome email can wait.",
+          "Leave a short release note for your colleague. Include the address customers visit, where to find the running version and how to check the result with an ordinary account. If the new wording is visible only in the editor, walk through publication all the way to the customer domain together.",
+          "Give the first companies actual support hours and a direct contact. After the first week, count how often the builder had to step in personally. Review those interventions before inviting the next group."
         ],
         "list": []
       }
-    ]
+    ],
+    "reference": {
+      "url": "https://docs.lovable.dev/features/security",
+      "label": "Lovable — built-in security checks"
+    }
   },
   "saas-security-checklist": {
     "title": "15 security checks before launching an AI-built SaaS",
@@ -277,7 +322,9 @@
     "sections": [
       {
         "heading": "Accounts and customer boundaries",
-        "paragraphs": [],
+        "paragraphs": [
+          "Pick one document that would make a customer think twice about trusting your service. For an accounting product, try a payroll file with fictional names. Who uploads it, who reviews it and who needs only the total? If the founder and developer give different answers, you already have something to settle before the first test."
+        ],
         "list": [
           "Document what owners, staff and guests may do.",
           "Verify that the server enforces each privileged action.",
@@ -288,7 +335,9 @@
       },
       {
         "heading": "Data and money",
-        "paragraphs": [],
+        "paragraphs": [
+          "Trace where else information from the file appears. A confirmation email might only need the accounting period and company name. If the team wants to include the first five rows for convenience, review the recipient list again. Subscription receipts may go to the same address, with the whole office reading that inbox."
+        ],
         "list": [
           "Confirm server credentials stay out of browser bundles.",
           "Separate payment test keys and live credentials.",
@@ -299,7 +348,9 @@
       },
       {
         "heading": "Operating the service",
-        "paragraphs": [],
+        "paragraphs": [
+          "Think about the last feature you added through an AI chat. If it was document uploads, who now keeps an eye on storage and knows how to recover a file from a backup? Whoever owns the feature should be ready to answer those questions too."
+        ],
         "list": [
           "Require multifactor authentication for production administrators.",
           "Assign an owner to review dependency alerts and resolve serious findings.",
@@ -325,6 +376,16 @@
           ],
           "footer": "Check the next two deliveries"
         }
+      },
+      {
+        "heading": "Rehearse a restore with one morning’s work",
+        "paragraphs": [
+          "You have a backup from 9 am. At 9:15 the accountant uploads payroll. At 9:40 the director approves it. At 10 the team discovers a problem and rehearses a restore to the state at nine. What can you promise the accountant now?",
+          "First find yesterday’s document. Open the attachment, compare the total with your reference figure and check who can view it. A catalogue may retain the filename while the contents live in separate storage. Record how long it takes before the accountant can work again.",
+          "Now look for this morning’s payroll. You expect it to be missing from the nine o’clock backup. The harder question is who will establish what happened since then, request another upload and tell the director that approval needs repeating.",
+          "Keep two numbers separate. In this example an hour of changes is in question. Only the drill will tell you how long it takes to resume work. If the customer can wait half a day but can’t repeat a single transaction, getting the server back up faster solves only part of the problem."
+        ],
+        "list": []
       },
       {
         "heading": "How much did the review actually cover?",
@@ -374,23 +435,30 @@
       {
         "heading": "What should the auditor hand over?",
         "paragraphs": [
-          "Ask for a redacted example of a failed check and its retest, with the remaining risk explained. Agree which OWASP ASVS requirements are in scope. These fifteen checks alone cannot certify a product."
+          "Ask for a redacted example of a failed check and its retest, with the remaining risk explained. Agree which OWASP ASVS requirements are in scope. These fifteen checks alone cannot certify a product.",
+          "Add a short note for the next release. When roles change, revisit the payroll file and the agreed permissions. When a new email provider comes in, review message contents and recipients. Name the person who will update the checklist itself as the product gains features."
         ],
         "list": []
       }
-    ]
+    ],
+    "reference": {
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "label": "OWASP — Application Security Verification Standard"
+    }
   },
   "refactor-or-rebuild": {
     "title": "When to refactor AI code instead of rebuilding",
     "topic": "AI Code Repair",
     "description": "Use one refund to compare the cost of a targeted refactor with the migration risk of replacing an entire app.",
-    "answer": "Refactor when you can describe the correct behaviour, protect it with a test and change one part independently. Consider replacement when the data model cannot express the business rules and every change needs an exception.",
+    "answer": "One extra cent in a report and someone wants to rebuild the whole shop. Before agreeing, find out whether the calculation can be fixed in isolation and whether the shop kept the figures it needs. Those two answers tell you how much really needs replacing.",
     "prompt": "Send one example of a change that keeps breaking another feature. We can compare a limited repair with replacement of the affected module.",
     "sections": [
       {
         "heading": "Follow a partial refund",
         "paragraphs": [
-          "A shop calculates refunds in the checkout, the admin panel and a nightly report. They disagree by one cent. A sensible first purchase is a test covering a discounted order, tax rounding and two partial refunds. Once finance signs off the expected amounts, move the calculation into one place."
+          "A shop calculates refunds in the checkout, the admin panel and a nightly report. They disagree by one cent. A sensible first purchase is a test covering a discounted order, tax rounding and two partial refunds. Once finance signs off the expected amounts, move the calculation into one place.",
+          "Take three identical mugs at €10 each with €1 off the order. The customer paid €29. Refund €9.67 for each mug and by the third return the shop has paid out €29.01. At €9.66 each the buyer ends up two cents short.",
+          "One option is to allocate €9.67, €9.67 and €9.66 to the items at checkout and keep those figures. Staff can then see how much remains refundable. Notice how even perfect agreement between the three screens could hide a mistake. All three might round up in exactly the same way."
         ],
         "list": [],
         "diagram": {
@@ -423,7 +491,8 @@
         "heading": "How to buy a trial refactor",
         "paragraphs": [
           "Pick a rule the business has changed several times in the past year. For the shop, it might be how a discount is allocated across returned items. Ask the engineer to isolate that calculation and replay anonymised past orders through it. No money changes hands during the experiment.",
-          "The valuable output is a list of differences. For each one, finance identifies the correct result and the date the rule took effect. If the shop changed policy in July, a June purchase returned in August might still need the old calculation. Discovering that on five examples is considerably cheaper than discovering it after recalculating a year of transactions."
+          "The valuable output is a list of differences. For each one, finance identifies the correct result and the date the rule took effect. If the shop changed policy in July, a June purchase returned in August might still need the old calculation. Discovering that on five examples is considerably cheaper than discovering it after recalculating a year of transactions.",
+          "There’s a simple way to tell whether restructuring helped. After the trial give the engineer one more rule. On returns from a gift set, the discount should now be shared in proportion to item prices. How many places need editing? If checkout, the manager’s screen and the nightly report still need separate changes, the main source of disagreement remains. If one calculation changes and three results need checking, you have a case for gradual improvement."
         ],
         "list": []
       },
@@ -453,6 +522,15 @@
         ]
       },
       {
+        "heading": "Changing the calculation while the shop stays open",
+        "paragraphs": [
+          "Ask the team to spend a day comparing results. The old module still issues the refund. The new one receives a copy of the inputs and records only its answer. Next morning you have two columns of amounts and an order number beside each pair. No money changes hands a second time.",
+          "Start with which orders made it into both columns. Imagine comparing 96 out of 100 refunds and getting a perfect match. A manager handled the other four manually. That happens to be how the shop takes back items from an old collection whose product pages have disappeared. Those four cases matter to the decision.",
+          "You could move ordinary orders over and leave exceptions with a member of staff. Show that person how to tell the two cases apart. Pick a date to count the remaining manual refunds. If their number grows with every sale, you have another ongoing cost to include in the comparison."
+        ],
+        "list": []
+      },
+      {
         "heading": "The cost of running two versions",
         "paragraphs": [
           "During a full replacement, someone still answers questions about the old shop while the new one takes shape. Eight hours of support a week over twelve weeks add up to 96 hours. At an illustrative €90 an hour, that is another €8,640 if support is missing from the proposal.",
@@ -463,7 +541,8 @@
       {
         "heading": "Compare the same finish line",
         "paragraphs": [
-          "Ask both bidders to include old orders, support during cutover and a reversal plan. Give each a sample of ten anonymised orders with expected balances. If a rebuild quote ends at an empty working database, it leaves the most expensive question unanswered."
+          "Ask both bidders to include old orders, support during cutover and a reversal plan. Give each a sample of ten anonymised orders with expected balances. If a rebuild quote ends at an empty working database, it leaves the most expensive question unanswered.",
+          "Ask a question that rarely comes up in a pitch for a new system. “What do we get to keep if we stop after a month?” A useful trial leaves the shop with sample orders, rounding rules and a calculation it has verified. Even if the team eventually replaces everything, the same examples can check the new implementation."
         ],
         "list": []
       }
@@ -473,13 +552,14 @@
     "title": "Why your website gets visitors but no enquiries",
     "topic": "Website Redesign",
     "description": "Trace a real search from Google to the sales inbox. Find out whether to change the offer, repair the form or redesign the page.",
-    "answer": "Send a test enquiry from your phone before buying more traffic. If it reaches the right person, compare the searches bringing people in with the work you actually sell.",
+    "answer": "Eight of 800 visitors contacted the workshop. The next month only six people got in touch, yet twice as many were a good fit. To see how that can happen, follow the journey from the search query to the carpenter’s first reply.",
     "prompt": "Share one landing page, the type of job you want and the first question a qualified customer usually asks.",
     "sections": [
       {
         "heading": "Is the thank-you screen telling the truth?",
         "paragraphs": [
-          "Use a recognisable test name. Check the inbox, spam folder, CRM owner and reply address. Try replying. A form can show success while routing every request to an old employee. Record when the message appears and who is expected to answer."
+          "Use a recognisable test name. Check the inbox, spam folder, CRM owner and reply address. Try replying. A form can show success while routing every request to an old employee. Record when the message appears and who is expected to answer.",
+          "Now swap roles. Have the salesperson reply as they would on a normal working day. Open the reply on your phone. Who is it from? Can you tell from the subject that this is the workshop you sent a photo to yesterday? If you’re asked to describe the room again after attaching measurements, look at exactly what reached the salesperson’s screen."
         ],
         "list": [],
         "diagram": {
@@ -514,6 +594,15 @@
         "paragraphs": [
           "Take the last ten conversations, including phone calls. Ask the person in sales to write down the first objection in the customer’s own words. “Do you come out to Potsdam?” “Can you build under a sloping ceiling?” “Do I need to book a survey first?” Those questions belong on the page. A visitor with the same doubts who dislikes making phone calls may simply leave.",
           "Open the page on a phone with those questions in front of you. How far do you have to scroll to discover that the joiner works in lofts? If the answer sits in a caption on the fourth carousel slide, try moving it beside the first installed example."
+        ],
+        "list": []
+      },
+      {
+        "heading": "What to write under a wardrobe photograph",
+        "paragraphs": [
+          "“Bespoke solutions for every challenge” might be perfectly true. Try starting a conversation from there. The visitor has to work out how to describe the sloping roof, where to measure the height and how many photos to send. They put it off until the weekend when they can find a tape measure.",
+          "Here’s a possible caption if one picture is enough for the workshop to give initial advice. “Fitted wardrobe under a sloping roof in Spandau. With only 82 cm of height on the right, we fitted drawers there. Send one photo showing the whole wall. Our carpenter can tell you whether doors would fit and which two measurements we need for a quote.”",
+          "The image now shows how the maker solved a similar problem and gives the reader a way to start today. If the carpenter needs precise measurements before offering advice, replace the photo request with a sketch and two arrows. Give customers a reason to do the work."
         ],
         "list": []
       },
@@ -553,7 +642,9 @@
       {
         "heading": "Test one page before changing the whole site",
         "paragraphs": [
-          "Replace “Get in touch” with a specific invitation such as “Send your room dimensions for an estimate”. Compare qualified enquiries per 100 relevant visits over comparable periods. Two good jobs can be worth more than thirty requests outside your delivery area."
+          "Replace “Get in touch” with a specific invitation such as “Send your room dimensions for an estimate”. Compare qualified enquiries per 100 relevant visits over comparable periods. Two good jobs can be worth more than thirty requests outside your delivery area.",
+          "Write down your prediction before editing. For example, “At least five of the next ten enquiries will include a photo or dimensions, so we can give a ballpark figure in the first reply.” If more photos arrive but replies take just as long, go through one enquiry with the maker. One missing detail, perhaps the material for the doors, may still hold up the estimate.",
+          "Keep a copy of the old page and the date of the change. When demand for holiday home furniture rises in spring, it’s easy to credit the new button. Comparing enquiries for the same kind of wardrobe in the same city will tell you more."
         ],
         "list": []
       }
@@ -563,14 +654,15 @@
     "title": "How agencies can outsource backend development",
     "topic": "Agency Partner",
     "description": "A paid pilot for agencies that need a backend partner. Define the API, client contact, failure handling and handover before committing a full build.",
-    "answer": "Start with one paid workflow your frontend team can accept independently. Put the API contract, client communications and responsibility after launch in writing before allocating the rest of the project.",
+    "answer": "The customer sees “Enquiry received”. Sales opens the CRM and finds nothing. Who takes the call on Friday evening? Before outsourcing the entire backend, pay for one integration and take it from design through to the first support request.",
     "prompt": "Send the delivery date, your frontend stack and one workflow you want a partner to own. Mention any white-label requirements.",
     "sections": [
       {
         "heading": "A useful pilot for a design agency",
         "paragraphs": [
           "Suppose the client approved a quote form that sends leads to a CRM. Give the partner a sample request, mandatory fields and three expected outcomes. The lead arrives, the email is invalid or the CRM is unavailable. Agree what the visitor sees in each case.",
-          "Have your frontend team build against sample responses while the partner implements the integration. A change to a field name now has a visible cost and an obvious owner."
+          "Have your frontend team build against sample responses while the partner implements the integration. A change to a field name now has a visible cost and an obvious owner.",
+          "Write one error example both teams can read. “The response identifies the email field. The site keeps the dimensions and address, moves focus to email and explains the correction. Nothing reaches the CRM.” If all the partner returns is “Invalid data”, the frontend developer has no way to know which field to highlight. That’s cheaper to find on paper on day one."
         ],
         "list": [],
         "diagram": {
@@ -595,7 +687,8 @@
       {
         "heading": "Who picks up the phone?",
         "paragraphs": [
-          "If a lead goes missing on Friday afternoon, the account manager needs a named escalation contact. Agree who checks delivery, who speaks to the client and whether weekend support is included. Put response times and exclusions in the proposal you send upstream."
+          "If a lead goes missing on Friday afternoon, the account manager needs a named escalation contact. Agree who checks delivery, who speaks to the client and whether weekend support is included. Put response times and exclusions in the proposal you send upstream.",
+          "Check the clocks. The client works until 6 pm Berlin time and your partner’s team finishes two hours earlier. If a call comes in at 4:30, who can at least confirm that the enquiry was saved? A first response within the hour and restored delivery within the hour are very different promises. Walk through both deadlines using a Friday afternoon call."
         ],
         "list": []
       },
@@ -604,6 +697,15 @@
         "paragraphs": [
           "Show the partner two real sales screens populated with fictional data. One is what the visitor sees after submission. The other is what the salesperson opens in the CRM. Currency, correspondence language and the selected branch can disappear between those screens. If the CRM uses a numeric branch code, explain where the mapping comes from and who updates it when a new office opens.",
           "Agree what “Enquiry received” promises. To a visitor it means someone will call. To the developer it might mean the server has stored a message for later delivery. In that case sales needs a view of undelivered enquiries and a way to confirm that a second attempt succeeded."
+        ],
+        "list": []
+      },
+      {
+        "heading": "How a new branch changes the scope",
+        "paragraphs": [
+          "On Wednesday the client posts in the group chat. “We’re opening in Vienna. Could you add one line to the dropdown?” The designer estimates five minutes. Your partner asks where Austrian enquiries should go. The sales director replies that Vienna has its own CRM.",
+          "Give the client two options with separate dates. For opening day you can publish the address and phone number if the office is taking calls. To support online enquiries you’ll need access to a test system, agreement on fields, a new routing rule and a delivery check with the Vienna team.",
+          "Record the decision so another producer can pick it up a month later. For instance, “Publish the phone number by 12 May. Add Vienna to the form once Anna in sales confirms the sample deal. Quote separately for the connection.” Send the same wording to your partner. They can now tell what you promised without trying to infer a second integration from a revised mockup."
         ],
         "list": []
       },
@@ -647,7 +749,9 @@
       {
         "heading": "Pay for an exit as well as an entry",
         "paragraphs": [
-          "Before the next milestone, have someone from your agency deploy the pilot from the agreed repository using the partner’s notes. Include sample data and a description of recurring hosting costs. That exercise tells you how dependent the agency will be six months from now."
+          "Before the next milestone, have someone from your agency deploy the pilot from the agreed repository using the partner’s notes. Include sample data and a description of recurring hosting costs. That exercise tells you how dependent the agency will be six months from now.",
+          "Finally, ask the account manager to locate one sample enquiry using the reference the visitor saw. Count the messages they send to developers. If finding a record always requires the person who wrote the integration, include a reference lookup or a clear support procedure in the pilot.",
+          "Review the pilot internally before discussing volume discounts. How many hours went into acceptance? Which conversations needed someone to translate between client and engineer? Those hours belong in your next estimate even if the partner delivers every line of code on schedule."
         ],
         "list": []
       }
@@ -657,13 +761,15 @@
     "title": "Custom software vs off-the-shelf tools",
     "topic": "Consulting",
     "description": "Compare three years of licences, manual work and maintenance. A worked example shows how one assumption changes the buying decision.",
-    "answer": "Buy an existing tool when your team can complete its hardest routine task without expensive workarounds. Price custom development when a recurring exception consumes enough paid time to justify owning software.",
+    "answer": "At €60 per employee, a subscription looks modest beside a €38,000 custom build. Add three years of licences and five hours of manual corrections a week and the decision gets interesting. Let’s run the numbers for a wholesale warehouse.",
     "prompt": "Bring the current subscription bill, team size and one recurring workaround. We can calculate where a custom feature starts to pay off.",
     "sections": [
       {
         "heading": "Ask for a demo of the awkward order",
         "paragraphs": [
-          "A wholesaler splits a single order between two warehouses. One item is returned after month end. Ask the vendor to process that return and produce the corrected statement. Count every spreadsheet and manual adjustment the salesperson needs."
+          "A wholesaler splits a single order between two warehouses. One item is returned after month end. Ask the vendor to process that return and produce the corrected statement. Count every spreadsheet and manual adjustment the salesperson needs.",
+          "The interesting moment comes when the salesperson hands the mouse to the warehouse clerk. The clerk looks up the delivery note, but the software searches by order number. Both numbers exist. One is printed on the box and the other lives on the sales manager’s screen. A demo starting with the order already open would miss this entirely.",
+          "Run it again with just the paperwork available on the warehouse floor. Sometimes an extra line on a label solves the problem. Try that before commissioning a new search feature."
         ],
         "list": []
       },
@@ -722,6 +828,15 @@
         }
       },
       {
+        "heading": "What happens if the warehouse expands next year?",
+        "paragraphs": [
+          "The calculation assumes a fixed number of licences. Suppose the wholesaler opens a second warehouse in month 13. Eight more employees get paid seats for two years. At the same rate that adds €11,520 to each subscription option. The version with the add-on now costs €55,800, almost as much as custom software.",
+          "It’s tempting to pick the custom build here. Ask the team how the software distinguishes the two warehouses. Can one accept returns for the other? Who can see stock in transit? Does the original €38,000 include training the second shift? If these questions are new, the other side of the comparison needs updating too.",
+          "Ask the vendor about staff who only confirm receipt of goods. If a cheaper licence exists for that role, put it back into the calculation. You now have a concrete question about eight seats and know what the answer is worth."
+        ],
+        "list": []
+      },
+      {
         "heading": "Put a price on leaving",
         "paragraphs": [
           "Ask for an export of one closed order with line items, adjustments, attachments and return history. Open it outside the vendor’s software. Can you match a credit to the original order line? If all that survives is a daily total, changing systems later will take extra work.",
@@ -732,7 +847,8 @@
       {
         "heading": "Which number should you check first?",
         "paragraphs": [
-          "Time the corrections for two weeks. At two hours a week the packaged option falls to €40,440. Before signing either proposal, price a small integration that automates the return and keeps the existing tool."
+          "Time the corrections for two weeks. At two hours a week the packaged option falls to €40,440. Before signing either proposal, price a small integration that automates the return and keeps the existing tool.",
+          "Let staff name one condition that would rule out the cheapest option. For the warehouse it might be the ability to accept a parcel after the sales desk has gone home. Have them try exactly that in the trial. The people closing the evening shift will live with the decision for three years."
         ],
         "list": []
       }
@@ -742,7 +858,7 @@
     "title": "What happens after your website launches?",
     "topic": "Rootforce Care",
     "description": "A first-month maintenance plan for a business website. Decide who checks leads, redirects, backups and renewals before the launch team leaves.",
-    "answer": "The first day is for proving customers can reach you. The first week is for catching broken paths from the old site. By the end of the month, a named person should own maintenance and renewals.",
+    "answer": "Your new website goes live on Monday. On Tuesday a customer scans the code on an old leaflet and hits a dead end. Which other routes to your business need checking that first week, and who should look after them by the end of the month?",
     "prompt": "Tell us who hosts your site, what a missed enquiry costs and which hours matter. We can scope a care plan around those priorities.",
     "sections": [
       {
@@ -755,7 +871,9 @@
       {
         "heading": "Week one starts with old links",
         "paragraphs": [
-          "Open last month’s most visited URLs, a link from an old invoice and the QR code on a printed brochure. Check that each lands on the right service. A redirect to the homepage can hide a broken booking journey. Use Search Console to monitor clicks to old and new pages over time."
+          "Open last month’s most visited URLs, a link from an old invoice and the QR code on a printed brochure. Check that each lands on the right service. A redirect to the homepage can hide a broken booking journey. Use Search Console to monitor clicks to old and new pages over time.",
+          "Ask several people for links. Accounts will send the invoice template, reception will show you an appointment reminder and sales will open a saved chat reply. A rarely used link is easy to overlook in site reports. If it brings in one major order a month, move it up the list.",
+          "For each link, record who can update the original. An email template takes a minute to edit. A thousand business cards already in circulation will keep sending visitors to the old address, so that route needs to stay open."
         ],
         "list": [],
         "diagram": {
@@ -781,7 +899,8 @@
         "heading": "Who gets the call when bookings disappear?",
         "paragraphs": [
           "For a clinic, a working homepage means little if the appointment calendar fails to load on a phone. A basic homepage availability check can miss that outage. Pick one transaction with the supplier whose failure would immediately cost the business money. Agree how often it is checked and who gets the alert.",
-          "A separate test calendar can work if it follows the same route as the customer calendar. Label sample appointments, exclude them from reporting and agree how to remove them. A real patient should never lose a bookable slot to a routine check."
+          "A separate test calendar can work if it follows the same route as the customer calendar. Label sample appointments, exclude them from reporting and agree how to remove them. A real patient should never lose a bookable slot to a routine check.",
+          "Leave a short instruction beside the reception phone. For instance, “If the calendar won’t open, note the time and page address, notify the person on duty and offer the patient a callback. Check the diary before promising a time.” When there’s a queue at the desk, a prepared response can prevent a double booking. Agree who calls people back after recovery and check that everyone heard from you."
         ],
         "list": []
       },
@@ -815,6 +934,15 @@
         ]
       },
       {
+        "heading": "The first edit you make on your own",
+        "paragraphs": [
+          "On Thursday you learn that the clinic will close two hours early on Saturday. Who can tell patients? Give the task to the person who will run the website. Let them go all the way from signing into the editor to checking the result on their own phone. Use a copy of the site for the rehearsal.",
+          "Changing the hours on the contact page is usually the easy part. Now open the footer, booking calendar and confirmation email. One may pull hours from a directory while another has them typed into the text. Someone already has a 4:30 appointment, and changing the opening hours won’t settle what happens to it.",
+          "Write a short procedure for the next holiday. Include everywhere the hours appear, who will contact people with existing appointments and the date to restore normal hours. Put that date in the calendar now. Forgetting the last step is how last year’s holiday notice gets left on the homepage."
+        ],
+        "list": []
+      },
+      {
         "heading": "Test a backup against one recent edit",
         "paragraphs": [
           "Imagine an administrator changes opening hours on Monday and accidentally deletes the page on Tuesday. Ask the supplier to demonstrate a restore on a separate copy of the site. Open the recovered page and compare the hours. If the old schedule comes back, you have learned how much recent work might disappear in a recovery.",
@@ -825,7 +953,8 @@
       {
         "heading": "What is worth paying for every month?",
         "paragraphs": [
-          "Ask for a sample maintenance report showing a tested form, changes made, outstanding issues and the last successful restore test. Record who controls the domain renewal and where alerts go during holidays. Agree how quickly someone acknowledges an outage and which repairs cost extra. Those are two separate commitments."
+          "Ask for a sample maintenance report showing a tested form, changes made, outstanding issues and the last successful restore test. Record who controls the domain renewal and where alerts go during holidays. Agree how quickly someone acknowledges an outage and which repairs cost extra. Those are two separate commitments.",
+          "A useful entry might read “Mobile booking was down for 34 minutes on 12 June. We displayed the reception number during the outage. Reception confirmed a test booking after recovery. By 19 June we’ll find out whether we can show the phone number automatically.” You can see what you paid for and what to ask at the next meeting."
         ],
         "list": []
       }
@@ -842,7 +971,7 @@
         "heading": "What fits into 32 hours?",
         "paragraphs": [
           "Imagine a heating installer in Cologne with approved German copy, photos and one contact form. Allow four hours for planning, eight for design, fourteen for implementation and six for testing and launch. The business supplies its legal pages and asks the developer to handle future edits.",
-          "The €100 assumption is close to the €103 average reported in Freelancer-Kompass 2026 across freelance respondents. It is not a German agency tariff."
+          "Unpack at least one of those lines before work starts. To the owner, “testing and launch” might include moving every employee’s mailbox to a new server. The developer allowed time to check the form, connect the domain and publish the site. Establish where email will stay and who will check it on launch day."
         ],
         "list": []
       },
@@ -904,6 +1033,15 @@
         ]
       },
       {
+        "heading": "What does one more form field cost?",
+        "paragraphs": [
+          "The owner wants a postcode field. If a manager decides whether to visit, the form can simply save the postcode and put it in an email. But the business has two crews. Enquiries from one bank of the Rhine should go to the first crew and those from the other bank to the second. What happens to a new neighbourhood missing from the list?",
+          "Now you need a service area table, someone to update it and a shared inbox for ambiguous addresses. The visitor still sees one field. There’s work in the estimate that’s easy to miss in a design review.",
+          "Suppose the studio allows six extra hours for automatic routing. At our rate that’s €600. Have the manager spend a week recording time spent forwarding enquiries and how many get stuck on the way. With two a month, a shared inbox could be enough. If a technician waits every morning for yesterday’s mail to be sorted, automation has a clear job to do."
+        ],
+        "list": []
+      },
+      {
         "heading": "What to cut when opening day is a month away",
         "paragraphs": [
           "Imagine the installer has a crew and finished photography for only two services. Launch those pages first. Use one as the pattern for subsequent services, test a mobile enquiry and hand over instructions to an employee. Before paying for a full content management system, ask that person to change a price and a photograph on a test copy unaided.",
@@ -922,7 +1060,8 @@
       {
         "heading": "What will the first year cost?",
         "paragraphs": [
-          "Ask each bidder to separate setup from hosting, licences and care. At an illustrative €80 a month the smaller site totals €4,160 in year one before tax. Check whether VAT is included in each offer, how many revision rounds you get and who controls the domain."
+          "Ask each bidder to separate setup from hosting, licences and care. At an illustrative €80 a month the smaller site totals €4,160 in year one before tax. Check whether VAT is included in each offer, how many revision rounds you get and who controls the domain.",
+          "If maintenance is payable annually in advance, add it to the cash you’ll need at launch. Monthly billing could give the same annual total with less due upfront. Ask the studio to put payment dates on a calendar alongside the deposit, photo shoot and first licence renewals. It helps when the sign outside the shop and the advertising bill are due in the same month."
         ],
         "list": []
       }
@@ -932,13 +1071,14 @@
     "title": "What to check before accepting an AI-generated codebase",
     "topic": "Technical Audit",
     "description": "Before signing off a software delivery, ask another developer to reproduce the release, check a business rule and document the remaining risks.",
-    "answer": "Accept a release you can identify, build and operate. Ask for the exact revision running in production, proof that critical business rules hold and a list of accounts your company controls.",
+    "answer": "The contractor shows you a hundred passing tests. Your accountant imports ten invoices and sees nine. Is something broken or did the software do exactly the right thing? Agree on the answer before acceptance and check it on a copy your team can build.",
     "prompt": "Share the agreed deliverables, the acceptance date and the workflow you cannot afford to lose. Omit credentials and customer records.",
     "sections": [
       {
         "heading": "Can someone else build what you saw?",
         "paragraphs": [
-          "Ask a developer outside the delivery team to start from a clean checkout. Use the documented runtime, dependency lockfile, empty database and sample data. If a folder has to arrive by private message, record it as a missing deliverable. Compare the resulting build with the version demonstrated."
+          "Ask a developer outside the delivery team to start from a clean checkout. Use the documented runtime, dependency lockfile, empty database and sample data. If a folder has to arrive by private message, record it as a missing deliverable. Compare the resulting build with the version demonstrated.",
+          "Ask the shortest question of the meeting. “How do we know we’re looking at the same release?” If the contractor is showing a fix on a laptop while you have yesterday’s build open on the test site, the argument over results will go nowhere. Include the test address and a way to identify its version in the acceptance record."
         ],
         "list": []
       },
@@ -1005,6 +1145,16 @@
         ]
       },
       {
+        "heading": "What do a hundred passing tests prove?",
+        "paragraphs": [
+          "Ask the author to open one import test and read it with you. What file goes in? What does the program compare the result against? A test that stops at “Upload complete” will pass even if only eight of the nine invoices reached the database.",
+          "It’s tempting to give an AI assistant a finished function and ask it to write the tests. That can produce a faithful description of what the software does today, mistakes included. For an independent check, use a total the accountant worked out separately. Keep the reasoning behind that figure next to the file.",
+          "Now change one row in a copy of the sample. Increase one of the nine valid invoices from €120 to €150. Import the file into an empty test database. The count should stay the same, the total should rise by €30 and the bad row should still need attention. If the report matches yesterday’s to the cent, find out when it refreshes and where it reads its figures.",
+          "Keep both files. When you change contractors, the next person can see in one run exactly what the company promised its staff."
+        ],
+        "list": []
+      },
+      {
         "heading": "What to request before the final payment",
         "paragraphs": [
           "Locate everything the business will need to change the product in six months. Besides the repository, this could include builder settings, database rules, email templates, licensed fonts or automations in a supplier’s personal workspace. For each item, identify an owner, a way to obtain access and the terms of continued use.",
@@ -1015,7 +1165,8 @@
       {
         "heading": "Which defects can wait?",
         "paragraphs": [
-          "Consider the impact on the first working week. If invoice totals can change without a trace or starting the application requires the author’s laptop, request a correction and a repeat demonstration. If the columns appear in an awkward order, finance may be able to rearrange them in a spreadsheet for now. Record how much time that takes and when the manual step will end."
+          "Consider the impact on the first working week. If invoice totals can change without a trace or starting the application requires the author’s laptop, request a correction and a repeat demonstration. If the columns appear in an awkward order, finance may be able to rearrange them in a spreadsheet for now. Record how much time that takes and when the manual step will end.",
+          "Check the frequency. Spending two minutes moving columns once a month is manageable. Doing it for 40 branches every morning takes 80 minutes a day. Ask the accountant which version of the job they’re about to inherit. One conversation can reverse the order of two items in the queue."
         ],
         "list": []
       },
@@ -1032,14 +1183,15 @@
     "title": "How to hand over an AI-built project to a developer",
     "topic": "Engineering Takeover",
     "description": "Turn a prototype and a long AI chat into a usable handover. Prepare the working version, account inventory and a safe first release.",
-    "answer": "Give the developer a known working version, a short recording of the main customer journey and a map of the services it depends on. Keep company accounts under your control and grant individual access.",
+    "answer": "Your AI chat is hundreds of messages long and the developer wants to know why a table for eight needs approval. Spare them a day of reading. Show the working version, record a short walkthrough and flag decisions that could easily look like bugs.",
     "prompt": "Tell us which builder you used, where the app runs and what you want the new developer to change first.",
     "sections": [
       {
         "heading": "Keep the decisions, trim the chat",
         "paragraphs": [
           "Record a three-minute walkthrough using a sample account. Pause where a result looks strange but is deliberate. For example, a booking stays pending until a manager approves it. That sentence may save a developer hours of “fixing” a feature you need.",
-          "Include the last version that worked and the first one that failed. Link relevant prompts only where they explain a decision."
+          "Include the last version that worked and the first one that failed. Link relevant prompts only where they explain a decision.",
+          "Reversed decisions are especially useful. Suppose you originally asked for instant confirmation on every booking, then brought back manual approval for groups of eight or more a week later. Both requests are in the chat. Date the latest example and show two bookings side by side, one for seven people and one for eight. The developer can see the boundary and which instruction still applies."
         ],
         "list": []
       },
@@ -1075,6 +1227,15 @@
         "paragraphs": [
           "Start inside your own account. Locate the project, latest published version, connected domain and billing page. Find out what an export actually includes. A download of the interface may leave out database contents, customer uploads, background jobs and sign-in settings managed by other services.",
           "Ask the developer to map one action. A visitor sends an enquiry, the business sees it on a dashboard and an email arrives. At each step, identify where the data lives and who controls the service. If a workflow in the founder’s personal account sends the email, account for it before cancelling the builder."
+        ],
+        "list": []
+      },
+      {
+        "heading": "Finding the work that happens overnight",
+        "paragraphs": [
+          "Open tomorrow’s calendar. A guest already has a confirmation, but a reminder should arrive in the morning. Your three-minute video won’t show that part of the job. Find the last test reminder and establish which service decides when to send it.",
+          "Imagine moving on Tuesday evening. A Thursday booking was made on Monday. The old system has already queued the email and the new one will select all of tomorrow’s bookings on schedule. On Wednesday the guest could get two reminders. If each team assumes the other handles existing bookings, the message never goes out.",
+          "Put one booking made before the switch and one made afterwards in the migration plan. Identify which system owns each message, who will check delivery and when the old schedule can stop. Add a cancelled booking that should receive nothing. The same exercise works for monthly statements or expiring trials without waiting for a customer to complain."
         ],
         "list": []
       },
@@ -1125,7 +1286,8 @@
       {
         "heading": "Make the first release deliberately small",
         "paragraphs": [
-          "Ask the new developer to change a confirmation message in staging, demonstrate the previous version can be restored and document the steps. After a successful release, review old access with the outgoing team. Schedule feature work once someone else can repeat the process."
+          "Make the small release useful to reception. For example, tell large groups in their email when to expect the manager’s decision. Check both emails for seven and eight guests, confirm that only the second changed and keep both samples.",
+          "Next day ask reception to find a new booking and reply without your help. Once that works, review old permissions with the previous team. Leave a note saying who owns the next release and where to find the recovery instructions."
         ],
         "list": []
       }
@@ -1135,7 +1297,7 @@
     "title": "How long does it take to build a website?",
     "topic": "Launch timeline",
     "description": "Why a five-page website takes a month, what usually delays the launch and how to work out your own date. With a calculator and a café example.",
-    "answer": "Plan about four weeks for a small five-page website when the texts are ready. If you still need texts or online booking, or if three people have to approve everything, allow six to nine.",
+    "answer": "The quote says 32 hours of work. The studio offers a launch date a month away. Where did the other three weeks go? Walk through a small café’s schedule and count back from an opening date already printed on the invitations.",
     "prompt": "Tell us when you need the website and what you already have: texts, photos, a logo. We will say whether the date is realistic and what could go live first.",
     "sections": [
       {
@@ -1237,6 +1399,20 @@
         ]
       },
       {
+        "heading": "How a day’s delay can cost a week",
+        "blocks": [
+          {
+            "text": "The designer sends the menu on Tuesday evening. On Wednesday morning the owner checks prices with the chef. On Thursday the developer starts building the page. If the chef only comes in on Wednesdays and the design arrives on Thursday, that whole sequence slips a week. The designer records two days of delay. The café loses seven."
+          },
+          {
+            "text": "Mark the meetings that are hard to move at the start of the project. Specify the decision you need at each one. The chef needs the dishes, prices and ingredient notes. There’s no reason to wait for the designer to pick a typeface and finish every photo. Send the spreadsheet on Tuesday and review the layout separately."
+          },
+          {
+            "text": "Ask the developer what can continue without that answer. Contact details and directions can go ahead if they’re ready. Starting online reservations while the owner is still choosing between booking a specific table and requesting a callback is risky. The two options work differently and some of the work will have to be done twice."
+          }
+        ]
+      },
+      {
         "heading": "Count back from opening day",
         "blocks": [
           {
@@ -1244,6 +1420,12 @@
           },
           {
             "text": "Now add a week for surprises. That means looking for someone in March, not in May. Tie the menus and the shop sign to the same plan, because the web address printed on them has to be final."
+          },
+          {
+            "text": "Now look for a date that’s easy to miss. When does the printer need the opening invitation artwork? If it’s 10 May, you need an address for the QR code three weeks before the first guests arrive. Publish a short page with the date, directions and phone number by then. The invitations can start working while the studio finishes the menu."
+          },
+          {
+            "text": "Ask the printer for a proof at actual size. Test the code on two phones and keep the same address when the full site launches. That’s one dependency off the schedule before the chef has even approved the prices."
           }
         ]
       },
@@ -1315,6 +1497,9 @@
           },
           {
             "text": "A bicycle repairer might say: \"People see the price of a repair, notice that we are open until seven and come in without calling.\" A studio can suggest a structure from that sentence alone. \"We need a modern, beautiful website\" tells it almost nothing."
+          },
+          {
+            "text": "Now finish the sentence “We can’t take the job if…” Perhaps the workshop repairs conventional bikes but won’t touch electrical faults, or takes cargo bikes only on Thursdays. Owners often carry these restrictions in their heads. A visitor learns about them at the door with a heavy bike in hand. That one line can be worth a paragraph about the mechanics’ experience."
           }
         ]
       },
@@ -1415,6 +1600,23 @@
         ]
       },
       {
+        "heading": "One phone call can fill a whole section",
+        "blocks": [
+          {
+            "text": "“Can you replace an inner tube today? I cycle to work.” The mechanic explains that bikes brought in before noon are usually ready by evening if the right tube is in stock. He asks for the numbers on the tyre wall. The caller has no idea where to look and sends a picture of the entire wheel."
+          },
+          {
+            "text": "There’s your puncture repair page. Take a close-up of the tyre markings and circle the right numbers. Explain whether the price includes the tube, when to call and whether the bike can stay overnight. Put the button to send a picture beside the example."
+          },
+          {
+            "text": "Give the designer the actual question and the mechanic’s reply along with the photograph. Flag that timing depends on stock. That way a cautious “usually by evening” is less likely to become “all repairs in one day” during editing."
+          },
+          {
+            "text": "Repeat the exercise for your most expensive service. If it requires an inspection and approval of a quote, the page will have a different first step. That’s a reason to discuss a second template before the estimate."
+          }
+        ]
+      },
+      {
         "heading": "Which photos are useful",
         "blocks": [
           {
@@ -1430,6 +1632,9 @@
         "blocks": [
           {
             "text": "Find three websites you like and one that annoys you. Add a sentence to each saying why. \"I can see the price straight away\" helps more than \"great design\". The examples do not have to come from your industry."
+          },
+          {
+            "text": "Open your favourite example on a phone with the studio. Sometimes “I want something like this” means a prominent price and phone number to the owner, while the designer is already planning an expensive shoot and full-screen video. Point to what you want to keep and say what you could happily lose."
           }
         ]
       },
@@ -1472,6 +1677,9 @@
         "blocks": [
           {
             "text": "Many people worry that the studio will simply use up whatever figure they name. Without any figure, though, you could be offered anything from a single page to a portal with customer accounts. State your upper limit and ask for two options: what you get for that amount, and what you get for two thirds of it. You will see straight away which features cost you the difference."
+          },
+          {
+            "text": "Go back to your draft email and add one sentence about your availability. “I have an hour on Tuesdays for reviews, I’ll supply the photos and I need an editor for the copy.” The studio can now put outside help in the budget and your time in the schedule."
           }
         ]
       }
@@ -1485,14 +1693,14 @@
     "title": "Should you hire a freelancer or a studio for your website?",
     "topic": "Choosing a contractor",
     "description": "How freelancers, studios and agencies differ, which one suits your project and how to check them before you pay. Includes a short quiz.",
-    "answer": "One experienced freelancer is enough for a small, clear task. If you need design, development and support together, a studio is easier to work with. More important than the label is who answers for the result and whose name is on your accounts.",
+    "answer": "A freelancer quotes €2,600 and a studio €3,400 for the same site. Is the extra €800 worth it? Find out who collects the material, coordinates changes and answers the phone after launch. Some of that work may fall to you.",
     "prompt": "Describe the task and what matters most to you: price, time or support. We will tell you honestly if a freelancer is all you need.",
     "sections": [
       {
         "heading": "What the difference looks like in practice",
         "blocks": [
           {
-            "text": "A freelancer does the work personally. You talk directly to the person building your website and pay no project manager. There is one weak point: if they fall ill or go away, the work stops."
+            "text": "With a freelancer you usually speak directly to the person building the site. If they work alone, expect to coordinate approvals yourself and agree on holiday cover in advance."
           },
           {
             "text": "A small studio brings several specialists together. Different people handle design, code and testing, and somebody watches the schedule. It usually costs more, but you don't have to coordinate a designer and a programmer yourself."
@@ -1533,6 +1741,9 @@
                 "Easier to fix in a contract"
               ]
             ]
+          },
+          {
+            "text": "Check how the people in front of you actually work. A freelancer may have a regular partner covering holidays, while a studio of ten may have just one person familiar with your booking system. Ask who could release an urgent change next week and how much they know about the project."
           }
         ]
       },
@@ -1639,6 +1850,20 @@
         ]
       },
       {
+        "heading": "Is project management worth an extra €800?",
+        "blocks": [
+          {
+            "text": "Imagine two quotes for a language school. A freelancer asks €2,600 and a studio €3,400. Both include a timetable, teacher profiles and an enrolment form. In the first offer the director collects photos from eight teachers, coordinates course descriptions and checks dates across three languages. In the second, a project manager does that work."
+          },
+          {
+            "text": "Estimate only the difference in your own involvement. Gathering and checking materials takes four evenings of three hours each and another four hours on Saturday. That’s 16 hours for €800, or €50 for each hour freed up. The decision depends on how you’d use those hours. During enrolment season you could be meeting prospective pupils’ parents."
+          },
+          {
+            "text": "If the photos are ready, the administrator maintains the timetable and a printed prospectus covers every course, the studio’s advantage shrinks. Show both candidates the folder and ask them to update their offers. That may settle the decision right there."
+          }
+        ]
+      },
+      {
         "heading": "Warning signs",
         "blocks": [
           {
@@ -1695,6 +1920,9 @@
         "blocks": [
           {
             "text": "If you can't decide between two contractors, give each a small job: the structure of the home page, or one repair on your old website. Within a few hours of work you will see how they ask questions, keep to a date and explain decisions. Don't ask for this free of charge. Good specialists are more likely to decline."
+          },
+          {
+            "text": "For the trial, use a page where customers struggle to choose a service. Give both candidates the same material. Ask what they would put first, what they would drop and which questions they still need to ask. Include one agreed round of feedback. The way someone handles a correction tells you a lot about the next two months of work."
           }
         ]
       },
@@ -1702,7 +1930,10 @@
         "heading": "What has to stay with you",
         "blocks": [
           {
-            "text": "Whoever signs the contract, after launch your company needs its own login for the domain, hosting and statistics, plus the design files and the code. Have the contract state which rights you receive. With these in hand you can change contractors in a week. Without them, you may have to start again."
+            "text": "Check the handover with one task. Six months from now you want to change the homepage photograph. Where is the original, who can prepare the new size and how do you publish it? Have a member of staff follow the contractor’s instructions."
+          },
+          {
+            "text": "Keep company access to the domain, hosting, analytics and working files. Clarify your rights to the code, designs, photographs and fonts. If the contractor uses a shared studio subscription, find out what you’ll have to pay for when the relationship ends."
           }
         ]
       }
@@ -1716,7 +1947,7 @@
     "title": "Do you need a website if your business is on Instagram?",
     "topic": "Website or social media",
     "description": "When Instagram is enough, when you lose customers without a website, and how to connect the two on a small budget. Includes a quick check.",
-    "answer": "If customers come through recommendations and book by message, Instagram may be enough. You need a website when people search for you on Google, compare prices or ask you the same questions every day.",
+    "answer": "If a thousand more people see your best post tomorrow, how will you spend the evening? Taking bookings or explaining for the fortieth time what the price includes? Your answer is a clue to whether Instagram is enough and what a website could take off your hands.",
     "prompt": "Send us your profile and tell us where customers come from. We will say whether you need a website now or should spend the money elsewhere.",
     "sections": [
       {
@@ -1812,6 +2043,23 @@
                 "A website with examples and enquiries"
               ]
             ]
+          },
+          {
+            "text": "Think of the other person buying the kitchen. They don’t follow the fitter, missed last year’s posts and just received one link from their partner with “What do you think?” Open it in a browser where you’re signed out. Can you tell where the kitchen was fitted, who sourced the worktop and what installation includes? A link two people can use to make a decision is particularly valuable when a purchase takes weeks to discuss."
+          }
+        ]
+      },
+      {
+        "heading": "What twenty customer conversations can tell you",
+        "blocks": [
+          {
+            "text": "Take the last twenty conversations with prospective customers. For each, note the first question, how many messages it took to reach an agreement and why the conversation ended. Leave out names and phone numbers. Pay attention to the point where you send the same picture and explanation for the third time that day."
+          },
+          {
+            "text": "Suppose nine people asked about price. Six needed just one reply. The other three sent kitchen plans to ask if sockets needed moving before installation. A pinned post may cover the first group. For the others, document one kitchen with a plan, photos taken before installation and a list of what the owner prepared in advance."
+          },
+          {
+            "text": "Publish that walkthrough where you already have an audience. Share the link in your next conversations and see what people ask afterwards. If “What do I need to do?” turns into a marked-up plan and a request for an available date, you have a useful page for a future website. If nobody uses it, you learned that before paying for design."
           }
         ]
       },
@@ -1844,6 +2092,9 @@
           },
           {
             "text": "After a month, ask ten new customers where they found you. A simple table of their answers shows what works, with no complicated analytics."
+          },
+          {
+            "text": "Split the question in two. “Where did you first see our work?” and “What helped you decide to book?” The answers can differ. Someone noticed a kitchen in a short video, saved it and a month later checked your website to see whether you also fit units bought elsewhere. Giving all the credit to the last click would undervalue the video."
           }
         ]
       },
@@ -1865,7 +2116,7 @@
     "title": "Should you build your website yourself or hire someone?",
     "topic": "DIY or hire",
     "description": "What your own time costs, when a website builder or AI is enough and when it is cheaper to hire a specialist from the start. With a calculator.",
-    "answer": "If the website is simple, you have time and a mistake costs nothing, build it yourself. If it brings in money or you are busy from morning to night, compare your hours with a specialist's price. The gap is often smaller than it looks.",
+    "answer": "The site builder costs €25 a month. The Saturday you spend building your site instead of taking a paid photography job could cost more than a year’s subscription. Run the numbers before hiring someone or giving up your weekends.",
     "prompt": "Send us a link to what you have so far. We will tell you whether you can finish it yourself or what is worth handing over.",
     "sections": [
       {
@@ -1934,7 +2185,27 @@
             }
           },
           {
-            "text": "With the starting values, doing it yourself costs €2,700 and hiring costs €4,560. Once your hour is worth more than €77, the result flips. That is not only true for lawyers. Think of what you earn when you do your actual job."
+            "text": "At the starting values, building it yourself costs €2,700 and hiring someone costs €4,560. Hiring saves 50 hours, while the fee plus maintenance costs €3,860 more than the subscription. Divide that difference by 50 and you get €77.20 per hour. Above that value, hiring wins."
+          },
+          {
+            "text": "Run the comparison twice. First value the time you could actually have sold. A photographer might turn down a Saturday shoot to finish a portfolio. Deduct studio hire and travel that the photographer now won’t pay for from the shoot fee. That gives a fairer estimate of lost earnings."
+          },
+          {
+            "text": "Then count the cash leaving your account in month one. Even if hiring someone wins on the value of your time, their invoice is due now. A new business can easily have a free week and too little cash for a deposit. Building the first site yourself makes sense in that situation."
+          }
+        ]
+      },
+      {
+        "heading": "What to build in the first two evenings",
+        "blocks": [
+          {
+            "text": "Start with the page you’re least looking forward to. For a photographer that might be pricing. One shoot has a base price, a travel charge, two editing options and a limit on finished images. If the template can accommodate that on a small screen, a short biography should be easy."
+          },
+          {
+            "text": "On the first evening put together one real package. Leave the colours and fonts alone. Send a friend the link with a specific task. “We want a family shoot outside town on Sunday. What will we pay, when will the pictures be ready and how can we check the date?”"
+          },
+          {
+            "text": "On the second evening look at the answer. Did your friend get the timing wrong because there are two different figures on the page? You can fix that. Everything clear but the calendar covers the submit button on a phone? Record it and price a single technical fix. By the end you have either a working page or a precise job for a specialist."
           }
         ]
       },
@@ -2013,6 +2284,9 @@
           },
           {
             "text": "It works the other way round too. The studio builds the base and one sample page, and you fill in the rest from a short guide. Before work begins, ask to be shown how you would change a price and a photo in that system."
+          },
+          {
+            "text": "Agree how the specialist will hand the work back. If adding another field to the finished form feels daunting, request a short recording of that edit. If any change requires a developer, get a price for the next one before paying for the first."
           }
         ]
       },
@@ -2037,7 +2311,7 @@
     "title": "How do you know when your website needs a redesign?",
     "topic": "Website refresh",
     "description": "Eight signs of an outdated website, a 15-minute check on your phone, and how to tell whether you need a full redesign or just a few changes.",
-    "answer": "Age alone is no reason to replace a website. It is time when customers can't quickly see what you offer, what it costs and how to reach you, or when you are afraid to touch it yourself.",
+    "answer": "The clinic’s website looks like it’s still 2016. Patients have more specific complaints. The prices don’t fit on a phone screen and the site offers appointments with a dentist who’s left. Which fixes should come first, and when is a full redesign worth it?",
     "prompt": "Send us the address of your website and one thing that annoys you about it. We will tell you whether a few changes are enough.",
     "sections": [
       {
@@ -2048,6 +2322,9 @@
           },
           {
             "text": "Then ask someone who doesn't know your company to do the same. Don't help. The moments when they squint, go back or ask \"where do I tap?\" are the most useful information you can collect for a redesign."
+          },
+          {
+            "text": "Leave button names out of the task. “Open the Specialists section” tests whether someone can read a menu. “You want to see the dentist you visited last winter but only remember their face. What would you do?” reveals where they expect to find photographs, working hours and the option to choose a particular dentist."
           }
         ]
       },
@@ -2141,6 +2418,9 @@
           },
           {
             "text": "First, the practice moves the prices from the file onto the page, updates the list of dentists and puts the appointment button at the top. That is a few days of work. A month later it checks whether fewer people call to ask about prices. Only then does it decide about the rest. The big project may turn out to be half the size."
+          },
+          {
+            "text": "One possible result looks encouraging. Calls about prices have halved. But reception notices that phone bookings are down too, with no increase online. Before celebrating, call the number on the updated page. The price list may have arrived with the phone number of a different branch."
           }
         ]
       },
@@ -2152,6 +2432,23 @@
           },
           {
             "text": "Collect last month's customer questions from emails and calls. If five people asked about parking, that matters more to the new website than an animation on the home page."
+          }
+        ]
+      },
+      {
+        "heading": "How many times do you need to change one name?",
+        "blocks": [
+          {
+            "text": "There’s another reason to work on a site that visitors may take months to notice. A new dentist joins. Reception adds a photo to the team page, then edits the lists on five treatment pages, two branch pages and the booking form by hand. A month later the English site is still offering appointments with the previous dentist."
+          },
+          {
+            "text": "Time the job from receiving the photograph to publishing the last change. Write down everywhere you had to go and mark the places you remembered only on the second pass. Ask a colleague to repeat the job on a copy of the site using your list. Which step did they miss?"
+          },
+          {
+            "text": "If details still disagree even with instructions, get a quote for a shared staff directory. Update the name, photo and location once and have the treatment pages read them from there. Find out separately where the booking calendar gets its information. It might belong to another supplier."
+          },
+          {
+            "text": "That work has a simple acceptance test. When a dentist changes branches, the previous address disappears from the profile, treatment list and booking form. A patient opening an old link to that dentist can still find them."
           }
         ]
       },
@@ -2192,7 +2489,7 @@
     "title": "How to redesign your website without losing your place on Google",
     "topic": "Redesign and search",
     "description": "Why visits drop after a redesign, what a redirect is and which list to give your contractor. Explained without technical jargon.",
-    "answer": "Keep the addresses of your important pages, and where an address has to change, redirect the old one to the new one. Don't delete the texts people find you by. Small movements after launch are normal. A sharp drop almost always has a specific cause.",
+    "answer": "An old page used to get 80 clicks a week from Google. After the redesign it gets 12. Did you lose customers or are you looking only at the old address? Save the important pages and their search queries before the move so you can tell the difference afterwards.",
     "prompt": "Send us your current website and the planned date of the update. We will list the pages you can't afford to lose.",
     "sections": [
       {
@@ -2267,6 +2564,26 @@
         ]
       },
       {
+        "heading": "Three old addresses, three different decisions",
+        "blocks": [
+          {
+            "text": "Start your migration sheet with exact links. It’s easy to confuse “Roofing” and “Roof repairs” a month later. Copy each address from the browser and write down what someone expects to find. Our roofing company has three choices."
+          },
+          {
+            "text": "The repair page stays put. After publication the old address opens the updated material directly. Adding a redirect would just complicate things."
+          },
+          {
+            "text": "Two project galleries become one. Check that the new collection contains pictures from both. Set up a permanent redirect from each retiring address straight to the final gallery. You might see 301 or 308 in the developer’s report. Replace links in your own navigation with the new destination too."
+          },
+          {
+            "text": "An announcement about a day off in May 2017 disappears without a replacement. A page returning 404 with useful links to current hours and contact details makes sense here. Sending everyone to the homepage would open a working site but leave visitors to figure out where the information went."
+          },
+          {
+            "text": "Check the sheet backwards. Open the new gallery and try to find a roof you remember from the old brochure. A perfectly configured redirect can’t bring back a photo someone forgot to move."
+          }
+        ]
+      },
+      {
         "heading": "Don't throw texts away for the sake of looks",
         "blocks": [
           {
@@ -2323,6 +2640,9 @@
           },
           {
             "text": "The fourth point looks minor, but it is a classic mistake. While a website is being built, it is deliberately hidden from Google. That block has to be removed at launch, and sometimes nobody remembers."
+          },
+          {
+            "text": "Open one of the new pages in the URL Inspection tool in Search Console. Ask to see whether Google can reach the live version and which address you’ve declared as the main one. Developers call it the canonical URL. If it still points to the staging site, correct the template and check several other pages of the same type. One template mistake can affect a whole catalogue."
           }
         ]
       },
@@ -2338,6 +2658,9 @@
               "One page has stopped bringing visitors. Check its address and text.",
               "Visits have dropped sharply across the whole website. Call your contractor the same day and check the search engine block and the redirects."
             ]
+          },
+          {
+            "text": "Add up clicks for the same service. Before the move, gutter cleaning received 80 clicks a week. Afterwards the old address recorded 12 and the new one 65. Look only at the old row and it seems disastrous. Together the service has 77 clicks. Now check whether the queries and number of enquiries have changed. This comparison makes sense when both pages answer the same question."
           }
         ]
       },
@@ -2356,7 +2679,11 @@
     "links": [
       "when-to-redesign",
       "website-after-launch"
-    ]
+    ],
+    "reference": {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google — moving a site with URL changes"
+    }
   },
   "app-development-cost": {
     "title": "How much does it cost to build an app?",
@@ -2424,6 +2751,12 @@
                 ]
               ]
             }
+          },
+          {
+            "text": "Break down the base 120 hours so you can discuss them. Say 16 hours to shadow dispatch and prototype the workflow, 24 for screen design, 32 for the form and calendar and 24 to save the request and pass it to the administrator. That leaves 24 hours for testing, fixes and release. A different workflow will change the split."
+          },
+          {
+            "text": "In this calendar the customer suggests a day. Promising a particular crew at 9 am requires the length of the previous clean and travel time between addresses. That calls for a new estimate even if the calendar looks identical."
           }
         ]
       },
@@ -2442,7 +2775,10 @@
         "heading": "Do you need the App Store and Google Play?",
         "blocks": [
           {
-            "text": "For many services, an app that opens from a link in the browser is enough. Nobody has to download it, and everyone sees an update at once. The stores make sense if people use the app daily, if it has to work offline or if it relies on special features of the phone."
+            "text": "Ask the customer and the crew leader separately. A customer opens a link once a month. The crew leader records completed jobs all day, including in basements without reception. They may need different solutions. For the crew, first test what happens to a job marked complete offline when the phone reconnects."
+          },
+          {
+            "text": "A booking request usually works well in a browser. If offline work matters, ask to see it on the phones your crew actually uses. A web app can handle some offline tasks too. Price store distribution separately once you know which capabilities you need on each device."
           },
           {
             "table": [
@@ -2458,13 +2794,13 @@
               ],
               [
                 "Updates",
-                "Immediately for everyone",
+                "When the new site version loads",
                 "Often after a store review"
               ],
               [
                 "Good for",
                 "Bookings, orders, accounts",
-                "Daily use"
+                "Apps customers expect to install from a store"
               ],
               [
                 "Developer account",
@@ -2527,6 +2863,20 @@
         ]
       },
       {
+        "heading": "How many bookings justify the extra €9,600?",
+        "blocks": [
+          {
+            "text": "The difference between our two versions is 96 hours of work. Suppose accounts, payments and the staff panel together save the administrator eight minutes per clean. At a staff cost of €30 an hour, each booking frees up €4 worth of time. Covering the difference takes 2,400 such bookings."
+          },
+          {
+            "text": "At a hundred cleans a month that’s two years. At four hundred it’s six months. This leaves out payment fees, differences in maintenance and time spent helping customers who forget passwords. It also ignores any extra evening bookings you can take without a dispatcher."
+          },
+          {
+            "text": "Test the most fragile assumption. Take ten of yesterday’s bookings and time how long the dispatcher spent specifically entering details and checking payments. If most of the call was about parking and getting into the flat, an account with order history is unlikely to save all eight minutes."
+          }
+        ]
+      },
+      {
         "heading": "Why quotes can differ by a factor of three",
         "blocks": [
           {
@@ -2554,8 +2904,8 @@
   "app-idea-first-steps": {
     "title": "You have an app idea. Where do you start?",
     "topic": "From idea to product",
-    "description": "The steps from an idea to a first version, for people with no technical background. How to test demand, describe the task and avoid overspending.",
-    "answer": "Don't start with a programmer. Start with five conversations with future users. Then describe the one action that solves their problem, test it by hand, and only then order a first version.",
+    "description": "How to test demand for an app, find your first users and decide which features to pay for first, using a dog walking service as an example.",
+    "answer": "“I’d use that” is nice to hear. “I need someone at seven today. What will it cost?” gives you a chance to test the idea. Start with five conversations and try fulfilling the first request by hand while the development budget is still intact.",
     "prompt": "Tell us your idea in three sentences. We will suggest what to test for free and what belongs in the first version.",
     "sections": [
       {
@@ -2606,10 +2956,16 @@
         "heading": "Step two: talk to five people",
         "blocks": [
           {
-            "text": "Choose people who had this problem within the last month. Don't ask \"Would you like an app like this?\" Everyone says yes to be polite. Ask what happened last time, what they did, what they spent and what annoyed them."
+            "text": "Ask dog owners when they last had to find someone to cover a walk. Pick people who faced it recently for a longer conversation. Ask what they did, what they spent and what frustrated them."
           },
           {
-            "text": "If three of the five can't remember a single case, the problem may be too rare. Finding that out after five conversations is much more pleasant than after five months of development."
+            "text": "If you struggle to find five recent examples among friends, try a different group. Owners who work shifts may have different needs from people who work at home."
+          },
+          {
+            "text": "Here’s how that conversation might continue. “You said a neighbour helped in the end. What time did you message them? Who did you call first? Why didn’t you ask the person you used last time?” Let them reconstruct the events in order. Resist the urge to explain how your app would fix everything."
+          },
+          {
+            "text": "You might hear a crucial detail. “I knew who was free, but my dog is afraid of strangers.” Now you have a different job. Perhaps owners need to meet two backup walkers in advance so they can call one when they fall ill. A map of available strangers nearby would do little for them."
           }
         ]
       },
@@ -2641,6 +2997,20 @@
           },
           {
             "text": "With the dogs, you may find that finding a walker is easy. Handing over the keys and knowing that everything is fine is the hard part. The first version then needs a photo from the walk and a note about the keys, not a map with ratings."
+          }
+        ]
+      },
+      {
+        "heading": "What counts as a useful trial week?",
+        "blocks": [
+          {
+            "text": "Decide in advance what result earns another experiment. Say you can arrange five walks by hand in one neighbourhood. This week you want at least three bookings at the advertised price and a record of how long matching takes. That’s a condition for a small trial. It’s too little data to forecast demand across the city."
+          },
+          {
+            "text": "On Friday you have ten requests, two walks and eight refusals. Before shelving the project, separate the refusals. Five people needed someone at seven in the morning and your walkers start at nine. Two owners lived outside the area. Only one objected to the price."
+          },
+          {
+            "text": "Next week find one early walker and repeat the offer in the same neighbourhood at the same price. Cut the price, move districts and extend hours together and you’ll never know which change mattered. If the early walks sell out, your next conversation should be with people willing to start work at seven regularly."
           }
         ]
       },
@@ -2757,6 +3127,9 @@
         "blocks": [
           {
             "text": "Divide the budget into three parts: the first version, corrections after real users have tried it, and support. If you spend it all on the launch, nothing is left for the most valuable part, which is the changes you make once people start using it."
+          },
+          {
+            "text": "Keep a list of questions for the second part of the budget that you can’t answer at a desk. Will people book a second walk with the same person? Do they want to arrange it in advance? Revisit the list after your first repeat bookings. Customers asking to save a favourite walker give the team a strong reason to build that feature next."
           }
         ]
       }
@@ -2838,6 +3211,12 @@
           },
           {
             "text": "The order matters. Without its domain the website won't open, even if you have all the code. And a new website at another address loses your existing visitors and email."
+          },
+          {
+            "text": "List the next deadlines in order of urgency. The site builder subscription runs out on Wednesday, the domain renews next month and tomorrow an ad starts pointing to a page that doesn’t exist yet. You can pause the scheduled campaign and ask the provider about renewal right away. Neither task needs a new developer."
+          },
+          {
+            "text": "If the site takes orders, put one person in charge of reconciling them with emails and phone calls over the next few days. Make sure they have a working way to reach buyers. That gives you time to investigate the project while keeping track of existing commitments."
           }
         ]
       },
@@ -2891,6 +3270,20 @@
         ]
       },
       {
+        "heading": "What does a paid website invoice prove?",
+        "blocks": [
+          {
+            "text": "Accounts finds three invoices. One for “website creation”, one for annual maintenance and one for ten mailboxes. All three are paid. Can the business renew its own domain? You still don’t know. Maintenance might include the domain, a server and an hour of work a month, with the studio paying the provider directly."
+          },
+          {
+            "text": "Write one line per service. For example, “Email — direct contract, accounts can see invoices, administrator can sign in. Domain — included in maintenance according to the contractor, still awaiting confirmation from the registrar.” Your next message can ask for exactly what’s missing."
+          },
+          {
+            "text": "Pay particular attention to email. If the hosting recovery address uses the same domain, keep official support contacts and contract numbers somewhere accessible independently of company email. Give the provider an alternative way to reach you through a channel your company controls. Have the next specialist check incoming and outgoing mail before and after any domain settings change."
+          }
+        ]
+      },
+      {
         "heading": "If the domain is registered to the developer",
         "blocks": [
           {
@@ -2907,7 +3300,7 @@
           {
             "list": [
               "Make a complete copy of the website and database.",
-              "Change the passwords and turn on two-step login.",
+              "Update passwords and enable multi-factor authentication.",
               "Remove old user accounts, but first find out what depends on them.",
               "Check which card pays for the domain and hosting.",
               "Send a test enquiry."
@@ -2950,6 +3343,9 @@
           },
           {
             "text": "If you hear \"it's all terrible and needs rewriting\", ask for examples. Sometimes it is true. Sometimes a person simply prefers their own code."
+          },
+          {
+            "text": "Price the review separately from further work. Even if you choose another contractor, you should keep a list of recovered materials, missing pieces and upcoming bills. Ask them to note what they verified personally. “Received an archive” and “Started a copy of the shop from the archive and placed a test order” give very different levels of confidence."
           }
         ]
       },
@@ -2974,7 +3370,7 @@
     "title": "You built a website with AI and it has errors. What next?",
     "topic": "AI website repair",
     "description": "A plain guide for anyone who built a website with AI and got stuck. What to check yourself, how to describe the problem and when to call a specialist.",
-    "answer": "Stop making changes in the chat, save the version that works and describe one error step by step. If it is about appearance, you can fix it yourself. If it involves enquiries, money or other people's data, show the website to a specialist first.",
+    "answer": "If the third “fixed it this time” leaves you afraid to open the website, take a break from the chat. Save the last working version. Pick one error you can reproduce and decide whether you can safely check a fix yourself.",
     "prompt": "Send us the link and describe one error: what you tapped, what you expected and what happened. We will start there.",
     "sections": [
       {
@@ -3005,6 +3401,12 @@
               ],
               "footer": "One error at a time"
             }
+          },
+          {
+            "text": "Take the last three versions and label them in plain language. “On Monday the menu worked but the phone number was old. Tuesday we fixed the number and lost the button on mobile. Wednesday the button came back and the form stopped sending.” Starting with a copy of Monday’s page and changing one number again may be easier than continuing to fix Wednesday."
+          },
+          {
+            "text": "Separate page versions from what happened in the business during those days. New orders may have arrived while you were editing the menu. Find out exactly what your provider’s restore command brings back and what happens to those orders first."
           }
         ]
       },
@@ -3097,6 +3499,23 @@
         ]
       },
       {
+        "heading": "How to ask AI for one small change",
+        "blocks": [
+          {
+            "text": "Suppose the German wording on a booking button gets cut off on a narrow screen. “Make the mobile version look good” gives the builder the whole page to work with. Try a request you can verify in a minute."
+          },
+          {
+            "text": "“On a copy of the booking page at 360 pixels wide, the end of the button label is missing. Allow it to wrap onto a second line. Keep the wording, colour, link and order of elements. Before changing the shared button style, explain where else it’s used.”"
+          },
+          {
+            "text": "Check the long label first. Then switch to a language with a short label. Finally open the menu and make sure the same button in the header still fits alongside the logo. If the fix only worked because the logo disappeared, reject it and return to the saved copy."
+          },
+          {
+            "text": "There’s a limit to this kind of request. You can spot clipped text by eye. To know whether pressing the button created exactly one appointment, someone has to open the calendar and check."
+          }
+        ]
+      },
+      {
         "heading": "Five checks without reading code",
         "blocks": [
           {
@@ -3154,6 +3573,9 @@
           },
           {
             "text": "Attach a screenshot. Cover any personal data belonging to customers."
+          },
+          {
+            "text": "If the error comes and goes, leave the diagnosis open. Report the frequency and the last action before it failed. “Two attempts out of five failed. Both times I switched from German to English first. When I open the English page directly, the email arrives.” Even if language turns out to be irrelevant, the developer has two paths to compare."
           }
         ]
       },
@@ -3201,6 +3623,9 @@
           },
           {
             "text": "Ask the specialist to fix one error first. The time it takes tells you more about the rest of the website than a long report."
+          },
+          {
+            "text": "Finish by opening the regular link in your company profile. Check that the fix is visible there and that buttons on neighbouring pages still work. If every demonstration comes with a fresh preview link, ask how the change will reach the main site and who will publish it."
           }
         ]
       },
@@ -3226,7 +3651,7 @@
     "title": "What should you check on your website before you advertise?",
     "topic": "Ready for advertising",
     "description": "A plain-language website check before Google Ads. What one enquiry can cost, what to fix first and how to avoid wasting your budget.",
-    "answer": "Check three things: visitors see what the ad promised, they can contact you from a phone, and you can tell where they came from. Until all three work, your advertising pays for visits and not for customers.",
+    "answer": "You spent €600 on ads and got eight enquiries at €75 each. What did you pay for one customer? To answer that after launch, check the page, the phone and how your team records orders before the first paid click.",
     "prompt": "Send us the page your ad will lead to and your planned monthly budget. We will check it before you pay for the first click.",
     "sections": [
       {
@@ -3290,6 +3715,12 @@
           },
           {
             "text": "Now compare that with what you earn. If an order brings €40 of profit, an enquiry at €75 makes no sense. If it brings €900, you can carry on even when only one in four people buys."
+          },
+          {
+            "text": "Follow those eight enquiries to the end. If two become customers, each new customer cost €300. Imagine the updated page brings twelve enquiries and still just two buyers. The enquiry cost has fallen to €50 but the cost per new customer is unchanged. Meanwhile someone handled four more enquiries."
+          },
+          {
+            "text": "Before launch, write down how much one completed job leaves after paying for labour, parts and travel. If that leaves €180 and winning the customer costs €300, the first job falls €120 short. Bring future repeat orders into the calculation once you have a history of them."
           }
         ]
       },
@@ -3362,6 +3793,23 @@
         ]
       },
       {
+        "heading": "How one enquiry turns into three on paper",
+        "blocks": [
+          {
+            "text": "Rehearse on the actual landing page. Open the prepared link without paying for an ad click. Tap the phone number but cancel the call. Then send one test enquiry and reload the thank-you page twice. How many new customers does your report show?"
+          },
+          {
+            "text": "If phone taps, form submissions and thank-you page views all go in one column, one attempt to contact you can look like several successes. Separate those events. A tap indicates interest. Your salesperson should have one new enquiry and no completed calls."
+          },
+          {
+            "text": "Try again with an invalid email address. Does the form ask you to correct it while the report already counts the press of Send as an enquiry? Have the success event recorded once receipt is confirmed. Keep the time of the test so you can exclude it from the sales report."
+          },
+          {
+            "text": "When some visitors decline analytics, site reports and sales records may differ. Keep enquiries with an unknown source separate. Guessing which ad deserves them can distort your next budget decision."
+          }
+        ]
+      },
+      {
         "heading": "Who answers the enquiry",
         "blocks": [
           {
@@ -3369,6 +3817,9 @@
           },
           {
             "text": "Don't run call ads when nobody picks up. You can choose the hours in the settings, and it is the easiest way to save money."
+          },
+          {
+            "text": "Rehearse the call you can’t take on today. The last slot went ten minutes ago and the ad still promises a visit today. Who notices the diary is full? Give dispatch a quick way to reach whoever runs the ads. Prepare a page showing the next available date and drop the same-day promise from the ad when you can’t keep it."
           }
         ]
       },
