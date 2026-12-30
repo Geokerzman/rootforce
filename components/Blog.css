@@ -68,6 +68,7 @@
   .journal-mobile-toc { display: block; font-size: 16px; margin-top: 24px; border-block: 1px solid var(--line); }
   .journal-mobile-toc summary { padding: 14px 0; }
   .journal-copy :is(th,td) { padding: 12px 6px; font-size: 15px; }
+  .journal-copy tr:has(> :nth-child(3)) > :is(:first-child,:last-child) { width: 30%; }
 }
 
 /* Process plates share the linework and type of the home page. */
@@ -153,3 +154,24 @@
 .tool-reset { margin-top: 14px; min-height: 44px; border: 0; background: transparent; padding: 0; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
 .tool-reset:disabled { color: #71716d; cursor: default; text-decoration: none; }
 .tool-note { font-size: 15px; color: #595955; margin: 10px 0 0; }
+
+.journal-source { display: flex; align-items: baseline; gap: 8px; width: fit-content; margin: -4px 0 26px; font-size: 16px; line-height: 1.4; color: #9c301b; }
+.journal-source svg { flex: none; }
+.capacity-row { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; margin-bottom: 20px; }
+.capacity-row > div { grid-column: 1/-1; background: #ffffff21; }
+.capacity-row > div > div { height: 12px; background: var(--paper); }
+.capacity-row + .capacity-row > div > div { background: var(--accent); }
+.booking-progress, .booking-actions { display: flex; justify-content: space-between; gap: 8px; }
+.booking-progress span { height: 5px; background: var(--line); flex: 1; }
+.booking-progress [data-active=true] { background: var(--accent); }
+.booking-event { margin: 12px 0 20px; font-size: 1.3em; line-height: 1.2; letter-spacing: -.025em; }
+.booking-outcomes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.booking-outcomes > div { padding: clamp(12px, 3cqw, 22px); color: var(--paper); background: var(--ink); }
+.booking-outcomes strong { display: block; font-size: 38px; letter-spacing: -.04em; font-weight: 450; margin: 8px 0; }
+.booking-outcomes .overbooked { color: var(--ink); background: #ff7651; }
+.booking-actions button { margin: 0; }
+@container (max-width: 425px) {
+  .booking-outcomes { grid-template-columns: 1fr; }
+  .booking-outcomes > div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px; font-size: 15px; }
+  .booking-outcomes strong { grid-area: 1/2/3/3; font-size: 25px; margin: 0; }
+}

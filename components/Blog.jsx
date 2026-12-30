@@ -73,7 +73,8 @@ function Comparison({ rows, heading }) {
 }
 
 // Newer articles store their content as ordered blocks.
-function Block({ block: { text, list, table, diagram }, locale, heading, number }) {
+function Block({ block: { text, list, table, diagram, source }, locale, heading, number }) {
+  if (source) return <a className="journal-source" href={source.url}>{source.label} <ArrowUpRight /></a>;
   if (text) return <p>{text}</p>;
   if (list) return <ul>{list.map(item => <li key={item}>{item}</li>)}</ul>;
   if (table) return <Comparison rows={table} heading={heading} />;

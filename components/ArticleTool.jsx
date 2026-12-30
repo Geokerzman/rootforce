@@ -140,7 +140,7 @@ function Form({ tool, t }) {
     </label>)}</div>
     <label className="tool-preview" htmlFor={id}><span className="mono">{t.preview}</span></label>
     <textarea id={id} readOnly rows={tool.fields.length + 5} value={text} />
-    <button type="button" className="tool-copy" onClick={copyText}><span role="status">{t[status]}</span></button>
+    <button type="button" className="tool-copy" aria-label={t[status]} onClick={copyText}><span role="status">{t[status]}</span></button>
     <Reset t={t} disabled={!filled} onClick={() => { setValues({}); setStatus('copy'); }} />
   </>;
 }
@@ -179,7 +179,58 @@ function Sliders({ tool, locale, t }) {
   </>;
 }
 
-const tools = { estimate: Estimate, checklist: Checklist, quiz: Quiz, form: Form, sliders: Sliders };
+function Capacity({ tool, t, locale }) {
+  const initial = tool.sliders.map(slider => slider[4]);
+  const [values, setValues] = useState(initial);
+  const [volume, manual, draft, review, upkeep] = values;
+  const before = volume * manual;
+  const after = volume * (draft + review) + upkeep;
+  const hours = minutes => new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(minutes / 60) + ' ' + t.hours;
+  return <>
+    {tool.sliders.map(([label, min, max, step], i) => <Range key={label} {...{ label, min, max, step }}
+      value={values[i]} text={values[i] + (i ? ' ' + tool.minutes : '')}
+      onChange={value => setValues(old => old.map((v, n) => n === i ? value : v))} />)}
+    <div className="tool-result" role="status">
+      {[before, after].map((time, i) => <div className="capacity-row" key={tool.labels[i]}>
+        <span>{tool.labels[i]}</span><span>{hours(time)}</span>
+        <div aria-hidden="true"><div style={{ width: time / Math.max(before, after) * 100 + '%' }} /></div>
+      </div>)}
+      <span className="mono">{before === after ? tool.equal : before > after ? tool.saved : tool.extra}</span>
+      <strong>{hours(Math.abs(before - after))}</strong>
+    </div>
+    <Reset t={t} disabled={values.every((v, i) => v === initial[i])} onClick={() => setValues(initial)} />
+    <p className="tool-note">{tool.note}</p>
+  </>;
+}
+
+function Booking({ tool, t }) {
+  const [step, setStep] = useState(0);
+  const { event, outcomes, detail } = tool.steps[step];
+  const done = step === tool.steps.length - 1;
+  return <>
+    <div role="status" aria-atomic="true">
+      <div className="booking-progress" aria-hidden="true">
+        {tool.steps.map((item, i) => <span key={item.event} data-active={i <= step} />)}
+      </div>
+      <p className="mono">{tool.step} {step + 1} / {tool.steps.length}</p>
+      <p className="booking-event">{event}</p>
+      <div className="booking-outcomes">{outcomes.map(([count, message], i) =>
+        <div key={tool.labels[i]} className={count > 1 ? 'overbooked' : undefined}>
+          <span className="mono">{tool.labels[i]}</span>
+          <strong>{count} / 1</strong>
+          <span>{message}</span>
+        </div>)}
+      </div>
+      <p>{detail}</p>
+    </div>
+    <div className="booking-actions">
+      <button type="button" className="tool-reset" disabled={!step} onClick={() => setStep(step - 1)}>{tool.previous}</button>
+      <button type="button" className="tool-copy" onClick={() => setStep(done ? 0 : step + 1)}>{done ? t.reset : tool.next + ' →'}</button>
+    </div>
+  </>;
+}
+
+const tools = { estimate: Estimate, checklist: Checklist, quiz: Quiz, form: Form, sliders: Sliders, capacity: Capacity, booking: Booking };
 
 export default function ArticleTool({ tool, locale }) {
   const Tool = tools[tool.widget];

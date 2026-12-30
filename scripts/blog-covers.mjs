@@ -28,8 +28,16 @@ const shapes = [
   (x,y,z) => Math.max(Math.abs(x),Math.abs(y))===3 && (z<=0 || (x+y)%2===0 && z<=3-Math.abs(x-y)/2),
   (x,y,z) => Math.abs(x)<2 && (Math.abs(y-z)<=1 || Math.abs(y+z)<=1),
   (x,y,z) => Math.abs(x)<=Math.max(0,y) && Math.abs(z)<=Math.max(0,y) || Math.abs(x)<=1 && Math.abs(z)<=1 && y<0,
+  // Two colleagues.
+  (x,y,z) => {
+    const r = Math.hypot(x, Math.abs(y) - 2.5);
+    return z >= 1 ? r*r + (z-2.5)**2 < 3.5 : r <= 2.4 && (z < -1 || r < 1.8);
+  },
+  // A pair of code brackets and a forward slash.
+  (x,y,z) => Math.abs(y)<=1 && (Math.abs(x)===8-Math.abs(z) && Math.abs(z)<=3 || x===Math.round(z/3)),
 ];
 for (const [i,name] of names.entries()) {
+  if (process.argv.length > 2 && !process.argv.slice(2).includes(name)) continue;
   const bg = ['#e8442a','#191b20','#d8d8cf'][i%3];
   const ink = i%3===1 ? '#eee' : '#121316';
   const palette = [['#faf9ef','#bec0bc','#828588'],['#43464c','#222429','#101114'],['#ff7651','#ee4224','#a32617']];
@@ -37,12 +45,14 @@ for (const [i,name] of names.entries()) {
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 5H10M5 0V10" stroke="${ink}" opacity=".28" stroke-width="2"/></pattern></defs>
     <rect width="100%" height="100%" fill="${bg}"/><rect width="100%" height="100%" fill="url(#grid)"/>`;
   const cells=[];
-  for(let x=-4;x<=4;x++) for(let y=-4;y<=4;y++) for(let z=-4;z<=4;z++) {
+  const width = name === 'why-hire-developers' ? 8 : 4;
+  for(let x=-width;x<=width;x++) for(let y=-4;y<=4;y++) for(let z=-4;z<=4;z++) {
     if(shapes[i](x,y,z)) cells.push([x,y,z]);
   }
   cells.sort(([a,b,c],[x,y,z])=>a+b+c-x-y-z);
   for(const [x,y,z] of cells) {
-    const stripe = i===0 ? x+y+z<0 : (z===0 || (i===2 && z<0));
+    const stripe = name === 'will-ai-replace-workers' ? y<0 : name === 'why-hire-developers' ? Math.abs(x)<2
+      : i===0 ? x+y+z<0 : (z===0 || (i===2 && z<0));
     const [top,left,right]=palette[stripe ? (i%3===0?1:2) : 0];
     svg+=`<g transform="translate(${600+(x-y)*23} ${315+(x+y)*12-z*26})" stroke="#101114" stroke-width="1.6" stroke-linejoin="round"><path fill="${top}" d="M-23 -13l23 -12 23 12 -23 12Z"/><path fill="${left}" d="M-23 -13l23 12v26l-23 -12Z"/><path fill="${right}" d="M23 -13l-23 12v26l23 -12Z"/></g>`;
   }

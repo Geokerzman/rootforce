@@ -3878,5 +3878,661 @@
       "traffic-without-enquiries",
       "website-or-instagram"
     ]
+  },
+  "will-ai-replace-workers": {
+    "seoTitle": "Will AI replace workers? Altman and Amodei on jobs",
+    "title": "Will AI replace workers? What Sam Altman and Dario Amodei expect",
+    "topic": "AI and the future of work",
+    "description": "Compare two forecasts with US employment data, then calculate how much time an AI assistant could save your team once you include reviews and corrections.",
+    "answer": "On Monday the owner of a furniture workshop was about to advertise for an assistant. By Friday she had changed her mind. Nobody lost a job that week. Somewhere, a recent graduate had one fewer chance to get an interview. That quiet decision is one way AI could start replacing people at work.",
+    "prompt": "Tell us which recurring task takes the most time and what happens when someone gets it wrong. We can help you choose a small part of the process to test and work out how to measure the result.",
+    "sections": [
+      {
+        "heading": "The job that never got posted",
+        "blocks": [
+          {
+            "text": "Imagine a small workshop that builds fitted furniture. By lunchtime in peak season, the inbox is full. One customer has attached a floor plan. Another wants the wardrobe in the photo, sized to fit an alcove. An architect wants three versions of yesterday’s quote. The sales manager spends half the day on first replies. The owner decides to hire an assistant."
+          },
+          {
+            "text": "Then she tries an AI tool. By morning the manager has a list of enquiries grouped by area. Each comes with a draft reply and the measurements the customer supplied. Missing dimensions appear in a separate column. By eleven the manager has cleared the inbox and called two architects. The owner puts the hire on hold until spring."
+          },
+          {
+            "text": "Change one detail. One of those architects offers the workshop a contract on the condition that it can send finish options for a new batch of apartments every Thursday. The owner used to turn down work like this. Now she has room for a trial month. By spring she may need another person to visit sites and go through samples with clients."
+          },
+          {
+            "text": "The workshop is fictional. Which ending you find more plausible probably depends on something you know about your own business. Is there a customer for the work you could do with the hours you get back? At Rootforce that’s where we would start a conversation about the future of a team. It also helps explain why two people building some of the most widely used AI systems can see the next few years so differently."
+          }
+        ]
+      },
+      {
+        "heading": "Altman’s million assistants",
+        "blocks": [
+          {
+            "text": "In Three Observations, Sam Altman invites us to imagine a software agent that can handle most assignments lasting a day or two that an engineer with a few years of experience at a leading firm could take on. This colleague has blind spots and needs plenty of direction. Then Altman changes the scale of the experiment. Picture a thousand colleagues like that. Now picture a million."
+          },
+          {
+            "source": {
+              "url": "https://blog.samaltman.com/three-observations/",
+              "label": "Sam Altman · Three Observations"
+            }
+          },
+          {
+            "text": "What would the workshop do with a thousand assistants? It might start by preparing several options for every customer. Then someone might remember the clients who asked two years ago to hear when a new range of veneers arrived. Next, the owner might finally look into why so many quotes fell through last season. There was demand for some of this work all along. At the old price, nobody thought it was worth doing."
+          },
+          {
+            "text": "There’s a limit. Two crews can go out to measure rooms on Saturday. If the assistants book twenty visits each for the same morning, the business that benefits from all those fast replies could be the competitor who offered a credible appointment. As one operation gets cheaper, there’s value in having someone who can see where a queue will form next."
+          },
+          {
+            "text": "In a second essay, The Gentle Singularity, Altman explicitly allows for entire categories of jobs to disappear. His optimism rests on our ability to find new things to do and to want more as our capabilities grow. That long view leaves a very immediate question open for a particular worker. Who pays their wages while they learn to do the thing customers will want tomorrow?"
+          },
+          {
+            "source": {
+              "url": "https://blog.samaltman.com/the-gentle-singularity",
+              "label": "Sam Altman · The Gentle Singularity"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Why Amodei worries about first jobs",
+        "blocks": [
+          {
+            "text": "In 2025, Anthropic CEO Dario Amodei warned that AI could displace half of entry-level white-collar jobs over the following one to five years. He returned to that forecast in The Adolescence of Technology. Both the date and the population matter. The clock started in 2025. It doesn’t restart every time the prediction appears in a headline. And the figure applies to a particular group of jobs."
+          },
+          {
+            "source": {
+              "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+              "label": "Dario Amodei · The Adolescence of Technology"
+            }
+          },
+          {
+            "text": "Part of his argument concerns the range of tasks a model can perform. When a factory automates a particular machine, a worker may be able to take some skills into a neighbouring industry. A graduate who knows how to find information, compare documents and write a short briefing could run into the same digital competition in consulting, finance and a legal department. Switching fields gets harder."
+          },
+          {
+            "text": "Timing matters too. Years can pass between a convincing demo and widespread adoption. One company keeps drawings in a former employee’s inbox. Another has three branches with three ways to price delivery. A new firm can settle on a single order format from day one and handle more enquiries with a smaller team. Established businesses could feel the pressure in competitors’ prices long before they automate anything themselves."
+          },
+          {
+            "text": "Here the two forecasts can coexist. An industry could grow over a decade while this year’s graduating class faces two very difficult years. Founders have to plan for both periods. Next quarter they need to withstand pressure on prices. In three years they’ll need people who can manage a complicated order on their own. Those people need opportunities to learn today."
+          }
+        ]
+      },
+      {
+        "heading": "What employment data can tell us",
+        "blocks": [
+          {
+            "text": "In August 2026, researchers at the Stanford Digital Economy Lab updated their study of US employment using ADP payroll records through June 2026. In occupations with high exposure to AI, employment among people aged 22 to 25 was 19% below the level it would have reached had it kept pace with employment among peers in less exposed occupations. The authors found no comparable gap among experienced workers."
+          },
+          {
+            "source": {
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "label": "Stanford Digital Economy Lab · Canaries in the Coal Mine?"
+            }
+          },
+          {
+            "text": "How should you read that 19%? Suppose the comparison group’s growth would put the expected number of young workers in an industry at 1,000. A gap of 19% means the actual count is 810. How many were employed last year? Those two numbers can’t tell you. If the count started at 800, employment actually grew a little. You can’t use the gap to count layoffs or determine how many people an algorithm replaced. The authors explicitly caution against drawing causal conclusions from the gap."
+          },
+          {
+            "text": "Anthropic’s December 2026 report adds a crucial detail. In the US data, researchers saw little change in the unemployment gap between occupations with higher and lower exposure to AI. Their method also has a blind spot for people seeking their first job. To assign an unemployed person to an occupation by looking at their previous job, they have to have had one."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+              "label": "Anthropic · Economic Index, 12/2026"
+            }
+          },
+          {
+            "text": "You can see the distinction in the workshop. At the end of the month the bookkeeper will pay the same six people. The sales manager will say it’s been ages since the last interview. Both are describing the same business. If you want to spot a shift in your company, pull out last year’s hiring plan. Compare it with the work people actually joined to do. Follow the tasks attached to every vacancy you withdrew."
+          }
+        ]
+      },
+      {
+        "heading": "The cost of a quick reply",
+        "blocks": [
+          {
+            "text": "Back at the workshop, the manager opens a draft. A customer wants to know if a wardrobe will fit a 182 cm alcove. The assistant found a 180 cm model in the catalogue and cheerfully confirmed that it will. The manager remembers that the installers need two centimetres of clearance on each side for this particular range. She rewrites the reply and offers a site visit."
+          },
+          {
+            "text": "How many minutes did the draft save? On a good day she spots the problem immediately. On a bad day she has to find the installation sheet, call the fitter and explain to a disappointed customer why yesterday’s answer no longer stands. Even occasional corrections belong in the average time per enquiry."
+          },
+          {
+            "text": "Take an illustrative week of 120 emails. At twelve minutes each, that used to take 24 hours. With the assistant, the manager spends three minutes per message preparing the draft and four checking and correcting it. Once a week she spends two hours updating reference material and going over mistakes. That adds up to 16 hours. The eight-hour difference is large enough to put on a calendar."
+          },
+          {
+            "diagram": {
+              "widget": "capacity",
+              "title": "Weekly time budget",
+              "sliders": [
+                [
+                  "Enquiries per week",
+                  10,
+                  500,
+                  10,
+                  120
+                ],
+                [
+                  "Time per enquiry without AI",
+                  1,
+                  40,
+                  1,
+                  12
+                ],
+                [
+                  "Preparing each AI draft",
+                  0,
+                  20,
+                  1,
+                  3
+                ],
+                [
+                  "Review and corrections per reply",
+                  0,
+                  30,
+                  1,
+                  4
+                ],
+                [
+                  "Weekly upkeep",
+                  0,
+                  480,
+                  15,
+                  120
+                ]
+              ],
+              "minutes": "min",
+              "labels": [
+                "Without AI",
+                "With AI and review"
+              ],
+              "saved": "Weekly time saved",
+              "extra": "Extra time per week",
+              "equal": "No difference",
+              "note": "Compare staff time at the same volume. Enter average times including rework. Subscription costs and one-off setup are excluded."
+            }
+          },
+          {
+            "text": "Move review time from four minutes to eight. The entire saving disappears. Now set it back to four and reduce the volume to twenty messages. Even two hours of weekly upkeep becomes hard to justify at that volume. The same setup could pay off in peak season and cost you time in January."
+          },
+          {
+            "text": "It also matters whose hours you count. Suppose an assistant used to answer independently and now the owner checks every draft. The team spends less time in total. Yet the only person who can approve a large discount or sign a contract with an architect has just lost eight hours a week. To see the cost of that trade, run the numbers separately for each person involved."
+          }
+        ]
+      },
+      {
+        "heading": "Who teaches the new hire?",
+        "blocks": [
+          {
+            "text": "A new sales assistant might spend three months answering routine enquiries before noticing that whenever a customer mentions an alcove, a senior colleague asks about the skirting board. A month later the assistant remembers to check whether a door will open next to a radiator. That experience is hard to price as a line item. You discover what it’s worth when the person who used to check every reply goes on holiday."
+          },
+          {
+            "text": "Some of the people building AI recognise the problem. In August 2025, Anthropic surveyed 132 engineers and researchers and conducted 53 in-depth interviews. Some employees said Claude gave them the confidence to try work outside their speciality. Others noticed that junior colleagues came to them with fewer questions. For some, that could mean a quiet morning to concentrate. For others, an important part of working together was disappearing. A few wondered whether they were helping automate their own jobs away."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+              "label": "Anthropic · How AI is transforming work at Anthropic"
+            }
+          },
+          {
+            "text": "Imagine an employee who learns about installation clearance from an AI explanation. A week later a drawing arrives for a different product range. Will they remember to check the installation sheet for that particular model? That’s the moment to assess learning. Give the person a similar task with one detail changed and ask what they would check first. Then open the assistant’s answer and discuss where the two approaches differ."
+          },
+          {
+            "text": "On a software team we would give a junior developer a small feature to own from start to finish. Take rescheduling a site visit. They talk to the dispatcher, find out when the customer gets a notification, build a first version with an agent and see what happens if someone reschedules twice. On Friday they show a colleague one case that changed their mind about the design. A month later the team has a second person who can investigate an incident without the original developer."
+          }
+        ]
+      },
+      {
+        "heading": "What to hand over first",
+        "blocks": [
+          {
+            "text": "A good first experiment is a task where someone can assess the result in seconds. In the workshop that might mean sorting enquiries by town, with the original sentence visible alongside each suggestion. If the tool picked up a billing address, the manager can quickly move the enquiry. An action gets harder to reverse once it reaches a customer."
+          },
+          {
+            "table": [
+              [
+                "Task",
+                "Work for the assistant",
+                "Decision owner"
+              ],
+              [
+                "New enquiry",
+                "Extract measurements and show the original line",
+                "Sales manager"
+              ],
+              [
+                "Quote",
+                "Collect items from the current catalogue",
+                "Estimator"
+              ],
+              [
+                "Site visit",
+                "Find openings in the calendar",
+                "Dispatcher"
+              ],
+              [
+                "Complaint",
+                "Summarise the exchange and flag gaps",
+                "Owner"
+              ]
+            ]
+          },
+          {
+            "text": "That boundary can move. If an incoming email contains a unique order number, a simple rule can attach the message to the right record. The model earns its keep when the customer writes “that wardrobe with the blue handle you delivered to my mum” instead. Here it might make sense to show the employee two possible orders and let them reject both."
+          },
+          {
+            "text": "This is where we would bring in a developer. They can establish which catalogue is current, where stock levels come from, which data the tool may see and how to get a message back into the shared inbox during an outage. Give the option to skip a suggestion as much attention as the button to accept it. Otherwise the difficult cases can quietly collect in a folder nobody opens."
+          }
+        ]
+      },
+      {
+        "heading": "Who gets the eight hours?",
+        "blocks": [
+          {
+            "text": "The owner could keep prices steady and take more orders. She could hold volume steady and give the team their evenings back. Or she could cut the price of an initial estimate and earn more from site visits and installation. Each choice has different conditions for success. Counting the number of emails processed won’t tell her which one to make."
+          },
+          {
+            "text": "Consider an agency that charges by the hour to prepare proposals. A proposal used to take four hours and now takes two. At the same rate, revenue per job has halved. With ten more clients waiting the agency can fill its calendar. With no queue, it has just invested in a tool that cuts revenue. The client captures the entire benefit of faster work."
+          },
+          {
+            "text": "The most interesting option for that agency could come out of a conversation with the buyer. Why does the proposal have to arrive on Thursday? It turns out the client has a budget meeting with partners on Friday. Two options with different timelines and a clear account of what they’d give up would help. A second version used to take another week of correspondence. Now the agency can deliver both in the original four hours and offer the package at a fixed price."
+          },
+          {
+            "text": "Try asking the next client which they’d prefer for the same fee. One estimate today, or two with an explanation by Thursday? The answer will tell you something about the value of speed in your business that a demo of the latest model can’t."
+          }
+        ]
+      },
+      {
+        "heading": "A two-week experiment",
+        "blocks": [
+          {
+            "text": "In week one, collect examples from the usual queue. Include a message with missing measurements, a correction buried at the end of a long thread and an enquiry the manager deliberately held for a phone call. Remove personal details and use an environment your team has agreed on. Record how long it takes to reach a decision, how many clarifications are needed and how often a mistake brings a customer back."
+          },
+          {
+            "text": "In week two, have the assistant draft replies alongside the employee. Save the human decision independently first. Then compare both versions, varying the order you show them in so a polished opening answer doesn’t set the standard for the next one. If possible, ask a colleague who doesn’t know who wrote which reply to judge. Where opinions differ, go back to the order history. People make typos and rely on outdated information too."
+          },
+          {
+            "text": "Agree on a mistake that would stop the trial. For the workshop that could be a confident promise of an impossible delivery date. For an agency it might be a price from a different client’s contract. Name someone who can stop the process and restore the old way of handling enquiries. Use the template below to draft a plan for your team and copy it into a working document."
+          },
+          {
+            "diagram": {
+              "widget": "form",
+              "title": "Plan an automation trial",
+              "opening": "We’ll test this workflow for two weeks.",
+              "fields": [
+                [
+                  "Task",
+                  "Draft a first reply to requests for a site visit"
+                ],
+                [
+                  "Measures",
+                  "Minutes to reply and repeat enquiries caused by errors"
+                ],
+                [
+                  "Goal",
+                  "Save five hours a week without increasing errors"
+                ],
+                [
+                  "Stop condition",
+                  "A draft promises an unavailable date"
+                ],
+                [
+                  "Owner and action",
+                  "The dispatcher turns off drafts and restores the shared queue"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "At the review meeting, open the three messages that produced the most disagreement. If all three lacked a current instruction sheet, start with the catalogue. If the document was available and checking still took as long as doing the work, narrow the task to extracting information. If the trial went well, let the assistant draft one category of replies with a mandatory review before sending. Measure the time again in the live queue."
+          },
+          {
+            "text": "So will AI replace a person in our workshop? On inbox duty it could take the place of the assistant the owner was about to hire. She still has to decide whether to let the software promise a customer that a wardrobe will fit. We would leave that call with the fitter and ask a developer to put the drawing, the fitting instructions and the customer’s latest correction on one screen. That’s where we would invest the first few hours we got back."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "ai-app-production-failures",
+      "custom-vs-off-the-shelf"
+    ]
+  },
+  "why-hire-developers": {
+    "seoTitle": "Why hire developers if AI writes the code?",
+    "title": "If AI can write the code, why hire developers?",
+    "topic": "AI and the future of work",
+    "description": "What did engineers do on an OpenAI project with no hand-written code? Explore the work inside two AI labs and see how a developer prevents a double booking.",
+    "answer": "At 10 am a pottery school opened bookings for Saturday. By 10:03 two people had bought the last spot. Both have confirmation emails. The school has two payments and one wheel. What work did a developer need to do even if AI wrote every line exactly as requested?",
+    "prompt": "Show us one customer journey that brings in revenue and describe what should happen when something goes wrong. We can help identify what to test before launch and where a developer can help.",
+    "sections": [
+      {
+        "heading": "The website already works",
+        "blocks": [
+          {
+            "text": "Suppose you built the school website yourself over a weekend. You uploaded photos, described the classes, asked AI to make a calendar and connected a test checkout. On Sunday evening you booked a place on your phone. Your name appeared on the register, the time in the email was right and the number of available spots went down. On Monday a developer sees the site and suggests spending several more days on bookings. Why?"
+          },
+          {
+            "text": "A good developer might suggest opening the last Saturday slot on two phones. “I’ll tap the button a second before you do, pay and close the tab. You wait five minutes and try again. At what point does one of us have a claim to the wheel, and which one of us is it?” If you disagree, the software has very little chance of guessing the rules of the school."
+          },
+          {
+            "text": "There’s another detail in our fictional school. Sometimes the receptionist takes a booking over the phone and pencils a name into a diary. You only find that out by asking how sign-ups went last Saturday. Even perfect coordination between the two phones leaves a problem. The receptionist needs a way to take a spot from the same pool the website uses."
+          },
+          {
+            "text": "That’s work worth paying a developer to do before launch. They turn a promise to a customer into rules that hold up when two buyers arrive together, someone calls the front desk and a connection drops. Then they show the owner how to check the result. What happens to this job in teams where machines already do almost all the typing?"
+          }
+        ]
+      },
+      {
+        "heading": "A million lines and three engineers",
+        "blocks": [
+          {
+            "text": "On 11 February 2026, OpenAI engineer Ryan Lopopolo wrote about an experiment his team ran. They started with an empty repository and a constraint. Codex would write all the code for an internal product. Five months later the project contained roughly a million lines, including the application, infrastructure, documentation and internal tools. Hundreds of people inside the company had used the beta."
+          },
+          {
+            "text": "Three engineers directed Codex, with the team later growing to seven. The experiment can’t tell us how many people the same product would have taken without an agent. What it does give us is a detailed account of how the engineers spent their time. Early progress was slower than expected. One challenge was getting the agent to see for itself what had broken after a change."
+          },
+          {
+            "source": {
+              "url": "https://openai.com/index/harness-engineering/",
+              "label": "OpenAI · Harness engineering"
+            }
+          },
+          {
+            "text": "Imagine the checkout button sliding off the edge of a phone screen after someone picks a date. You could take a screenshot, send it to the agent, wait for a new build and reopen the page each time. The OpenAI engineers gave the agent a way to run a separate copy of the app for each change, control a browser, inspect the page structure and take screenshots. It could reproduce a bug and look at the result of its own fix."
+          },
+          {
+            "text": "Another lesson concerned instructions. The team initially tried to put all the rules for the agent into one big file. It went stale quickly and buried important guidance. The engineers ended up making a short guide to the project documentation and turning some requirements into automated checks. Once a program can check a decision, the next person to touch the project can benefit from it without recalling the entire discussion."
+          },
+          {
+            "text": "For a small school, the equivalent fits into one sentence. After two simultaneous requests for the last spot, there should be one confirmed booking on the register. A developer can ask an agent to write a test for that rule. The developer should also check that the test really sends concurrent requests and fails on a deliberately broken version. Otherwise you can end up with a reassuring green tick either way."
+          }
+        ]
+      },
+      {
+        "heading": "What engineers keep for themselves",
+        "blocks": [
+          {
+            "text": "In OpenAI’s January 2026 account of everyday work with Codex, engineers describe a useful way to approach an unfamiliar project. Ask the agent to trace where an action starts, which parts of the system the data passes through and where the result changes. For the school a good first request would be to find every way a student can get into Saturday’s class. We’d be particularly interested in the old form at reception."
+          },
+          {
+            "source": {
+              "url": "https://openai.com/business/learn/how-openai-uses-codex/",
+              "label": "OpenAI · How OpenAI uses Codex"
+            }
+          },
+          {
+            "text": "Anthropic approached delegation from the other direction. In August 2025 the company surveyed 132 engineers and researchers. More than half of respondents estimated they could fully delegate between zero and 20% of their work to Claude. Some allowed for a light review, others took full delegation literally. These were employees’ own estimates at one company at that point in time."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+              "label": "Anthropic · How AI is transforming work at Anthropic"
+            }
+          },
+          {
+            "text": "How can that figure be so small when an agent at the other lab wrote everything? One account tracked the origin of lines of code in a particular project. The other asked people how much of their responsibility they could hand over entirely. You can have a machine write five versions of a calendar and spend a day talking to the receptionist about a sixth student who has a gift voucher for two."
+          },
+          {
+            "text": "In interviews, Anthropic employees described handing over tasks that were easy to check or cheap to throw away, such as a script to investigate a bug. For the school that could be a comparison of two anonymised exports to find bookings without payments. We’d hesitate to have the script cancel the bookings it found. The list might include gift vouchers and guests invited by the teacher."
+          }
+        ]
+      },
+      {
+        "heading": "Two people, one spot",
+        "blocks": [
+          {
+            "text": "Let’s reconstruct the incident. First, take payment out of the picture and assume the school confirms bookings immediately. Anna and Ben both opened the schedule before either of them tapped the button. They each see one spot. So far, both screens are correct. What matters is what the server does in the brief interval when both requests have arrived and the record has yet to change."
+          },
+          {
+            "text": "The first version below reads the number of places available and saves the booking a little later based on that answer. In the second, the database allows a booking only if a place is still available at the instant it records the change. Step through the four events. Each counter shows confirmed bookings against a capacity of one."
+          },
+          {
+            "diagram": {
+              "widget": "booking",
+              "title": "Booking the last spot",
+              "step": "Step",
+              "previous": "Back",
+              "next": "Next",
+              "labels": [
+                "Separate check",
+                "Check on write"
+              ],
+              "steps": [
+                {
+                  "event": "Anna opens the schedule",
+                  "outcomes": [
+                    [
+                      0,
+                      "One spot available"
+                    ],
+                    [
+                      0,
+                      "One spot available"
+                    ]
+                  ],
+                  "detail": "Both sites show the Saturday class. Opening the page doesn’t reserve a place."
+                },
+                {
+                  "event": "Anna and Ben both tap Book",
+                  "outcomes": [
+                    [
+                      0,
+                      "Both requests see a spot"
+                    ],
+                    [
+                      0,
+                      "Both requests await a write"
+                    ]
+                  ],
+                  "detail": "The first version has already checked availability for both customers. The second will check as it records each booking."
+                },
+                {
+                  "event": "The server handles Anna’s booking first",
+                  "outcomes": [
+                    [
+                      1,
+                      "Anna is on the list"
+                    ],
+                    [
+                      1,
+                      "Anna is on the list"
+                    ]
+                  ],
+                  "detail": "Anna gets confirmation. In the first version Ben’s request still has the old answer about availability."
+                },
+                {
+                  "event": "The server completes Ben’s request",
+                  "outcomes": [
+                    [
+                      2,
+                      "Double booking"
+                    ],
+                    [
+                      1,
+                      "Ben gets another date to try"
+                    ]
+                  ],
+                  "detail": "The first version trusted a stale answer. The second can no longer create another booking. Only Anna gets confirmation there."
+                }
+              ]
+            }
+          },
+          {
+            "text": "This bug has a name, a race condition. The result depends on the order in which individual operations finish. If you complete Anna’s booking and only then open the site for Ben, both versions pass the demo. You could run a thousand purchases in sequence without ever seeing the problem."
+          },
+          {
+            "text": "One way a developer can solve it is to reduce the remaining capacity only if it’s above zero, then create the booking only if the capacity changed, all in one database transaction. If the booking fails to save, the change to capacity rolls back too. That’s the second version in our simplified model. For the owner, the important question is whether every route into the class follows the same rule, including the one at reception."
+          },
+          {
+            "text": "Disabling the button after the first tap sounds reasonable. It will indeed help stop Anna submitting the form twice by accident. The button on Ben’s phone is still active. At an acceptance meeting, a second phone is enough to make the distinction between those two problems clear."
+          }
+        ]
+      },
+      {
+        "heading": "When the money arrives late",
+        "blocks": [
+          {
+            "text": "Put payment back in. The school decides to hold a spot for ten minutes. Anna taps Pay at 10:09. At 10:10 the hold expires and Ben takes the spot. At 10:11 the school receives confirmation of Anna’s payment. Who gets to attend? No calendar library knows what the school promised Anna when it sent her to checkout."
+          },
+          {
+            "text": "The school could delay releasing the spot while the system checks the payment status. It could offer Anna first choice of the following Saturday with the option of a refund. It could give up advance payment altogether and collect money at the studio. Each comes at a cost. In the first case other students wait longer for a spot. In the second someone has to handle exceptions. In the third the school takes the risk of empty wheels."
+          },
+          {
+            "text": "Suppose the school chooses the second option. Reception needs a separate queue for paid orders with no place assigned. Each record shows the order number, payment time, class and most recent staff action. When the teacher calls to ask how much clay to prepare, those orders should stay off the register. They do need to appear in the receptionist’s morning checks."
+          },
+          {
+            "text": "Now ask the developer to send the same test payment confirmation a second time. There should still be one record in the queue. If reception has already resolved it, it should stay closed. Next, temporarily turn off email delivery in the test environment. Can a staff member find the order without the email? Can they resend a confirmation and still have exactly one booking?"
+          },
+          {
+            "text": "That’s a useful pre-launch demo. In twenty minutes an owner sees where the promise to a customer lives, how to spot a broken promise and what the person on duty can do on Saturday morning. The owner can then decide which changes are worth paying for immediately and which rare cases staff can still handle by hand."
+          }
+        ]
+      },
+      {
+        "heading": "Will development cost less?",
+        "blocks": [
+          {
+            "text": "Imagine a 40-hour quote. Eight hours go into understanding the schedule and payment rules, sixteen into implementation, ten into testing and six into launch and staff training. If AI halves implementation time the project takes 32 hours. At the same hourly rate that’s a 20% saving. If some of the freed hours go into additional checks, the difference on the invoice will be smaller."
+          },
+          {
+            "text": "Should you trust even that modest promise without measuring it? In a METR experiment using tools available in early 2025, sixteen experienced developers worked on 246 tasks in open-source projects they knew well. The researchers randomly allowed or disallowed AI tools for each task. When AI was allowed, participants took 19% longer on average. After the experiment, the developers themselves thought they had been faster with AI."
+          },
+          {
+            "source": {
+              "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+              "label": "METR · AI and developer productivity, 07/2025"
+            }
+          },
+          {
+            "text": "In February 2026, METR described difficulties with its follow-up experiment. Some developers were reluctant to participate if it meant occasionally working without AI. Others could leave out precisely the tasks where they expected the biggest gains. Both the tools and the sample were changing. It would be a stretch to apply that old 19% as a surcharge to a contract today."
+          },
+          {
+            "source": {
+              "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+              "label": "METR · Experiment design update, 02/2026"
+            }
+          },
+          {
+            "text": "So how do you compare two teams’ proposals? Ask both to price one complete customer journey. For instance, a student wants to move a paid booking from Saturday to a Sunday class that’s already full. The price should cover the schedule change when possible, the message to the student, conflict checks and a way to undo a move. Find out who investigates the first failure after launch. A low quote becomes compelling when it buys the same result and commitments."
+          },
+          {
+            "table": [
+              [
+                "What to ask about",
+                "What to see in the demo"
+              ],
+              [
+                "Simultaneous purchase",
+                "Two attempts, one booking and a useful response for the second buyer"
+              ],
+              [
+                "Late payment",
+                "A paid order in the exceptions queue"
+              ],
+              [
+                "Repeated event",
+                "The same number of bookings after the second message"
+              ],
+              [
+                "Handover",
+                "A different developer runs the checks from the instructions"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What the owner should keep",
+        "blocks": [
+          {
+            "text": "Imagine the developer goes on holiday the Monday after launch. On Wednesday the receptionist accidentally creates a duplicate class and sells three spots. Who can stop sales for that date alone? Can you see who has already received an email? Can you move the three buyers to the right class and keep the links to their payments?"
+          },
+          {
+            "text": "Ask for a handover rehearsal. In a test copy a member of staff finds the duplicate class, closes bookings and gets a list of people to contact. The developer watches and notes where a hint was needed. If staff can’t tell the difference between cancelling a class and cancelling a single booking without a hint, you’ve found a useful improvement before the first real incident."
+          },
+          {
+            "text": "For the technical part, invite a second developer. Have them follow the instructions to launch the project with sample data, repeat the last-place test and find the log entry explaining why Ben couldn’t book. This also exposes which accounts still belong to the original developer personally and which steps only exist in their head."
+          },
+          {
+            "text": "The school should end up with two short guides. One is for the person who takes the call on Saturday. The other is for the engineer who will change the system next season. Ask the supplier if the price includes both. For a small business the freedom to switch developers next year without paying for the whole project again can be worth more than a first-month discount."
+          }
+        ]
+      },
+      {
+        "heading": "Who checks the next version?",
+        "blocks": [
+          {
+            "text": "Six months later the school wants to sell class passes. A student can attend four times, miss one session and give the remaining credit to a friend. This is when clear rules and repeatable checks earn their keep. The next developer can change the payment method and immediately find out if the new passes bypass the old protection against double bookings."
+          },
+          {
+            "text": "Where will developers who can spot this come from if beginners always receive a finished solution? In a separate Anthropic experiment, 52 engineers learnt an unfamiliar Python library called Trio. Participants with access to AI did worse on average in a subsequent test of understanding. The researchers didn’t find a statistically significant speed advantage either. This was a short experiment about learning a particular tool."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+              "label": "Anthropic · How AI assistance impacts the formation of coding skills"
+            }
+          },
+          {
+            "text": "One of the most interesting details is how people used the help. Some participants who did well asked for explanations and followed up with questions. That suggests a useful exercise for a team lead. Give a junior developer both versions of the booking system and ask them to predict the sequence of events. Have them reproduce the double booking in a test environment before asking the agent for a fix."
+          },
+          {
+            "text": "At the next meeting change one condition. Reception is transferring a student from a different group at the very moment someone buys the last spot online. Will the protection still work? It depends on how the transfer is implemented. Someone who can trace that connection and verify it with a test is already making an independent contribution."
+          }
+        ]
+      },
+      {
+        "heading": "When to bring in a developer",
+        "blocks": [
+          {
+            "text": "If you’re testing demand for a new course, start with a page showing the date, price and an enquiry form. While reception confirms each spot personally, an off-the-shelf form and shared calendar may be enough. Tell visitors that requests await confirmation. Sometimes the best saving in a project comes from choosing precise words for a button and putting off automation."
+          },
+          {
+            "text": "We would invite an engineer into the discussion before the website takes payments, promises a spot or changes shared availability on its own. Bring one story from the school. Ideally choose a time when the receptionist called the teacher and sorted everything out by hand. That call often reveals the rule missing from the original brief."
+          },
+          {
+            "text": "Write down what happened, who made the call and what record of the decision should survive. Use the template below to capture an example for your project. If you have trouble filling in a field, take it into the meeting as an open question. Fictional names and test amounts are enough for a first estimate."
+          },
+          {
+            "diagram": {
+              "widget": "form",
+              "title": "Write an acceptance test",
+              "opening": "Please demonstrate this in the test environment before launch.",
+              "fields": [
+                [
+                  "Starting point",
+                  "One pottery wheel left on Saturday"
+                ],
+                [
+                  "Action",
+                  "Two people book at the same time"
+                ],
+                [
+                  "Expected result",
+                  "One student on the register, the other offered another date"
+                ],
+                [
+                  "Exception",
+                  "A payment arrives after the hold expires"
+                ],
+                [
+                  "How to verify",
+                  "Reception sees one paid order with no place assigned"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Close the meeting by asking how you’ll learn about the first failure before a customer calls. In our example you can open the list of payments without places and check that a staff member owns each case. If the only way to discover a problem is to wait for two people to turn up at one wheel, the booking feature still needs work."
+          },
+          {
+            "text": "At Rootforce we believe a business needs a developer who takes responsibility for what happens after someone presses the button. AI can write every line of code. The client can still expect an engineer to uncover the rules, explain the cost of each option, reproduce a failure and leave the team a way to fix it. On Saturday morning the value of that work is easy to measure. There’s a wheel for everyone the school promised a place."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "will-ai-replace-workers",
+      "lovable-launch-checklist",
+      "ai-project-handover"
+    ]
   }
 }

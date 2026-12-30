@@ -46,6 +46,8 @@ rootforce is an independent digital studio. Collaboration is available in Englis
 - [Buying guides](https://rootforce.dev/blog/) cover software handover, SaaS launch checks, website budgets and AI code repair.
 - [Beiträge auf Deutsch](https://rootforce.dev/de/blog/) zu Website-Kosten, Softwareabnahme und KI-Projekten.
 - [Статьи на русском](https://rootforce.dev/ru/blog/) о стоимости разработки, запуске SaaS и передаче проекта.
+- [Will AI replace workers?](https://rootforce.dev/blog/will-ai-replace-workers/) examines Sam Altman’s and Dario Amodei’s forecasts alongside employment data and includes a calculator for time saved after review.
+- [Why hire developers if AI writes the code?](https://rootforce.dev/blog/why-hire-developers/) looks at engineering inside OpenAI and Anthropic and simulates two customers booking the last seat.
 - [Business website costs in Germany](https://rootforce.dev/blog/website-cost-germany/) compares two illustrative budgets.
 - [AI app repair costs](https://rootforce.dev/blog/vibe-coding-repair-cost/) separates diagnosis from implementation.
 - [SaaS security checklist](https://rootforce.dev/blog/saas-security-checklist/) includes 15 checks before launch.

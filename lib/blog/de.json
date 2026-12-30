@@ -3876,5 +3876,661 @@
       "traffic-without-enquiries",
       "website-or-instagram"
     ]
+  },
+  "will-ai-replace-workers": {
+    "seoTitle": "Ersetzt KI Menschen im Job? Altman und Amodei",
+    "title": "Ersetzt KI den Menschen? Was Sam Altman und Dario Amodei erwarten",
+    "topic": "KI und die Zukunft der Arbeit",
+    "description": "Was die Prognosen für den Berufseinstieg bedeuten, was die Arbeitsmarktdaten zeigen und wie viel Zeit deinem Team nach der Kontrolle von KI-Entwürfen bleibt.",
+    "answer": "Am Montag wollte die Inhaberin einer Tischlerei eine Stelle ausschreiben. Am Freitag hatte sie es sich anders überlegt. In dieser Woche hat niemand seinen Job verloren. Für jemanden, der gerade die Ausbildung abgeschlossen hat, gibt es jetzt eine Chance weniger auf ein Vorstellungsgespräch. So unspektakulär kann es anfangen, wenn KI menschliche Arbeit ersetzt.",
+    "prompt": "Erzähl uns, welche wiederkehrende Aufgabe am meisten Zeit kostet und was bei einem Fehler passiert. Gemeinsam finden wir einen überschaubaren ersten Versuch und eine Möglichkeit, das Ergebnis zu messen.",
+    "sections": [
+      {
+        "heading": "Die Stelle, die nie ausgeschrieben wurde",
+        "blocks": [
+          {
+            "text": "Stell dir eine kleine Tischlerei vor, die Möbel nach Maß baut. In der Hochsaison ist das Postfach mittags schon voll. Ein Kunde schickt einen Grundriss, eine andere Kundin möchte den Schrank vom Foto, passend für ihre Nische. Ein Architekt braucht das Angebot von gestern in drei Varianten. Die Vertriebsleiterin verbringt den halben Tag mit ersten Antworten. Die Inhaberin beschließt, eine Assistenz einzustellen."
+          },
+          {
+            "text": "Dann probiert sie ein KI-Tool aus. Am nächsten Morgen hat die Vertriebsleiterin eine nach Stadtteilen sortierte Liste aller Anfragen. Zu jeder gibt es einen Antwortentwurf und die Maße aus dem Schriftwechsel. Fehlende Angaben stehen in einer eigenen Spalte. Um elf hat sie alle Anfragen bearbeitet und schon mit zwei Architekten telefoniert. Die Stelle kann bis zum Frühjahr warten."
+          },
+          {
+            "text": "Ändern wir ein Detail. Einer der Architekten würde der Tischlerei einen größeren Auftrag geben, wenn er jeden Donnerstag Vorschläge für die Oberflächen in den nächsten Wohnungen bekommt. Bisher musste die Inhaberin solche Aufträge ablehnen. Jetzt kann sie es einen Monat lang versuchen. Bis zum Frühjahr braucht sie womöglich jemanden, der auf die Baustellen fährt und die Muster mit den Kunden abstimmt."
+          },
+          {
+            "text": "Die Tischlerei ist erfunden. Welchen Ausgang du plausibler findest, hängt wahrscheinlich von einer Frage ab, die du aus deinem eigenen Betrieb kennst. Gibt es Abnehmer für das, was ihr mit den gewonnenen Stunden leisten könnt? Damit würden wir bei Rootforce ein Gespräch über die Zukunft eines Teams beginnen. Die Frage hilft auch, zwei unterschiedliche Einschätzungen aus der Spitze der KI-Branche zu verstehen."
+          }
+        ]
+      },
+      {
+        "heading": "Eine Million Kollegen für Sam Altman",
+        "blocks": [
+          {
+            "text": "In seinem Essay Three Observations lädt Sam Altman zu einem Gedankenexperiment ein. Stell dir einen Softwareagenten vor, der die meisten ein- bis zweitägigen Aufgaben bewältigen kann, die ein Entwickler mit einigen Jahren Erfahrung in einem Spitzenunternehmen übernehmen würde. Dieser Kollege hat Lücken und braucht viel Anleitung. Dann ändert Altman den Maßstab. Stell dir tausend solcher Kollegen vor. Und jetzt eine Million."
+          },
+          {
+            "source": {
+              "url": "https://blog.samaltman.com/three-observations/",
+              "label": "Sam Altman · Three Observations"
+            }
+          },
+          {
+            "text": "Was würde die Tischlerei mit tausend Assistenten anfangen? Vermutlich zu jedem Angebot mehrere Varianten ausarbeiten. Dann fielen jemandem die Kunden ein, die vor zwei Jahren um Nachricht gebeten hatten, sobald die neue Furnierkollektion da ist. Danach könnte die Inhaberin endlich untersuchen, warum in der vergangenen Saison so viele Angebote erfolglos blieben. Einen Teil dieses Bedarfs gab es schon lange. Zum alten Preis wollte nur niemand dafür bezahlen."
+          },
+          {
+            "text": "Es gibt eine Grenze. Am Samstag können zwei Teams zum Aufmaß fahren. Wenn die Assistenten beiden je zwanzig Termine am selben Vormittag eintragen, profitiert von den schnellen Antworten womöglich der Konkurrent mit dem glaubwürdigen Terminvorschlag. Je billiger ein einzelner Arbeitsschritt wird, desto wertvoller wird jemand, der erkennt, wo sich als Nächstes die Aufträge stauen."
+          },
+          {
+            "text": "In The Gentle Singularity hält Altman ausdrücklich für möglich, dass ganze Gruppen von Arbeitsplätzen verschwinden. Sein Optimismus beruht darauf, dass Menschen neue Beschäftigungen finden und ihre Ansprüche mit ihren Möglichkeiten wachsen. Diese langfristige Aussicht lässt für einzelne Beschäftigte eine sehr konkrete Frage offen. Wer zahlt ihr Gehalt, während sie lernen, wofür Kunden morgen Geld ausgeben?"
+          },
+          {
+            "source": {
+              "url": "https://blog.samaltman.com/the-gentle-singularity",
+              "label": "Sam Altman · The Gentle Singularity"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Warum Amodei um den Berufseinstieg fürchtet",
+        "blocks": [
+          {
+            "text": "2025 warnte Anthropic-Chef Dario Amodei, KI könne innerhalb der folgenden ein bis fünf Jahre die Hälfte der Einstiegsstellen in Büroberufen verdrängen. In The Adolescence of Technology greift er diese Prognose wieder auf und erläutert seine Überlegungen. Für die Einordnung zählen zwei Details. Der Zeitraum begann 2025, unabhängig davon, wann die nächste Schlagzeile erscheint. Die Hälfte bezieht sich auf eine bestimmte Gruppe von Stellen."
+          },
+          {
+            "source": {
+              "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+              "label": "Dario Amodei · The Adolescence of Technology"
+            }
+          },
+          {
+            "text": "Ein Argument betrifft die Bandbreite der Modelle. Wird in einer Fabrik eine bestimmte Maschine automatisiert, können Beschäftigte womöglich einen Teil ihrer Kenntnisse in einer benachbarten Branche einsetzen. Wer im Studium gelernt hat, Informationen zu recherchieren, Unterlagen zu vergleichen und kurze Entscheidungsvorlagen zu schreiben, trifft in der Beratung, im Finanzwesen und in der Rechtsabteilung auf denselben digitalen Konkurrenten. Der Wechsel wird schwieriger."
+          },
+          {
+            "text": "Auch das Tempo spielt eine Rolle. Zwischen der ersten überzeugenden Vorführung und dem breiten Einsatz können Jahre liegen. In einem Betrieb stecken die Zeichnungen im Postfach eines ehemaligen Mitarbeiters. Anderswo berechnen drei Niederlassungen die Lieferkosten auf drei verschiedene Arten. Ein neuer Anbieter kann vom ersten Tag an ein einheitliches Auftragsformat nutzen und mit einem kleineren Team mehr Anfragen bearbeiten. Etablierte Firmen spüren die Veränderung dann über die Preise ihrer Konkurrenz, lange bevor sie selbst etwas automatisieren."
+          },
+          {
+            "text": "Hier können beide Prognosen gleichzeitig zutreffen. Eine Branche kann über ein Jahrzehnt wachsen, während der aktuelle Abschlussjahrgang zwei ausgesprochen schwere Jahre durchlebt. Als Gründer musst du mit beiden Zeiträumen planen. Im nächsten Quartal gilt es, dem Preisdruck standzuhalten. In drei Jahren brauchst du Leute, die einen schwierigen Auftrag selbstständig betreuen können. Die Gelegenheit, das zu lernen, brauchen sie heute."
+          }
+        ]
+      },
+      {
+        "heading": "Was die Arbeitsmarktdaten zeigen",
+        "blocks": [
+          {
+            "text": "Im August 2026 aktualisierte das Stanford Digital Economy Lab seine Untersuchung des US-Arbeitsmarkts. Grundlage waren Daten des Lohnabrechners ADP bis einschließlich Juni 2026. In Berufen, in denen KI einen großen Teil der Tätigkeiten übernehmen könnte, lag die Beschäftigung der 22- bis 25-Jährigen um 19 Prozent unter einem Vergleichswert. Dieser Wert beschreibt, wo die Beschäftigung läge, wenn sie sich genauso entwickelt hätte wie bei Gleichaltrigen in weniger betroffenen Berufen. Bei erfahrenen Beschäftigten fand das Team keine vergleichbare Lücke."
+          },
+          {
+            "source": {
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "label": "Stanford Digital Economy Lab · Canaries in the Coal Mine?"
+            }
+          },
+          {
+            "text": "Was bedeuten die 19 Prozent? Nehmen wir an, nach der Entwicklung der Vergleichsgruppe wären in einer Branche 1.000 junge Beschäftigte zu erwarten. Bei 19 Prozent Abstand arbeiten dort tatsächlich 810. Wie viele waren es im Vorjahr? Das lässt sich aus den beiden Zahlen nicht ablesen. Waren es damals 800, ist die Beschäftigung sogar leicht gestiegen. Aus dem Abstand lässt sich weder die Zahl der Kündigungen noch die Zahl der durch KI ersetzten Menschen ableiten. Die Autoren weisen ausdrücklich auf die Grenzen einer solchen Beobachtung hin."
+          },
+          {
+            "text": "Der Bericht von Anthropic vom Dezember 2026 ergänzt ein wichtiges Detail. In den USA blieb der Abstand bei der Arbeitslosigkeit zwischen stärker und schwächer von KI betroffenen Berufen weitgehend stabil. Das Verfahren hat allerdings einen blinden Fleck bei Menschen auf der Suche nach ihrer ersten Stelle. Um Arbeitslose anhand ihrer vorherigen Tätigkeit einem Beruf zuzuordnen, müssen sie schon einmal eine Stelle gehabt haben."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+              "label": "Anthropic · Economic Index, 12/2026"
+            }
+          },
+          {
+            "text": "In der Tischlerei ist der Unterschied leicht zu sehen. Die Buchhaltung überweist am Monatsende dieselben sechs Gehälter. Die Vertriebsleiterin sagt, sie habe ewig kein Bewerbungsgespräch mehr geführt. Beides stimmt. Wenn du solche Veränderungen im eigenen Betrieb erkennen willst, hol die Personalplanung vom letzten Jahr heraus. Für welche Aufgaben habt ihr wirklich jemanden eingestellt? Und wer erledigt heute die Arbeit hinter jeder gestrichenen Stelle?"
+          }
+        ]
+      },
+      {
+        "heading": "Was eine schnelle Antwort kostet",
+        "blocks": [
+          {
+            "text": "Zurück in der Werkstatt. Die Vertriebsleiterin öffnet einen Entwurf. Eine Kundin fragt, ob ein Schrank in eine 182 Zentimeter breite Nische passt. Die KI hat ein 180 Zentimeter breites Modell gefunden und freundlich zugesagt. Die Vertriebsleiterin weiß, dass die Monteure bei dieser Serie auf jeder Seite zwei Zentimeter Spielraum brauchen. Sie ändert die Antwort und bietet einen Termin fürs Aufmaß an."
+          },
+          {
+            "text": "Wie viele Minuten hat der Entwurf gespart? Im besten Fall fällt das Problem sofort auf. Im ungünstigen Fall muss die Vertriebsleiterin die Montageanleitung suchen, einen Monteur anrufen und der Kundin erklären, warum die gestrige Zusage hinfällig ist. Auch seltene Korrekturen gehören in die durchschnittliche Bearbeitungszeit einer Anfrage."
+          },
+          {
+            "text": "Rechnen wir mit einer Beispielwoche von 120 E-Mails. Bei zwölf Minuten pro Nachricht waren das bisher 24 Stunden. Mit der KI benötigt die Mitarbeiterin drei Minuten pro Entwurf und vier weitere für die Kontrolle und Korrekturen. Einmal pro Woche pflegt sie zwei Stunden lang die Unterlagen und geht Fehler durch. Insgesamt sind es 16 Stunden. Die acht gewonnenen Stunden lassen sich schon im Kalender verplanen."
+          },
+          {
+            "diagram": {
+              "widget": "capacity",
+              "title": "Zeitbilanz pro Woche",
+              "sliders": [
+                [
+                  "Anfragen pro Woche",
+                  10,
+                  500,
+                  10,
+                  120
+                ],
+                [
+                  "Zeit pro Anfrage ohne KI",
+                  1,
+                  40,
+                  1,
+                  12
+                ],
+                [
+                  "Vorbereitung je KI-Entwurf",
+                  0,
+                  20,
+                  1,
+                  3
+                ],
+                [
+                  "Prüfung und Korrektur pro Antwort",
+                  0,
+                  30,
+                  1,
+                  4
+                ],
+                [
+                  "Pflege pro Woche",
+                  0,
+                  480,
+                  15,
+                  120
+                ]
+              ],
+              "minutes": "Min.",
+              "labels": [
+                "Ohne KI",
+                "Mit KI und Prüfung"
+              ],
+              "saved": "Zeitgewinn pro Woche",
+              "extra": "Mehraufwand pro Woche",
+              "equal": "Kein Unterschied",
+              "note": "Verglichen wird die Arbeitszeit bei gleichem Volumen. Gib Durchschnittswerte samt Nacharbeit ein. Abokosten und einmalige Einrichtung sind ausgeklammert."
+            }
+          },
+          {
+            "text": "Erhöhe die Prüfzeit von vier auf acht Minuten. Die gesamte Ersparnis ist weg. Stell sie wieder auf vier und reduziere das Volumen auf zwanzig Anfragen. Bei so wenigen E-Mails lohnen sich selbst zwei Stunden Pflege pro Woche kaum. Dieselbe Lösung kann in der Hochsaison Zeit sparen und im Januar zusätzliche Arbeit machen."
+          },
+          {
+            "text": "Außerdem kommt es darauf an, wessen Stunden du zählst. Angenommen, eine Assistenz hat die Post früher selbstständig erledigt und jetzt prüft die Inhaberin jeden Entwurf. Insgesamt braucht das Team weniger Zeit. Ausgerechnet die einzige Person, die einen großen Rabatt genehmigen oder einen Vertrag mit einem Architekten schließen kann, verliert aber acht Stunden in der Woche. Rechne den Aufwand für jede beteiligte Person getrennt durch."
+          }
+        ]
+      },
+      {
+        "heading": "Wer arbeitet den Nachwuchs ein?",
+        "blocks": [
+          {
+            "text": "Eine neue Kollegin beantwortet drei Monate lang ähnliche Anfragen. Irgendwann fällt ihr auf, dass der erfahrene Kollege beim Wort „Nische“ immer nach der Fußleiste fragt. Einen Monat später denkt sie selbst daran, zu prüfen, ob sich die Tür neben dem Heizkörper öffnen lässt. Diese Erfahrung lässt sich im Angebot schwer beziffern. Wie viel sie wert ist, zeigt sich, wenn der Kollege in Urlaub fährt."
+          },
+          {
+            "text": "Ähnliche Gedanken beschäftigen Menschen, die KI entwickeln. Im August 2025 befragte Anthropic 132 Beschäftigte aus Entwicklung und Forschung und führte 53 ausführliche Interviews. Manche trauten sich mit Claude an Aufgaben aus benachbarten Fachgebieten. Andere beobachteten, dass jüngere Kollegen seltener mit Fragen zu ihnen kamen. Für die einen bedeutet das einen ruhigen Vormittag zum konzentrierten Arbeiten. Anderen fehlt ein wichtiger Teil der Zusammenarbeit. Einige fragten sich, ob sie gerade ihre eigene Stelle wegautomatisieren."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+              "label": "Anthropic · How AI is transforming work at Anthropic"
+            }
+          },
+          {
+            "text": "Stell dir vor, eine Mitarbeiterin erfährt durch eine KI-Erklärung zum ersten Mal vom nötigen Spielraum bei der Montage. Eine Woche später bekommt sie eine Zeichnung für eine andere Serie. Denkt sie daran, den Abstand in der Anleitung für genau dieses Modell nachzuschlagen? An dieser Stelle würden wir den Lernerfolg prüfen. Gib ihr eine ähnliche Aufgabe mit einem geänderten Detail und frag, was sie zuerst nachsehen würde. Öffnet anschließend die Antwort des Assistenten und besprecht die Unterschiede."
+          },
+          {
+            "text": "In einem Softwareteam würden wir einem Junior eine kleine Funktion von Anfang bis Ende anvertrauen. Zum Beispiel das Verschieben eines Aufmaßtermins. Er spricht mit der Disponentin, klärt, wann die Kundin benachrichtigt wird, baut mit dem Agenten eine erste Version und probiert aus, was bei einer zweiten Verschiebung passiert. Am Freitag zeigt er einem Kollegen einen Fall, der ihn zum Umdenken gebracht hat. Einen Monat später kann eine zweite Person im Team bei einer Störung selbstständig nach der Ursache suchen."
+          }
+        ]
+      },
+      {
+        "heading": "Was sich zuerst delegieren lässt",
+        "blocks": [
+          {
+            "text": "Für einen ersten Versuch eignet sich eine Aufgabe, deren Ergebnis jemand in Sekunden prüfen kann. In der Tischlerei könnte die KI Anfragen nach Ort sortieren und jeweils die passende Textstelle aus der Nachricht daneben anzeigen. Hat sie die Rechnungsadresse erwischt, kann die Mitarbeiterin den Eintrag schnell verschieben. Sobald eine Entscheidung beim Kunden ankommt, ist sie oft schwerer zurückzunehmen."
+          },
+          {
+            "table": [
+              [
+                "Aufgabe",
+                "Beitrag der KI",
+                "Entscheidung"
+              ],
+              [
+                "Anfrage",
+                "Maße samt Originaltext anzeigen",
+                "Vertrieb"
+              ],
+              [
+                "Angebot",
+                "Positionen aus dem aktuellen Katalog sammeln",
+                "Kalkulation"
+              ],
+              [
+                "Aufmaß",
+                "Freie Zeiten im Kalender finden",
+                "Disposition"
+              ],
+              [
+                "Reklamation",
+                "Schriftwechsel zusammenfassen und Lücken markieren",
+                "Leitung"
+              ]
+            ]
+          },
+          {
+            "text": "Diese Grenze lässt sich verschieben. Enthält eine E-Mail eine eindeutige Auftragsnummer, kann eine einfache Regel die Nachricht automatisch zuordnen. Das Modell wird interessant, wenn der Kunde stattdessen „der Schrank mit dem blauen Griff, den Sie meiner Mutter geliefert haben“ schreibt. Dann kann das System zwei mögliche Aufträge anzeigen und der Mitarbeiterin erlauben, beide abzulehnen."
+          },
+          {
+            "text": "Spätestens hier würden wir einen Entwickler hinzuziehen. Er klärt, welcher Katalog gilt, woher die Bestände kommen, welche Daten der Assistent sehen darf und wie eine Nachricht bei einem Ausfall ins gemeinsame Postfach zurückkehrt. Besprecht die Möglichkeit, einen Vorschlag zu überspringen, genauso gründlich wie die Schaltfläche zum Bestätigen. Sonst sammeln sich die schwierigen Fälle in einem Ordner, den niemand öffnet."
+          }
+        ]
+      },
+      {
+        "heading": "Wem gehören die acht Stunden?",
+        "blocks": [
+          {
+            "text": "Die Inhaberin kann die Preise halten und mehr Aufträge annehmen. Sie kann beim bisherigen Volumen bleiben und ihrem Team die freien Abende zurückgeben. Oder sie senkt den Preis für die erste Planung und verdient mehr an Aufmaß und Montage. Jede Variante hat andere Voraussetzungen. Die Zahl der bearbeiteten Nachrichten allein sagt wenig darüber aus, welcher Weg sinnvoll ist."
+          },
+          {
+            "text": "Nehmen wir eine Agentur, die die Ausarbeitung von Angeboten nach Stunden abrechnet. Früher brauchte sie vier Stunden pro Angebot, heute zwei. Bei gleichem Stundensatz halbiert sich der Umsatz pro Auftrag. Warten zehn weitere Kunden, lässt sich der Kalender schnell füllen. Ist die Warteliste leer, hat die Agentur gerade in ein Werkzeug investiert, das ihren Umsatz senkt. Der gesamte Vorteil kommt beim Auftraggeber an."
+          },
+          {
+            "text": "Die interessanteste Möglichkeit ergibt sich vielleicht im Kundengespräch. Warum muss das Angebot am Donnerstag da sein? Am Freitag soll der Kunde das Budget vor seinen Geschäftspartnern verteidigen. Zwei Varianten mit verschiedenen Terminen und einer Erklärung, worauf er jeweils verzichten müsste, würden ihm helfen. Bisher hätte die zweite Variante eine weitere Woche Abstimmung gekostet. Jetzt schafft die Agentur beide in den ursprünglichen vier Stunden und kann das Paket zum Festpreis anbieten."
+          },
+          {
+            "text": "Frag beim nächsten Auftrag, was dem Kunden zum selben Preis lieber wäre. Eine Kalkulation heute oder zwei mit Erläuterungen bis Donnerstag? Die Antwort verrät dir mehr über den Wert der gewonnenen Zeit in deinem Betrieb als die nächste Vorführung eines besonders schnellen Modells."
+          }
+        ]
+      },
+      {
+        "heading": "Ein Versuch über zwei Wochen",
+        "blocks": [
+          {
+            "text": "Sammelt in der ersten Woche Beispiele aus dem normalen Posteingang. Nehmt eine Nachricht ohne Maße, eine Korrektur ganz am Ende eines langen Schriftwechsels und eine Anfrage, bei der die Vertriebsleiterin bewusst erst telefonieren wollte. Entfernt personenbezogene Angaben und nutzt eine im Team abgestimmte Umgebung. Haltet fest, wie lange es bis zur Entscheidung dauert, wie viele Rückfragen anfallen und wann sich Kunden wegen eines Fehlers erneut melden."
+          },
+          {
+            "text": "In der zweiten Woche erstellt der Assistent parallel eigene Entwürfe. Haltet die unabhängige Entscheidung des Menschen zuerst fest. Vergleicht anschließend beide Fassungen und wechselt die Reihenfolge, damit eine besonders elegante erste Antwort nicht den Maßstab für die zweite setzt. Wenn möglich, lasst eine unbeteiligte Person urteilen, die die Verfasser nicht kennt. Bei Uneinigkeit hilft ein Blick in die Auftragshistorie. Auch Menschen vertippen sich und greifen gelegentlich auf veraltete Angaben zurück."
+          },
+          {
+            "text": "Legt vorher fest, welcher Fehler den Versuch beendet. In der Tischlerei könnte das eine verbindliche Zusage für einen unmöglichen Liefertermin sein. Bei einer Agentur wäre es vielleicht ein Preis aus dem Vertrag eines anderen Kunden. Benennt eine Person, die den Versuch abbrechen und den alten Ablauf wiederherstellen darf. Mit der Vorlage kannst du einen Plan für deine Aufgabe erstellen und ins Arbeitsdokument kopieren."
+          },
+          {
+            "diagram": {
+              "widget": "form",
+              "title": "Plan für den Praxistest",
+              "opening": "Wir testen den Ablauf zwei Wochen lang.",
+              "fields": [
+                [
+                  "Aufgabe",
+                  "Erste Antwort auf Anfragen zum Aufmaß entwerfen"
+                ],
+                [
+                  "Messgrößen",
+                  "Bearbeitungszeit und erneute Anfragen wegen Fehlern"
+                ],
+                [
+                  "Ziel",
+                  "Fünf Stunden pro Woche sparen, ohne dass mehr Fehler passieren"
+                ],
+                [
+                  "Abbruchkriterium",
+                  "Ein Entwurf sagt einen nicht verfügbaren Termin zu"
+                ],
+                [
+                  "Zuständigkeit",
+                  "Die Disponentin schaltet Entwürfe ab und aktiviert das gemeinsame Postfach"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Öffnet bei der Auswertung die drei Nachrichten mit den größten Meinungsunterschieden. Fehlte bei allen dreien eine aktuelle Anleitung, beginnt mit den Unterlagen. War die Anleitung vorhanden und dauerte die Prüfung trotzdem so lange wie die ganze Aufgabe, beschränkt den Versuch auf die Datenerfassung. Lief alles gut, lasst die KI für eine Kategorie von Anfragen Entwürfe vorbereiten, die vor dem Versand jemand prüft. Messt die Zeit im laufenden Betrieb noch einmal."
+          },
+          {
+            "text": "Wird KI nun in unserer Tischlerei einen Menschen ersetzen? Im Posteingang könnte sie die Arbeit der geplanten Assistenz übernehmen. Die Inhaberin muss aber noch entscheiden, ob sie das Programm einer Kundin versprechen lässt, dass der Schrank in die Nische passt. Wir würden diese Entscheidung dem Monteur überlassen und einen Entwickler damit beauftragen, Zeichnung, Montagevorgaben und die letzte Korrektur der Kundin auf einen Bildschirm zu bringen. Dafür würden wir die ersten gewonnenen Stunden einsetzen."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "ai-app-production-failures",
+      "custom-vs-off-the-shelf"
+    ]
+  },
+  "why-hire-developers": {
+    "seoTitle": "Warum Entwickler beauftragen, wenn KI den Code schreibt?",
+    "title": "Wenn KI den Code schreibt, wozu braucht ein Unternehmen noch Entwickler?",
+    "topic": "KI und die Zukunft der Arbeit",
+    "description": "Was machten die Entwickler bei OpenAI, als die KI den gesamten Code schrieb? Ein Blick in zwei KI-Labore und ein Beispiel, wie sich Doppelbuchungen verhindern lassen.",
+    "answer": "Um 10 Uhr öffnet eine Töpferschule die Anmeldung für Samstag. Um 10:03 Uhr haben zwei Personen den letzten Platz gekauft. Beide haben eine Bestätigung bekommen. Die Schule hat zwei Zahlungen und eine einzige Töpferscheibe. Welche Arbeit hätte ein Entwickler erledigen müssen, selbst wenn die KI jede Zeile genau nach Vorgabe geschrieben hat?",
+    "prompt": "Zeig uns einen Ablauf, von dem dein Umsatz abhängt, und beschreibe, was bei einer Störung passieren soll. Wir helfen dir einzugrenzen, was vor dem Start geprüft werden muss und wo du einen Entwickler brauchst.",
+    "sections": [
+      {
+        "heading": "Die Website funktioniert doch schon",
+        "blocks": [
+          {
+            "text": "Angenommen, du hast die Website der Schule an einem Wochenende selbst gebaut. Du hast Fotos hochgeladen, die Kurse beschrieben, dir von der KI einen Kalender erstellen lassen und die Bezahlung im Testmodus angeschlossen. Am Sonntagabend buchst du mit dem Handy einen Platz. Dein Name steht auf der Teilnehmerliste, die Uhrzeit in der E-Mail stimmt und die Zahl der freien Plätze sinkt. Am Montag schaut sich ein Entwickler die Seite an und schlägt vor, noch einige Tage in die Buchung zu investieren. Warum?"
+          },
+          {
+            "text": "Ein guter Entwickler schlägt vor, den letzten Samstagstermin auf zwei Handys zu öffnen. „Ich tippe eine Sekunde vor dir auf die Schaltfläche, bezahle und schließe den Tab. Du wartest fünf Minuten und versuchst es noch einmal. Wer hat zu welchem Zeitpunkt Anspruch auf den Platz?“ Wenn ihr darauf unterschiedliche Antworten gebt, wird die Software die Regeln der Schule kaum erraten."
+          },
+          {
+            "text": "In unserer erfundenen Schule gibt es noch eine Besonderheit. Manchmal nimmt die Mitarbeiterin am Empfang eine Anmeldung am Telefon an und schreibt den Namen mit Bleistift in einen Kalender. Das erfährst du erst, wenn du sie fragst, wie die Anmeldung letzten Samstag ablief. Jetzt reicht selbst die perfekte Abstimmung zwischen den beiden Handys nicht mehr aus. Auch der Empfang muss auf denselben Bestand an Plätzen zugreifen wie die Website."
+          },
+          {
+            "text": "Für diese Arbeit lohnt sich ein Entwickler schon vor dem Start. Er übersetzt das Versprechen an deine Kunden in Regeln, die auch bei zwei gleichzeitigen Käufen, einem Anruf am Empfang und einer unterbrochenen Verbindung gelten. Dann zeigt er dir, wie du das prüfen kannst. Wie sieht diese Arbeit in Teams aus, die das Schreiben des Codes schon fast vollständig an Maschinen abgegeben haben?"
+          }
+        ]
+      },
+      {
+        "heading": "Eine Million Zeilen und drei Entwickler",
+        "blocks": [
+          {
+            "text": "Am 11. Februar 2026 beschrieb Ryan Lopopolo, Entwickler bei OpenAI, ein Experiment seines Teams. Sie begannen mit einem leeren Repository und einer Vorgabe. Den gesamten Code für ein internes Produkt sollte Codex schreiben. Fünf Monate später umfasste das Projekt rund eine Million Zeilen. Dazu zählten die Anwendung, die Infrastruktur, die Dokumentation und interne Werkzeuge. Hunderte Beschäftigte hatten die Betaversion bereits genutzt."
+          },
+          {
+            "text": "Drei Entwickler steuerten die Arbeit von Codex, später wuchs das Team auf sieben Personen. Wie viele Menschen dasselbe Produkt ohne Agenten gebraucht hätte, lässt sich daraus nicht ableiten. Dafür beschreibt Lopopolo ausführlich, womit die Entwickler beschäftigt waren. Anfangs kamen sie langsamer voran als erwartet. Eine Schwierigkeit bestand darin, dass der Agent selbst erkennen musste, was nach einer Änderung kaputtgegangen war."
+          },
+          {
+            "source": {
+              "url": "https://openai.com/index/harness-engineering/",
+              "label": "OpenAI · Harness engineering"
+            }
+          },
+          {
+            "text": "Stell dir vor, auf dem Handy rutscht nach der Datumsauswahl die Schaltfläche zum Bezahlen aus dem sichtbaren Bereich. Du könntest jedes Mal ein Bildschirmfoto machen, es dem Agenten schicken, die neue Version abwarten und die Seite erneut öffnen. Die Entwickler bei OpenAI ermöglichten dem Agenten, für jede Änderung eine eigene Kopie der Anwendung zu starten, einen Browser zu steuern, die Seitenstruktur zu untersuchen und Bildschirmfotos aufzunehmen. So konnte er den Fehler nachstellen und die Wirkung seiner Korrektur selbst sehen."
+          },
+          {
+            "text": "Eine weitere Erfahrung betraf die Anweisungen. Zunächst versuchte das Team, sämtliche Regeln für den Agenten in einer großen Datei unterzubringen. Sie veraltete schnell und wichtige Hinweise gingen unter. Schließlich legten die Entwickler einen kurzen Wegweiser durch die Projektdokumentation an und machten einen Teil der Anforderungen automatisch prüfbar. Sobald ein Programm eine Entscheidung überprüfen kann, muss die nächste Person im Projekt nicht mehr die gesamte Diskussion kennen."
+          },
+          {
+            "text": "Für die kleine Töpferschule lässt sich das Gegenstück in einem Satz formulieren. Nach zwei gleichzeitigen Anfragen für den letzten Platz darf genau eine bestätigte Buchung in der Liste stehen. Ein Entwickler kann den Agenten bitten, dafür einen Test zu schreiben. Er sollte anschließend prüfen, ob der Test tatsächlich zwei gleichzeitige Anfragen erzeugt und bei einer absichtlich fehlerhaften Version scheitert. Sonst erscheint womöglich bei beiden Varianten ein beruhigender grüner Haken."
+          }
+        ]
+      },
+      {
+        "heading": "Was die Teams selbst übernehmen",
+        "blocks": [
+          {
+            "text": "In einem Beitrag vom Januar 2026 über die tägliche Arbeit mit Codex beschreiben Entwickler bei OpenAI einen praktischen Einstieg in ein fremdes Projekt. Sie lassen den Agenten nachverfolgen, wo ein Vorgang beginnt, welche Teile des Systems die Daten durchlaufen und wo sich das Ergebnis ändert. Für die Schule würden wir zuerst alle Wege suchen lassen, über die jemand in den Samstagskurs gelangen kann. Besonders interessant wäre das alte Formular am Empfang."
+          },
+          {
+            "source": {
+              "url": "https://openai.com/business/learn/how-openai-uses-codex/",
+              "label": "OpenAI · How OpenAI uses Codex"
+            }
+          },
+          {
+            "text": "Anthropic näherte sich dem Thema von der anderen Seite. Im August 2025 befragte das Unternehmen 132 Personen aus Entwicklung und Forschung. Mehr als die Hälfte schätzte den Anteil ihrer Arbeit, den sie vollständig an Claude abgeben konnten, auf null bis 20 Prozent. Für einige gehörte eine kurze Prüfung noch dazu, andere verstanden die vollständige Übergabe wörtlich. Es handelt sich um Selbsteinschätzungen aus einem einzelnen Unternehmen zu einem bestimmten Zeitpunkt."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+              "label": "Anthropic · How AI is transforming work at Anthropic"
+            }
+          },
+          {
+            "text": "Wie passt das dazu, dass im anderen Labor der Agent alles geschrieben hat? Im einen Fall ging es um die Herkunft der Codezeilen in einem ausgewählten Projekt. Im anderen sollten die Beschäftigten einschätzen, wie viele ihrer Aufgaben sie ganz aus der Hand geben könnten. Man kann fünf Kalendervarianten von der KI schreiben lassen und einen ganzen Tag mit dem Empfang klären, was mit einem sechsten Teilnehmer passiert, der einen Gutschein für zwei Personen hat."
+          },
+          {
+            "text": "In den Interviews von Anthropic gaben Beschäftigte an, besonders gern Aufgaben zu delegieren, deren Ergebnis leicht zu prüfen oder zu verwerfen ist. Etwa ein kleines Programm, das einmalig bei der Fehlersuche hilft. Für die Schule könnte es zwei anonymisierte Datenexporte vergleichen und Buchungen ohne Zahlung finden. Mit dem automatischen Stornieren dieser Buchungen wären wir vorsichtig. Die Liste könnte auch eingelöste Gutscheine und Gäste der Kursleiterin enthalten."
+          }
+        ]
+      },
+      {
+        "heading": "Zwei Menschen, ein Platz",
+        "blocks": [
+          {
+            "text": "Spielen wir den Vorfall durch. Zunächst lassen wir die Zahlung weg und nehmen an, dass die Schule Buchungen sofort bestätigt. Anna und Ben haben den Kalender geöffnet, bevor einer von beiden auf „Buchen“ tippt. Beide sehen einen freien Platz. Bis hierhin stimmt die Anzeige. Entscheidend ist, was der Server in dem kurzen Moment tut, in dem beide Anfragen da sind und der Eintrag noch unverändert ist."
+          },
+          {
+            "text": "In der ersten Variante liest der Server die Zahl der freien Plätze und speichert die Buchung etwas später anhand dieser Auskunft. In der zweiten Variante lässt die Datenbank eine Buchung nur zu, wenn beim Speichern noch ein Platz frei ist. Geh die vier Schritte durch. Die Zähler zeigen die bestätigten Buchungen für einen einzigen Platz."
+          },
+          {
+            "diagram": {
+              "widget": "booking",
+              "title": "Der letzte Kursplatz",
+              "step": "Schritt",
+              "previous": "Zurück",
+              "next": "Weiter",
+              "labels": [
+                "Getrennte Prüfung",
+                "Prüfung beim Speichern"
+              ],
+              "steps": [
+                {
+                  "event": "Anna öffnet den Kalender",
+                  "outcomes": [
+                    [
+                      0,
+                      "Ein Platz frei"
+                    ],
+                    [
+                      0,
+                      "Ein Platz frei"
+                    ]
+                  ],
+                  "detail": "Beide Seiten zeigen den Samstagskurs. Beim Öffnen der Seite wird noch kein Platz reserviert."
+                },
+                {
+                  "event": "Anna und Ben tippen auf „Buchen“",
+                  "outcomes": [
+                    [
+                      0,
+                      "Beide sehen einen freien Platz"
+                    ],
+                    [
+                      0,
+                      "Beide warten auf die Buchung"
+                    ]
+                  ],
+                  "detail": "Die erste Variante hat die Verfügbarkeit für beide bereits geprüft. Die zweite prüft jeweils beim Speichern."
+                },
+                {
+                  "event": "Annas Buchung kommt zuerst an die Reihe",
+                  "outcomes": [
+                    [
+                      1,
+                      "Anna steht auf der Liste"
+                    ],
+                    [
+                      1,
+                      "Anna steht auf der Liste"
+                    ]
+                  ],
+                  "detail": "Anna erhält ihre Bestätigung. In der ersten Variante liegt für Ben noch die alte Auskunft zur Verfügbarkeit vor."
+                },
+                {
+                  "event": "Der Server schließt Bens Anfrage ab",
+                  "outcomes": [
+                    [
+                      2,
+                      "Doppelbuchung"
+                    ],
+                    [
+                      1,
+                      "Ben erhält einen Alternativtermin"
+                    ]
+                  ],
+                  "detail": "Die erste Variante vertraut der alten Auskunft. Die zweite lässt keine weitere Buchung zu. Dort erhält nur Anna eine Bestätigung."
+                }
+              ]
+            }
+          },
+          {
+            "text": "Dieser Fehler heißt in der Softwareentwicklung Race Condition. Das Ergebnis hängt davon ab, in welcher Reihenfolge einzelne Vorgänge abgeschlossen werden. Wenn du bei der Vorführung erst Annas Buchung abschließt und dann die Seite für Ben öffnest, bestehen beide Versionen die Prüfung. Selbst bei tausend Käufen hintereinander kann der Fehler unentdeckt bleiben."
+          },
+          {
+            "text": "Eine mögliche Lösung besteht darin, in einer einzigen Datenbanktransaktion die Zahl der freien Plätze nur dann zu verringern, wenn sie noch größer als null ist. Nur wenn das gelingt, wird die Buchung angelegt. Schlägt das Speichern fehl, wird auch die Bestandsänderung rückgängig gemacht. So funktioniert die zweite Variante unseres vereinfachten Modells. Für die Schule zählt, ob diese Regel für alle Buchungswege gilt, auch für den Empfang."
+          },
+          {
+            "text": "Der Vorschlag, die Schaltfläche nach dem ersten Tippen zu deaktivieren, klingt vernünftig. Er hilft Anna tatsächlich, das Formular nicht versehentlich zweimal abzuschicken. Auf Bens Handy bleibt die Schaltfläche aber aktiv. Ein zweites Handy genügt bei der Abnahme, um den Unterschied zwischen diesen zwei Fehlern verständlich zu machen."
+          }
+        ]
+      },
+      {
+        "heading": "Wenn das Geld zu spät kommt",
+        "blocks": [
+          {
+            "text": "Jetzt kommt die Zahlung wieder ins Spiel. Die Schule reserviert einen Platz für zehn Minuten. Anna tippt um 10:09 Uhr auf „Bezahlen“. Um 10:10 Uhr läuft die Reservierung ab und Ben bucht den Platz. Um 10:11 Uhr erhält die Schule die Bestätigung für Annas Zahlung. Wer darf zum Kurs kommen? Keine Kalenderbibliothek weiß, was die Schule Anna vor der Weiterleitung zum Bezahlen zugesagt hat."
+          },
+          {
+            "text": "Die Schule könnte den Platz noch kurz freihalten, während das System den Zahlungsstatus abfragt. Sie könnte Anna den ersten Platz am folgenden Samstag mit der Option auf Erstattung anbieten. Oder sie verzichtet auf Vorkasse und kassiert im Studio. Jede Variante hat ihren Preis. Im ersten Fall warten andere Interessenten länger. Im zweiten muss sich jemand um Sonderfälle kümmern. Im dritten trägt die Schule das Risiko leerer Plätze."
+          },
+          {
+            "text": "Nehmen wir die zweite Variante. Am Empfang braucht es jetzt eine eigene Liste für bezahlte Aufträge ohne Platz. Jeder Eintrag zeigt die Auftragsnummer, den Zahlungszeitpunkt, den Kurs und die letzte Aktion eines Mitarbeiters. Wenn die Kursleiterin anruft und wissen will, wie viel Ton sie vorbereiten soll, gehören diese Aufträge nicht auf die Teilnehmerliste. Bei der morgendlichen Kontrolle am Empfang müssen sie unbedingt auftauchen."
+          },
+          {
+            "text": "Bitte den Entwickler jetzt, dieselbe Zahlungsbestätigung im Testsystem ein zweites Mal zu schicken. Es sollte weiterhin nur einen Eintrag geben. Hat der Empfang den Fall schon abgeschlossen, muss er geschlossen bleiben. Schaltet anschließend im Testsystem kurz den E-Mail-Versand aus. Kann eine Mitarbeiterin den Auftrag ohne E-Mail finden? Kann sie den Versand wiederholen, ohne eine zweite Buchung anzulegen?"
+          },
+          {
+            "text": "Das ist eine nützliche Vorführung vor dem Start. Innerhalb von zwanzig Minuten siehst du, wo die Zusage an den Kunden festgehalten wird, wie du einen Fehler erkennst und was der Samstagsdienst tun kann. Danach kannst du entscheiden, welche Änderungen du gleich bezahlen willst und welche seltenen Fälle dein Team vorerst von Hand bearbeitet."
+          }
+        ]
+      },
+      {
+        "heading": "Wird die Entwicklung günstiger?",
+        "blocks": [
+          {
+            "text": "Nehmen wir ein Angebot über 40 Stunden. Acht Stunden entfallen auf Terminplanung und Zahlungsregeln, sechzehn auf die Umsetzung, zehn auf Tests und sechs auf den Start und die Einweisung am Empfang. Halbiert die KI die Zeit für die Umsetzung, dauert das Projekt 32 Stunden. Beim gleichen Stundensatz spart der Auftraggeber 20 Prozent. Fließt ein Teil der gewonnenen Zeit in weitere Tests, fällt der Unterschied auf der Rechnung kleiner aus."
+          },
+          {
+            "text": "Wie verlässlich ist selbst ein so bescheidenes Versprechen ohne Messung? In einem Versuch von METR mit Werkzeugen von Anfang 2025 bearbeiteten 16 erfahrene Entwickler 246 Aufgaben in vertrauten Open-Source-Projekten. Für jede Aufgabe entschied das Los, ob KI erlaubt war. Bei den Aufgaben, für die KI zugelassen war, brauchten die Teilnehmer im Schnitt 19 Prozent länger. Nach dem Versuch hatten sie selbst den Eindruck, mit KI schneller gewesen zu sein."
+          },
+          {
+            "source": {
+              "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+              "label": "METR · AI and developer productivity, 07/2025"
+            }
+          },
+          {
+            "text": "Im Februar 2026 berichtete METR von Schwierigkeiten beim Folgeversuch. Manche Entwickler wollten nicht mehr teilnehmen, wenn sie gelegentlich ohne KI arbeiten müssten. Andere konnten gerade die Aufgaben aus der Studie heraushalten, bei denen sie den größten Zeitgewinn erwarteten. Sowohl die Werkzeuge als auch die Zusammensetzung der Stichprobe änderten sich. Die alten 19 Prozent als Aufschlag für einen heutigen Vertrag zu verwenden, wäre kaum zu rechtfertigen."
+          },
+          {
+            "source": {
+              "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+              "label": "METR · Experiment design update, 02/2026"
+            }
+          },
+          {
+            "text": "Wie vergleichst du dann die Angebote zweier Teams? Lass beide einen vollständigen Ablauf kalkulieren. Jemand möchte einen bezahlten Platz vom Samstag auf einen bereits ausgebuchten Sonntag verlegen. Der Preis sollte die Terminänderung bei Verfügbarkeit, die Nachricht an den Teilnehmer, die Prüfung auf Konflikte und die Möglichkeit enthalten, eine Umbuchung rückgängig zu machen. Kläre auch, wer die erste Störung nach dem Start untersucht. Ein günstiges Angebot wird interessant, wenn du dafür dasselbe Ergebnis und dieselben Zusagen bekommst."
+          },
+          {
+            "table": [
+              [
+                "Prüfpunkt",
+                "Was du dir zeigen lassen kannst"
+              ],
+              [
+                "Gleichzeitige Käufe",
+                "Zwei Versuche, eine Buchung und eine hilfreiche Nachricht für den zweiten Kunden"
+              ],
+              [
+                "Verspätete Zahlung",
+                "Ein bezahlter Auftrag in der Liste der Sonderfälle"
+              ],
+              [
+                "Doppelte Meldung",
+                "Unveränderte Zahl der Buchungen nach der zweiten Meldung"
+              ],
+              [
+                "Übergabe",
+                "Ein anderer Entwickler startet die Tests nach Anleitung"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Was der Schule bleiben sollte",
+        "blocks": [
+          {
+            "text": "Stell dir vor, der Entwickler fährt am Montag nach dem Start in Urlaub. Am Mittwoch legt eine Mitarbeiterin am Empfang versehentlich einen zweiten Kurs zur selben Zeit an und verkauft drei Plätze. Wer kann den Verkauf für diesen Termin allein stoppen? Siehst du, an wen schon E-Mails verschickt wurden? Könnt ihr die drei Kunden in den richtigen Kurs verschieben und dabei die Zuordnung zu den Zahlungen behalten?"
+          },
+          {
+            "text": "Probiert die Übergabe aus. In einer Testkopie sucht eine Mitarbeiterin der Schule den doppelten Kurs, schließt die Anmeldung und ruft die Liste der zu verständigenden Personen ab. Der Entwickler beobachtet, an welchen Stellen er helfen muss. Wenn sich ohne seine Hinweise die Absage eines ganzen Kurses kaum von der Stornierung einer einzelnen Buchung unterscheiden lässt, habt ihr vor dem ersten echten Zwischenfall eine sinnvolle Verbesserung gefunden."
+          },
+          {
+            "text": "Bitte für den technischen Teil eine zweite Fachkraft dazu. Sie soll mit der Anleitung das Projekt mit Testdaten starten, die Prüfung für den letzten Platz wiederholen und im Protokoll den Grund für Bens abgelehnte Buchung finden. Dabei fällt auch auf, welche Zugänge noch am persönlichen Konto des ersten Entwicklers hängen und welche Schritte es bisher nur in seinem Kopf gibt."
+          },
+          {
+            "text": "Am Ende hat die Schule zwei kurze Anleitungen. Eine für die Person, die am Samstag den Anruf entgegennimmt. Die andere für den Entwickler, der das System in der nächsten Saison anpasst. Frag nach, ob beide im Preis enthalten sind. Für einen kleinen Betrieb kann die Freiheit, nächstes Jahr den Anbieter zu wechseln, ohne das ganze Projekt erneut zu bezahlen, mehr wert sein als ein Rabatt im ersten Monat."
+          }
+        ]
+      },
+      {
+        "heading": "Wer prüft die nächste Version?",
+        "blocks": [
+          {
+            "text": "Ein halbes Jahr später will die Schule Viererkarten verkaufen. Ein Teilnehmer kann viermal kommen, einen Termin auslassen und das übrige Guthaben einem Freund schenken. Jetzt zahlen sich verständliche Regeln und wiederholbare Tests aus. Der nächste Entwickler kann die Zahlungsart ändern und sofort sehen, wenn die neuen Karten den bisherigen Schutz vor Doppelbuchungen umgehen."
+          },
+          {
+            "text": "Woher kommen Entwickler, die so etwas erkennen, wenn Einsteiger gleich eine fertige Lösung bekommen? In einem weiteren Versuch von Anthropic arbeiteten sich 52 Entwickler in die für sie neue Python-Bibliothek Trio ein. Beim anschließenden Verständnistest schnitt die Gruppe mit KI-Zugang im Durchschnitt schlechter ab. Einen statistisch überzeugenden Zeitgewinn fand das Forschungsteam ebenfalls nicht. Der Versuch war kurz und untersuchte das Erlernen eines bestimmten Werkzeugs."
+          },
+          {
+            "source": {
+              "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+              "label": "Anthropic · How AI assistance impacts the formation of coding skills"
+            }
+          },
+          {
+            "text": "Interessant ist die Art, wie die Teilnehmer die Hilfe nutzten. Unter denen mit guten Ergebnissen waren Personen, die sich Zusammenhänge erklären ließen und nachfragten. Daraus ergibt sich eine Übung für Teamleitungen. Gib einem Junior beide Buchungsvarianten aus dem Beispiel und lass ihn zunächst die Reihenfolge der Ereignisse vorhersagen. Er soll die Doppelbuchung in der Testumgebung selbst auslösen und erst dann den Agenten um einen Lösungsvorschlag bitten."
+          },
+          {
+            "text": "Ändere beim nächsten Treffen eine Bedingung. Der Empfang verschiebt jemanden aus einer anderen Gruppe genau in dem Augenblick, in dem online der letzte Platz verkauft wird. Greift der Schutz noch? Das hängt davon ab, wie die Umbuchung umgesetzt ist. Wer diese Verbindung aufspüren und mit einem Test nachweisen kann, leistet bereits einen eigenständigen Beitrag."
+          }
+        ]
+      },
+      {
+        "heading": "Wann du einen Entwickler brauchst",
+        "blocks": [
+          {
+            "text": "Wenn du die Nachfrage für einen neuen Kurs testen willst, beginn mit einer Seite mit Datum, Preis und Anfrageformular. Solange der Empfang jeden Platz persönlich bestätigt, reichen womöglich ein fertiges Formular und ein gemeinsamer Kalender. Sag den Besuchern, dass die Bestätigung noch aussteht. Manchmal spart ein klar beschrifteter Button am meisten Geld, weil du die automatische Buchung auf später verschieben kannst."
+          },
+          {
+            "text": "Wir würden einen Entwickler hinzuziehen, bevor die Seite eigenständig Geld annimmt, einen Platz zusagt oder die gemeinsame Verfügbarkeit ändert. Bring zu diesem Gespräch eine Geschichte aus dem Alltag der Schule mit. Am besten eignet sich ein Fall, bei dem der Empfang die Kursleiterin angerufen und alles von Hand geregelt hat. Gerade in diesem Anruf steckt oft die Regel, die im ursprünglichen Auftrag fehlt."
+          },
+          {
+            "text": "Schreib auf, was passiert ist, wer entschieden hat und woran man die Entscheidung später erkennen soll. Mit der Vorlage kannst du ein Beispiel für dein Projekt erstellen. Wenn du bei einem Feld unsicher bist, nimm es als offene Frage mit ins Gespräch. Für die erste Einschätzung reichen erfundene Namen und Testbeträge."
+          },
+          {
+            "diagram": {
+              "widget": "form",
+              "title": "Beispiel für die Abnahme",
+              "opening": "Bitte führt diesen Fall vor dem Start in der Testumgebung vor.",
+              "fields": [
+                [
+                  "Ausgangslage",
+                  "Am Samstag ist noch eine Töpferscheibe frei"
+                ],
+                [
+                  "Vorgang",
+                  "Zwei Personen buchen gleichzeitig"
+                ],
+                [
+                  "Erwartetes Ergebnis",
+                  "Eine Person steht auf der Liste, die andere bekommt einen Alternativtermin"
+                ],
+                [
+                  "Sonderfall",
+                  "Die Zahlung kommt nach Ablauf der Reservierung an"
+                ],
+                [
+                  "Kontrolle",
+                  "Der Empfang sieht einen bezahlten Auftrag ohne Platz"
+                ]
+              ]
+            }
+          },
+          {
+            "text": "Lass dir zum Schluss zeigen, wie du vom ersten Fehler erfährst, bevor ein Kunde anruft. Hier kannst du die Liste der Zahlungen ohne Platz öffnen und prüfen, ob jedem Fall jemand zugeordnet ist. Fällt das Problem erst auf, wenn zwei Personen vor derselben Töpferscheibe stehen, ist die Arbeit an der Buchung noch nicht abgeschlossen."
+          },
+          {
+            "text": "Wir bei Rootforce sind überzeugt, dass ein Unternehmen einen Entwickler braucht, der dafür einsteht, was nach dem Klick passiert. Die KI kann jede Zeile Code schreiben. Als Auftraggeber darfst du weiterhin erwarten, dass ein Entwickler die Regeln klärt, die Kosten der Optionen erklärt, einen Fehler nachstellt und deinem Team einen Weg zur Behebung hinterlässt. Am Samstagmorgen ist der Wert dieser Arbeit leicht zu messen. Für jede Person mit einer Zusage steht eine Töpferscheibe bereit."
+          }
+        ]
+      }
+    ],
+    "links": [
+      "will-ai-replace-workers",
+      "lovable-launch-checklist",
+      "ai-project-handover"
+    ]
   }
 }
